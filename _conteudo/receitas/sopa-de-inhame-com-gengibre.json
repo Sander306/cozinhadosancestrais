@@ -1,0 +1,131 @@
+{
+  "slug": "sopa-de-inhame-com-gengibre",
+  "titulo": "Sopa de inhame com gengibre: cremosa, sem creme de leite e do jeito da vó",
+  "titulo_curto": "Sopa de inhame com gengibre",
+  "titulo_seo": "Sopa de inhame com gengibre cremosa (sem creme de leite)",
+  "descricao": "Receita tradicional de sopa de inhame com gengibre, cremosa só com o próprio inhame. Com a história do tubérculo, dicas, variações e como congelar.",
+  "data": "2026-12-06",
+  "categoria": "sopas-e-caldos",
+  "tags": ["sopa de inhame", "inhame", "gengibre", "sopa cremosa", "receita de inverno", "comida de vó"],
+  "ebook": "estomago",
+  "emoji": "🥣",
+  "imagem": "/receitas/img/sopa-de-inhame-com-gengibre/capa.jpg",
+  "imagem_alt": "Tigela de sopa cremosa de inhame com gengibre, finalizada com cheiro-verde e fio de azeite",
+  "tempo_preparo_min": 15,
+  "tempo_cozimento_min": 30,
+  "rendimento": "4 porções",
+  "dificuldade": "Fácil",
+  "introducao": [
+    "Tem receita que a gente aprende sem perceber, só de ficar perto do fogão. A sopa de inhame é uma delas. Em muitas casas brasileiras, era a sopa das noites frias, do dia em que alguém estava de resguardo e da janta leve depois de um almoço pesado.",
+    "O segredo dela é que **o próprio inhame faz o creme**. Quando cozido e batido, ele solta amido e aquela \"baba\" característica, que deixam a sopa aveludada sem precisar de creme de leite, farinha ou leite. O gengibre entra para dar perfume e um leve calor no fim da colherada.",
+    "Abaixo você encontra a história do inhame, o passo a passo completo, os erros que mais estragam essa sopa e como guardar para a semana."
+  ],
+  "secoes": [
+    {
+      "titulo": "De onde vem o inhame",
+      "paragrafos": [
+        "O inhame desta receita, de casca marrom e peluda e polpa branca, é a planta que os botânicos chamam de *Colocasia esculenta*, também conhecida como taro. Ela é originária do Sul e do Sudeste da Ásia e está entre as plantas cultivadas mais antigas do mundo. Da Ásia, o cultivo se espalhou para as ilhas do Pacífico e para a África, e chegou ao Brasil no período colonial, trazido pelos portugueses em rotas que passavam pela costa africana.",
+        "Aqui, ele encontrou clima quente e úmido e virou comida de quintal: rende muito, aguenta solo pobre e pode ficar na terra até a hora de colher. Por isso, por muito tempo foi alimento do dia a dia nas roças de Minas Gerais, do Rio de Janeiro, do Espírito Santo e do Nordeste, cozido com sal, amassado no lugar da batata ou engrossando caldos.",
+        "**Um detalhe que confunde muita gente:** o nome muda de região para região. Em boa parte do Nordeste, chama-se de inhame um tubérculo diferente, do gênero *Dioscorea*, que no Sudeste é conhecido como cará. Os dois funcionam nesta sopa. A diferença é que o cará costuma deixar o creme um pouco mais grosso e levemente adocicado."
+      ]
+    },
+    {
+      "titulo": "Por que esses ingredientes",
+      "paragrafos": [
+        "O **inhame** é uma fonte de carboidratos, fibras e potássio, segundo a Tabela Brasileira de Composição de Alimentos (TACO). Por ser macio depois de cozido, é um ingrediente tradicional em comidas para quem quer algo leve e fácil de comer.",
+        "O **gengibre** é uma raiz usada há séculos na culinária e na medicina popular de vários povos, e é um dos temperos mais estudados para o alívio de enjoos. Na sopa, o que importa é o sabor: ralado na hora, ele perfuma sem dominar.",
+        "**Cebola, alho e azeite** formam a base do refogado, que dá profundidade a uma sopa de poucos ingredientes. O **cheiro-verde** no final traz frescor e cor."
+      ]
+    }
+  ],
+  "ingredientes": [
+    {
+      "grupo": "",
+      "itens": [
+        "600 g de inhame (cerca de 5 unidades médias)",
+        "1 cebola média picada",
+        "3 dentes de alho picados",
+        "1 colher (sopa) de gengibre fresco ralado (um pedaço de uns 3 cm)",
+        "2 colheres (sopa) de azeite de oliva, mais um fio para servir",
+        "1 litro de água quente (ou caldo de legumes caseiro)",
+        "1 colher (chá) rasa de sal, ou a gosto",
+        "Pimenta-do-reino moída na hora, a gosto",
+        "Cheiro-verde picado para finalizar",
+        "Opcional: ½ colher (chá) de cúrcuma (açafrão-da-terra) em pó"
+      ]
+    }
+  ],
+  "modo_preparo": [
+    {
+      "titulo": "Descasque o inhame",
+      "texto": "Lave bem o inhame, descasque com uma faca ou descascador e corte em cubos de uns 3 cm. Coloque os cubos numa tigela com água para não escurecerem. **Dica:** use luvas ou passe um pouco de óleo nas mãos antes, porque a seiva do inhame cru pode causar coceira."
+    },
+    {
+      "titulo": "Faça o refogado",
+      "texto": "Numa panela média, aqueça o azeite em fogo médio e refogue a cebola por uns 4 minutos, até ficar macia e transparente. Junte o alho e o gengibre e mexa por mais 1 minuto, só até perfumar, sem deixar o alho dourar demais."
+    },
+    {
+      "titulo": "Cozinhe o inhame",
+      "texto": "Escorra o inhame, coloque na panela e mexa por 2 minutos para pegar o sabor do refogado. Se for usar cúrcuma, acrescente agora. Adicione a água quente e o sal, tampe e cozinhe em fogo baixo por 20 a 25 minutos, até o inhame desmanchar quando apertado com um garfo."
+    },
+    {
+      "titulo": "Bata até ficar cremosa",
+      "texto": "Bata a sopa com um mixer direto na panela até ficar lisa. Se usar liquidificador, bata em duas vezes, enchendo o copo só até a metade, e segure a tampa com um pano de prato, deixando uma frestinha para o vapor sair. Se ficar grossa demais, acrescente água quente aos poucos."
+    },
+    {
+      "titulo": "Acerte o tempero e sirva",
+      "texto": "Volte a sopa ao fogo baixo por 2 minutos, prove e acerte o sal e a pimenta. Sirva bem quente, com cheiro-verde picado e um fio de azeite por cima."
+    }
+  ],
+  "dicas": [
+    "Escolha inhames **firmes, pesados e sem partes moles ou mofadas**. Os menores costumam ser mais macios.",
+    "**Rale o gengibre na hora.** O gengibre em pó funciona (use ½ colher de chá), mas o sabor fica mais apagado.",
+    "Para uma sopa ainda mais saborosa, troque a água por **caldo de legumes caseiro**, feito com talos, cascas de cenoura e cebola.",
+    "Quer textura rústica? **Amasse com um espremedor de batata** em vez de bater: fica com pedacinhos, como antigamente."
+  ],
+  "substituicoes": [
+    "**Cará no lugar do inhame:** funciona igual; o creme fica um pouco mais grosso.",
+    "**Com agrião:** junte um maço de folhas de agrião nos últimos 3 minutos de cozimento e bata junto. É uma combinação clássica em Minas e no Rio.",
+    "**Versão mais sustanciosa:** sirva com carne-seca ou carne de sol desfiada e dourada na frigideira por cima.",
+    "**Com frango:** cozinhe o inhame em caldo de frango caseiro e acrescente frango desfiado depois de bater.",
+    "**Sem cebola e alho:** para quem tem sensibilidade, refogue só o gengibre no azeite e reforce o cheiro-verde."
+  ],
+  "erros_comuns": [
+    "**Servir o inhame mal cozido.** O inhame cru tem cristais de oxalato de cálcio que irritam a boca e a garganta. O cozimento completo resolve: cozinhe até desmanchar.",
+    "**Exagerar no gengibre.** Comece com 1 colher de sopa; dá para aumentar depois, mas não para tirar.",
+    "**Encher o liquidificador com sopa fervendo.** O vapor empurra a tampa e pode causar queimaduras. Bata em partes e deixe uma saída para o vapor.",
+    "**Salgar tudo no começo.** A sopa reduz um pouco no fogo. Coloque metade do sal no início e acerte no final."
+  ],
+  "conservacao": [
+    "Na geladeira, em pote bem fechado, a sopa dura até 3 dias. No congelador, até 3 meses: congele em porções e descongele na geladeira de um dia para o outro.",
+    "O inhame engrossa a sopa quando ela esfria. Na hora de reaquecer, acrescente um pouco de água quente e mexa bem."
+  ],
+  "faq": [
+    {
+      "pergunta": "Inhame e cará são a mesma coisa?",
+      "resposta": "Não. São plantas diferentes, mas os nomes se misturam conforme a região. Nesta receita usamos o inhame de casca marrom e peluda (taro). O cará, que no Nordeste muitas vezes é chamado de inhame, também dá uma ótima sopa."
+    },
+    {
+      "pergunta": "Por que a mão coça quando descasco inhame?",
+      "resposta": "A seiva do inhame cru tem cristais de oxalato de cálcio, que irritam a pele de algumas pessoas. Use luvas ou unte as mãos com óleo. Se coçar, lave com água e um pouco de vinagre ou limão."
+    },
+    {
+      "pergunta": "Dá para fazer na panela de pressão?",
+      "resposta": "Dá. Depois de refogar e juntar a água, cozinhe por 8 a 10 minutos depois que pegar pressão. Espere a pressão sair por completo antes de abrir."
+    },
+    {
+      "pergunta": "Posso congelar a sopa de inhame?",
+      "resposta": "Pode, por até 3 meses. A textura continua cremosa; ao reaquecer, só acrescente um pouco de água."
+    },
+    {
+      "pergunta": "Fica bom sem bater?",
+      "resposta": "Fica. Cozinhe até desmanchar e amasse com um garfo ou espremedor. A sopa fica rústica, com pedacinhos, como muita avó fazia."
+    }
+  ],
+  "fontes": [
+    "Tabela Brasileira de Composição de Alimentos (TACO), 4ª edição, NEPA/UNICAMP, 2011.",
+    "Embrapa Hortaliças, publicações sobre o cultivo de inhame e cará no Brasil.",
+    "Luís da Câmara Cascudo, *História da Alimentação no Brasil*, 1967."
+  ],
+  "video": {}
+}

@@ -1,0 +1,51 @@
+{
+  "site": "https://cozinhadosancestrais.com.br",
+  "nome": "Cozinha dos Ancestrais",
+  "autor": "Equipe Cozinha dos Ancestrais",
+  "email": "cozinhadosancestrais@gmail.com",
+  "adsense_client": "",
+  "por_pagina": 24,
+  "categorias": {
+    "sopas-e-caldos": "Sopas e caldos",
+    "pratos-principais": "Pratos principais",
+    "cafe-da-manha": "Café da manhã",
+    "paes-e-bolos": "Pães e bolos",
+    "acompanhamentos": "Acompanhamentos",
+    "chas-e-bebidas": "Chás e bebidas",
+    "doces-da-roca": "Doces da roça"
+  },
+  "ebooks": {
+    "coracao": {
+      "titulo": "Coração Forte & Artérias Limpas",
+      "texto": "Receitas tradicionais pensadas para o coração e a circulação, com ingredientes de feira e letras grandes.",
+      "url": "https://pay.hotmart.com/I108119934E"
+    },
+    "mente": {
+      "titulo": "Mente Jovem & Cérebro Ativo",
+      "texto": "Receitas antigas que alimentam a memória e o foco, fáceis de fazer no dia a dia.",
+      "url": "https://pay.hotmart.com/V108124073N"
+    },
+    "figado": {
+      "titulo": "Fígado Leve & Desintoxicação",
+      "texto": "Pratos leves e caseiros, do jeito que as avós faziam, para dar um descanso ao fígado.",
+      "url": "https://pay.hotmart.com/I108124178K"
+    },
+    "estomago": {
+      "titulo": "Estômago Calmo & Intestino Vivo",
+      "texto": "Caldos, sopas e receitas suaves para quem sofre com azia, refluxo e intestino preso.",
+      "url": "https://pay.hotmart.com/Q108124234X"
+    },
+    "vitalidade": {
+      "titulo": "Vitalidade & Imunidade de Ferro",
+      "texto": "Receitas de energia e disposição para as juntas e a imunidade, com ingredientes simples.",
+      "url": "https://pay.hotmart.com/Q108124349V"
+    },
+    "colecao": {
+      "titulo": "Coleção Ouro — os 5 livros + 2 bônus",
+      "texto": "Todos os e-books da Cozinha dos Ancestrais, mais o Guia de Temperos e Ervas e o livro de Chás Noturnos.",
+      "url": "https://pay.hotmart.com/T108124391Y",
+      "preco_de": "R$ 149,50",
+      "preco": "R$ 39,90"
+    }
+  }
+}
