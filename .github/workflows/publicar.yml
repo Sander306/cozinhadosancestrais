@@ -1,0 +1,57 @@
+# Publica o site no GitHub Pages.
+# Roda a cada envio para o main e todo dia logo depois dos horários das receitas (7h e 17h de Brasília),
+# para que as receitas agendadas entrem no ar sozinhas, mesmo com o computador desligado.
+# O GitHub pode atrasar os agendamentos em alguns minutos nos horários de pico.
+name: Publicar site
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "5 10 * * *"   # 07:05 em Brasília
+    - cron: "5 20 * * *"   # 17:05 em Brasília
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Gerar blog (receitas do dia entram no ar)
+        run: python _ferramentas/gerar_blog.py
+
+      - name: Montar a pasta publicada (sem arquivos internos)
+        run: |
+          mkdir -p _site
+          rsync -a ./ _site/ \
+            --exclude '.git' --exclude '.github' --exclude '_site' \
+            --exclude '_conteudo' --exclude '_ferramentas' --exclude '_brutas' \
+            --exclude '.gitignore' --exclude '*.md'
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - id: deploy
+        uses: actions/deploy-pages@v4
+
+      - name: Avisar Bing e outros buscadores (IndexNow)
+        continue-on-error: true
+        run: python _ferramentas/indexnow.py --recentes

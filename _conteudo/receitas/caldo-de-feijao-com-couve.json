@@ -1,0 +1,155 @@
+{
+  "slug": "caldo-de-feijao-com-couve",
+  "titulo": "Caldo de feijão com couve: cremoso, caseiro e com gosto de fogão a lenha",
+  "titulo_curto": "Caldo de feijão com couve",
+  "titulo_seo": "Caldo de feijão com couve caseiro e cremoso",
+  "descricao": "Receita de caldo de feijão caseiro com couve, cremoso e bem temperado: do remolho ao ponto do caldo, com a história do feijão, variações e como congelar.",
+  "data": "2026-12-07",
+  "hora": "17:00",
+  "categoria": "sopas-e-caldos",
+  "tags": ["caldo de feijão", "caldinho de feijão", "caldo de feijão com couve", "sopa de feijão", "caldo caseiro", "receita de inverno"],
+  "ebook": "vitalidade",
+  "emoji": "🫘",
+  "imagem": "/receitas/img/caldo-de-feijao-com-couve/capa.jpg",
+  "imagem_alt": "Tigela de barro com caldo de feijão marrom e cremoso, com tiras finas de couve refogada e cheiro-verde por cima",
+  "tempo_preparo_min": 20,
+  "tempo_cozimento_min": 45,
+  "rendimento": "6 porções",
+  "dificuldade": "Fácil",
+  "introducao": [
+    "Na casa das avós, nada se perdia, e o feijão da panela grande do almoço muitas vezes virava a janta: batido, engrossado, bem temperado e servido em caneca, com couve fininha por cima. O caldo de feijão é isso, comida simples que esquenta por dentro e deixa a casa inteira com cheiro de cozinha.",
+    "Nesta receita, o caldo é feito do começo, com feijão cozido em casa, e fica **cremoso sem farinha nem amido**: quem engrossa é o próprio feijão batido. A couve entra no fim, cortada bem fininha e só refogada, para ficar verde e crocante.",
+    "Abaixo você encontra a história do feijão na mesa brasileira, o passo a passo do remolho ao ponto do caldo, as variações mais pedidas e como congelar em porções."
+  ],
+  "secoes": [
+    {
+      "titulo": "O feijão na história do Brasil",
+      "paragrafos": [
+        "O feijão comum, que os botânicos chamam de *Phaseolus vulgaris*, é uma planta das Américas. Ele foi domesticado há milhares de anos por povos do México e dos Andes e já era cultivado por diversos povos indígenas quando os europeus chegaram.",
+        "No período colonial, o feijão virou o alimento de quem trabalhava e de quem viajava. Os tropeiros levavam feijão cozido com toucinho e farinha nas longas viagens pelo interior, e o feijão com farinha alimentou gerações nas fazendas e nas cidades. Com o tempo, o feijão com arroz se tornou a base do prato brasileiro, presente todos os dias na maior parte das casas.",
+        "O **caldinho de feijão** ganhou fama nos botequins do Rio de Janeiro e nos bares do Nordeste, servido em copinho como entrada, com torresmo, cebolinha e pimenta. A versão caseira, mais encorpada e com couve, é parente do caldo verde português e da sopa de feijão que muitas famílias faziam com o que sobrava da semana."
+      ]
+    },
+    {
+      "titulo": "Por que esses ingredientes",
+      "paragrafos": [
+        "O **feijão** é uma fonte de proteína vegetal, fibras e ferro, segundo a Tabela Brasileira de Composição de Alimentos (TACO). Para aproveitar melhor o ferro do feijão, a tradição de servir com limão ou com uma fruta cítrica de sobremesa tem razão de ser: a vitamina C ajuda o corpo a absorver o ferro dos vegetais.",
+        "A **couve**, trazida pelos portugueses, é a companheira clássica do feijão na cozinha mineira. Cortada fininha e refogada rapidamente, dá cor, frescor e um amargor leve que equilibra o caldo.",
+        "**Cebola, alho e louro** fazem o tempero de base. O **cominho** é opcional e lembra o caldo dos bares nordestinos. Nesta versão não usamos carne para que o caldo fique mais leve, mas nas variações você vê como incluir bacon ou linguiça."
+      ]
+    }
+  ],
+  "ingredientes": [
+    {
+      "grupo": "Para o feijão",
+      "itens": [
+        "2 xícaras (chá) de feijão carioca ou preto cru (cerca de 350 g)",
+        "2 folhas de louro",
+        "Água para o remolho e para cozinhar (cerca de 1,5 litro)"
+      ]
+    },
+    {
+      "grupo": "Para o caldo",
+      "itens": [
+        "2 colheres (sopa) de azeite ou óleo",
+        "1 cebola grande picada",
+        "4 dentes de alho picados",
+        "½ colher (chá) de cominho em pó (opcional)",
+        "1 ½ colher (chá) de sal, ou a gosto",
+        "Pimenta-do-reino a gosto",
+        "Cheiro-verde picado para finalizar"
+      ]
+    },
+    {
+      "grupo": "Para a couve",
+      "itens": [
+        "4 folhas de couve-manteiga",
+        "1 colher (sopa) de azeite",
+        "1 dente de alho picado",
+        "1 pitada de sal"
+      ]
+    }
+  ],
+  "modo_preparo": [
+    {
+      "titulo": "Deixe o feijão de molho",
+      "texto": "Escolha o feijão, tirando pedrinhas e grãos quebrados, e lave bem. Cubra com bastante água e deixe de molho por 8 a 12 horas (pode ser de um dia para o outro). Descarte a água do remolho e lave de novo: muita gente faz assim para deixar o feijão mais leve e com menos gases."
+    },
+    {
+      "titulo": "Cozinhe na pressão",
+      "texto": "Coloque o feijão na panela de pressão com o louro e água até uns 3 dedos acima dos grãos. Feche, leve ao fogo alto e, quando pegar pressão, abaixe para fogo médio e conte **25 a 30 minutos**. Desligue e espere a pressão sair sozinha antes de abrir. O feijão deve estar bem macio, desmanchando ao apertar com o garfo."
+    },
+    {
+      "titulo": "Bata o feijão",
+      "texto": "Retire as folhas de louro. Bata o feijão com o caldo do cozimento no liquidificador ou com um mixer até ficar bem liso. Se usar liquidificador, bata em partes, com o copo até a metade e a tampa segura com um pano, porque o líquido está quente."
+    },
+    {
+      "titulo": "Faça o refogado",
+      "texto": "Numa panela grande, aqueça o azeite e refogue a cebola em fogo médio por 5 minutos, até ficar dourada. Junte o alho e o cominho e mexa por mais 1 minuto."
+    },
+    {
+      "titulo": "Apure o caldo",
+      "texto": "Despeje o feijão batido sobre o refogado, acrescente o sal e a pimenta e cozinhe em fogo baixo por **10 a 15 minutos**, mexendo de vez em quando para não grudar no fundo. Se ficar grosso demais, junte água quente aos poucos; se ficar ralo, deixe apurar mais um pouco sem tampa."
+    },
+    {
+      "titulo": "Prepare a couve",
+      "texto": "Lave as folhas de couve, tire o talo do meio, enrole as folhas como um charuto e corte em tiras bem finas. Numa frigideira, aqueça o azeite com o alho, junte a couve e o sal e refogue por apenas **1 a 2 minutos**, mexendo, só até murchar e ficar verde brilhante."
+    },
+    {
+      "titulo": "Sirva",
+      "texto": "Prove o caldo e acerte o sal. Sirva bem quente em tigelas ou canecas, com a couve por cima, cheiro-verde picado e, se gostar, umas gotas de limão e pimenta."
+    }
+  ],
+  "dicas": [
+    "**Aproveite o feijão do almoço:** com 4 xícaras de feijão já cozido e temperado, pule os três primeiros passos e comece pelo refogado.",
+    "Para um caldo **mais rústico**, bata só metade do feijão e misture com os grãos inteiros.",
+    "Prefere sem liquidificador? Amasse o feijão cozido com um espremedor de batata ou com a concha, contra a parede da panela.",
+    "**Couve por último**, sempre: se for cozida junto com o caldo, ela escurece e perde o sabor.",
+    "Um fio de azeite cru por cima, na hora de servir, deixa o caldo mais perfumado."
+  ],
+  "substituicoes": [
+    "**Com bacon ou linguiça:** doure 100 g de bacon ou linguiça calabresa picados antes da cebola e use a gordura para o refogado. É a versão de botequim.",
+    "**Com torresmo:** sirva com torresmo crocante por cima, como no caldinho dos bares do Rio.",
+    "**Feijão-preto ou carioca:** os dois funcionam. O preto dá um caldo mais escuro e de sabor mais marcado; o carioca, mais suave.",
+    "**Com abóbora:** cozinhe 1 xícara de abóbora em cubos junto com o feijão e bata tudo; o caldo fica levemente adocicado e mais cremoso.",
+    "**Sem couve:** use espinafre, folhas de mostarda ou ora-pro-nóbis refogados do mesmo jeito."
+  ],
+  "erros_comuns": [
+    "**Abrir a panela de pressão antes da hora.** Espere a pressão sair sozinha ou, com o fogo desligado, até o pino baixar. Nunca force a tampa.",
+    "**Salgar o feijão no cozimento.** O sal na pressão pode deixar os grãos mais duros. Tempere só no refogado.",
+    "**Cozinhar a couve junto com o caldo.** Ela fica escura e amarga. Refogue à parte e coloque na hora de servir.",
+    "**Deixar o caldo grudar.** Depois de batido, o feijão engrossa e queima fácil no fundo. Fogo baixo e mexa de vez em quando."
+  ],
+  "conservacao": [
+    "Sem a couve, o caldo dura até 4 dias na geladeira em pote fechado e até 3 meses no congelador. Congele em porções individuais, já no tamanho de uma refeição.",
+    "O caldo engrossa bastante na geladeira. Para reaquecer, junte um pouco de água quente e mexa bem. Faça a couve na hora de servir."
+  ],
+  "faq": [
+    {
+      "pergunta": "Precisa deixar o feijão de molho?",
+      "resposta": "Não é obrigatório, mas ajuda: o feijão cozinha mais rápido e por igual, e muita gente sente o feijão mais leve. Sem remolho, aumente o tempo de pressão para 35 a 40 minutos."
+    },
+    {
+      "pergunta": "Posso usar feijão de lata?",
+      "resposta": "Pode. Use 2 latas, escorra e lave os grãos para tirar o excesso de sal e o líquido da conserva, e bata com 2 xícaras de água. Tempere com cuidado, provando antes de colocar sal."
+    },
+    {
+      "pergunta": "Como engrossar o caldo de feijão?",
+      "resposta": "Deixe apurar em fogo baixo e sem tampa por mais alguns minutos. Se preferir, bata junto uma batata ou um pedaço de mandioca cozidos. Evite farinha crua, que deixa gosto."
+    },
+    {
+      "pergunta": "Dá para fazer sem panela de pressão?",
+      "resposta": "Dá, numa panela comum tampada, em fogo baixo, por 1h30 a 2h, acrescentando água quente sempre que baixar. Com o remolho, o tempo diminui."
+    },
+    {
+      "pergunta": "Caldo de feijão pode congelar?",
+      "resposta": "Pode, por até 3 meses, sem a couve. Descongele na geladeira de um dia para o outro e reaqueça com um pouco de água."
+    }
+  ],
+  "fontes": [
+    "Tabela Brasileira de Composição de Alimentos (TACO), 4ª edição, NEPA/UNICAMP, 2011.",
+    "Embrapa Arroz e Feijão, publicações sobre a origem e o cultivo do feijão comum no Brasil.",
+    "Luís da Câmara Cascudo, *História da Alimentação no Brasil*, 1967."
+  ],
+  "video": {}
+}

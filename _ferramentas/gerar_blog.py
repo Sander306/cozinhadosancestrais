@@ -20,7 +20,7 @@ import json
 import re
 import shutil
 import sys
-from datetime import date
+from datetime import date, datetime, timedelta, timezone
 from html import escape
 from pathlib import Path
 
@@ -28,6 +28,9 @@ RAIZ = Path(__file__).resolve().parent.parent
 CONTEUDO = RAIZ / "_conteudo"
 CFG = json.loads((CONTEUDO / "config.json").read_text(encoding="utf-8"))
 SITE = CFG["site"].rstrip("/")
+BRASILIA = timezone(timedelta(hours=-3))   # o Brasil não tem mais horário de verão
+AGORA = datetime.now(BRASILIA)
+HOJE = AGORA.date()
 MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto",
          "setembro", "outubro", "novembro", "dezembro"]
 
@@ -167,7 +170,7 @@ document.getElementById('cookies-ok').onclick=function(){localStorage.setItem('c
         <li><a href="/politica-de-privacidade/">Política de Privacidade</a></li>
         <li><a href="/termos-de-uso/">Termos de Uso e aviso de saúde</a></li>
       </ul>
-      <small>© {date.today().year} Cozinha dos Ancestrais.</small>
+      <small>© {HOJE.year} Cozinha dos Ancestrais.</small>
     </div>
   </div>
 </footer>
@@ -195,7 +198,7 @@ document.getElementById('cookies-ok').onclick=function(){localStorage.setItem('c
         <li><a href="/termos-de-uso/">Termos de Uso e aviso de saúde</a></li>
         <li><a href="/#catalogo">Nossos e-books</a></li>
       </ul>
-      <small>© {date.today().year} Cozinha dos Ancestrais. As receitas e textos têm caráter informativo e não substituem orientação médica ou de nutricionista.</small>
+      <small>© {HOJE.year} Cozinha dos Ancestrais. As receitas e textos têm caráter informativo e não substituem orientação médica ou de nutricionista.</small>
     </div>
   </div>
 </footer>
@@ -216,7 +219,7 @@ def anuncio():
 # ---------- receitas ----------
 
 def carregar_receitas():
-    hoje = date.today().isoformat()
+    agora = AGORA.strftime("%Y-%m-%dT%H:%M")
     receitas, agendadas = [], []
     for arq in sorted((CONTEUDO / "receitas").glob("*.json")):
         r = json.loads(arq.read_text(encoding="utf-8"))
@@ -228,8 +231,10 @@ def carregar_receitas():
             sys.exit(f"ERRO em {arq.name}: categoria '{r['categoria']}' não existe em config.json")
         if r.get("ebook") and r["ebook"] not in CFG["ebooks"]:
             sys.exit(f"ERRO em {arq.name}: ebook '{r['ebook']}' não existe em config.json")
-        (agendadas if r["data"] > hoje else receitas).append(r)
-    receitas.sort(key=lambda r: (r["data"], r["slug"]), reverse=True)
+        r.setdefault("hora", "07:00")
+        (agendadas if f'{r["data"]}T{r["hora"]}' > agora else receitas).append(r)
+    receitas.sort(key=lambda r: (r["data"], r["hora"], r["slug"]), reverse=True)
+    agendadas.sort(key=lambda r: (r["data"], r["hora"]))
     return receitas, agendadas
 
 
@@ -520,7 +525,7 @@ def paginas_institucionais():
                     k, v = parte.split(":", 1)
                     meta[k.strip()] = v.strip()
             texto = texto[m.end():]
-        texto = texto.replace("{{email}}", escape(CFG["email"])).replace("{{data}}", data_extenso(date.today().isoformat()))
+        texto = texto.replace("{{email}}", escape(CFG["email"])).replace("{{data}}", data_extenso(CFG.get("data_politicas", HOJE.isoformat())))
         url = f"/{arq.stem}/"
         loja = meta.get("modo") == "loja"
         html = (head(f"{meta.get('titulo', arq.stem)} | Cozinha dos Ancestrais", meta.get("descricao", ""), url, loja=loja)
@@ -548,10 +553,9 @@ def sitemap(entradas):
 
 def feed(receitas):
     from email.utils import format_datetime
-    from datetime import datetime, timezone
     itens = []
     for r in receitas[:30]:
-        quando = format_datetime(datetime.fromisoformat(r["data"] + "T08:00:00-03:00"))
+        quando = format_datetime(datetime.fromisoformat(f'{r["data"]}T{r["hora"]}:00-03:00'))
         img = imagem_receita(r)
         enc = f'<enclosure url="{SITE}{img}" type="image/jpeg" length="0"/>' if img else ""
         itens.append(f"""  <item>
@@ -602,8 +606,7 @@ def main():
             if item.name != "img":
                 shutil.rmtree(item) if item.is_dir() else item.unlink()
 
-    hoje = date.today().isoformat()
-    entradas = [("/", hoje)]
+    entradas = [("/", None)]
     for r in receitas:
         gravar(url_receita(r), pagina_receita(r, receitas))
         entradas.append((url_receita(r), r.get("atualizado", r["data"]), imagem_receita(r)))
@@ -625,7 +628,7 @@ def main():
 
     print(f"{len(receitas)} receita(s) publicada(s), {len(agendadas)} agendada(s).")
     for r in agendadas:
-        print(f"  agendada: {r['data']}  {r['slug']}")
+        print(f"  agendada: {r['data']} {r['hora']}  {r['slug']}")
     sem_foto = [r["slug"] for r in receitas if not imagem_receita(r)]
     if sem_foto:
         print(f"AVISO: sem foto principal: {', '.join(sem_foto)}")

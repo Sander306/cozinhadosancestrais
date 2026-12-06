@@ -1,0 +1,137 @@
+{
+  "slug": "cuscuz-nordestino-de-milho",
+  "titulo": "Cuscuz nordestino de milho: fofinho, na cuscuzeira e do jeito do sertão",
+  "titulo_curto": "Cuscuz nordestino de milho",
+  "titulo_seo": "Cuscuz nordestino fofinho na cuscuzeira (receita tradicional)",
+  "descricao": "Como fazer cuscuz nordestino de flocão fofinho na cuscuzeira: o ponto da hidratação, o tempo de vapor, a história do prato e jeitos de servir.",
+  "data": "2026-12-07",
+  "hora": "07:00",
+  "categoria": "cafe-da-manha",
+  "tags": ["cuscuz nordestino", "cuscuz de flocão", "como fazer cuscuz", "cuscuz na cuscuzeira", "café da manhã nordestino", "cuscuz fofinho"],
+  "ebook": "vitalidade",
+  "emoji": "🌽",
+  "imagem": "/receitas/img/cuscuz-nordestino-de-milho/capa.jpg",
+  "imagem_alt": "Cuscuz nordestino de milho amarelo, desenformado num prato, com manteiga derretendo por cima e ovo frito ao lado",
+  "tempo_preparo_min": 15,
+  "tempo_cozimento_min": 15,
+  "rendimento": "4 porções",
+  "dificuldade": "Fácil",
+  "introducao": [
+    "No Nordeste, o dia começa com o chiado da cuscuzeira no fogo. O cheiro de milho cozido no vapor espalha pela casa antes de o café ficar pronto, e o cuscuz chega à mesa ainda soltando fumaça, pedindo manteiga, ovo, queijo coalho ou só uma xícara de leite quente.",
+    "Parece simples, e é. Mas quem já fez cuscuz sabe que ele pode sair fofinho e úmido ou duro e esfarelado, e a diferença está em dois detalhes: **a quantidade de água na hora de hidratar o flocão** e **não apertar a massa na cuscuzeira**. Nesta receita você vai acertar os dois.",
+    "Mais abaixo estão a história de como um prato do norte da África virou o café da manhã do sertão, as variações regionais, os erros que mais estragam o cuscuz e as respostas para as dúvidas mais comuns."
+  ],
+  "secoes": [
+    {
+      "titulo": "De onde vem o cuscuz",
+      "paragrafos": [
+        "O cuscuz nasceu no norte da África, entre os povos berberes do Magrebe, a região que hoje inclui o Marrocos, a Argélia e a Tunísia. Lá ele era, e ainda é, feito com sêmola de trigo cozida no vapor, numa panela de dois andares: embaixo ferve o caldo, em cima a sêmola cozinha com o vapor que sobe.",
+        "Os portugueses conheceram o prato pelo contato com os povos muçulmanos da Península Ibérica e da costa africana, e o trouxeram para o Brasil no período colonial. Aqui, o trigo era caro e raro. Quem cozinhava trocou a sêmola pelo que havia de sobra: **o milho**, planta das Américas que os povos indígenas já cultivavam havia milhares de anos, e também a mandioca e a tapioca.",
+        "A técnica ficou a mesma, a panela de vapor virou a cuscuzeira de alumínio ou de barro, e o cuscuz de milho se espalhou pelo Nordeste até virar símbolo da região. O folclorista Luís da Câmara Cascudo registrou o cuscuz como um dos pratos mais populares do Brasil, presente da mesa do sertanejo à dos engenhos.",
+        "**E o cuscuz paulista?** É outro prato com a mesma origem: lá o milho é cozido com caldo, legumes e sardinha e servido moldado, como uma torta. O nordestino é o mais simples, feito só de milho, sal e água, e por isso combina com tudo."
+      ]
+    },
+    {
+      "titulo": "Por que esses ingredientes",
+      "paragrafos": [
+        "O **flocão** é o milho em flocos já pré-cozidos, próprio para cuscuz. Ele absorve a água sem empapar e cozinha rápido no vapor. É diferente do fubá, que é moído fino e vira angu ou bolo. Muitas marcas trazem na embalagem a informação \"enriquecida com ferro e ácido fólico\", porque a Anvisa exige esse enriquecimento nas farinhas de milho vendidas no Brasil.",
+        "O milho é uma fonte de carboidratos e de fibras, segundo a Tabela Brasileira de Composição de Alimentos (TACO), e por isso o cuscuz é um café da manhã que dá sustância. Servido com ovo ou queijo, a refeição ganha proteína e fica ainda mais completa.",
+        "O **sal** entra na água, e não por cima, para temperar por igual. A **manteiga** no final é opcional, mas é ela que faz o cuscuz brilhar."
+      ]
+    }
+  ],
+  "ingredientes": [
+    {
+      "grupo": "",
+      "itens": [
+        "2 xícaras (chá) de flocão de milho (cerca de 200 g)",
+        "1 xícara (chá) de água em temperatura ambiente (240 ml), mais um pouco se precisar",
+        "1 colher (chá) rasa de sal",
+        "Água para a parte de baixo da cuscuzeira",
+        "Para servir (opcional): 1 colher (sopa) de manteiga, ovos fritos, queijo coalho assado ou leite quente"
+      ]
+    }
+  ],
+  "modo_preparo": [
+    {
+      "titulo": "Tempere a água",
+      "texto": "Numa tigela, dissolva o sal na água. Assim o cuscuz fica salgado por igual, sem pontos mais salgados."
+    },
+    {
+      "titulo": "Hidrate o flocão",
+      "texto": "Coloque o flocão numa tigela grande e vá despejando a água salgada aos poucos, mexendo com a ponta dos dedos ou com um garfo. O ponto certo é de **farofa úmida**: ao apertar um punhado, ele forma um bolinho que se desmancha quando você abre a mão. Se ainda estiver seco e solto, acrescente água de colher em colher."
+    },
+    {
+      "titulo": "Deixe descansar",
+      "texto": "Cubra a tigela com um pano e deixe o flocão descansar por **10 minutos**. Nesse tempo os flocos absorvem a água por dentro, e é isso que deixa o cuscuz macio. Depois do descanso, solte a massa com um garfo para desfazer os grumos."
+    },
+    {
+      "titulo": "Prepare a cuscuzeira",
+      "texto": "Coloque água na parte de baixo da cuscuzeira, até uns 2 dedos de altura, sem encostar no fundo furado. Leve ao fogo alto até ferver."
+    },
+    {
+      "titulo": "Encha sem apertar",
+      "texto": "Coloque o flocão hidratado na parte de cima da cuscuzeira **sem apertar**, só espalhando com a colher. A massa precisa de espaço para o vapor passar. Tampe."
+    },
+    {
+      "titulo": "Cozinhe no vapor",
+      "texto": "Quando o vapor começar a sair pela tampa, abaixe para fogo médio e conte de **10 a 15 minutos**. O cuscuz está pronto quando muda de cor, fica de um amarelo mais vivo, e sai inteiro da lateral se você passar uma faca."
+    },
+    {
+      "titulo": "Desenforme e sirva",
+      "texto": "Desligue o fogo, espere 2 minutos e vire o cuscuz num prato (use um pano para segurar a cuscuzeira, que fica muito quente). Sirva na hora, com manteiga por cima e o acompanhamento que preferir."
+    }
+  ],
+  "dicas": [
+    "**Não pule o descanso de 10 minutos.** Cuscuz feito com flocão recém-molhado fica com o meio cru e duro.",
+    "Se sua cuscuzeira for pequena, faça o cuscuz em duas levas. Cuscuzeira lotada cozinha mal no meio.",
+    "Para um cuscuz mais **macio e úmido**, que muita gente prefere para comer com leite, use até 1 ¼ xícara de água na hidratação.",
+    "Ficou com o meio cru? Volte ao fogo por mais 5 minutos. Se a água de baixo secou, acrescente mais, sempre quente.",
+    "Para um cuscuz mais rico, misture ao flocão hidratado 2 colheres (sopa) de coco ralado ou um pouco de queijo coalho picado antes de cozinhar."
+  ],
+  "substituicoes": [
+    "**Cuscuz com ovo:** abra um buraco no meio da massa já na cuscuzeira e quebre 1 ou 2 ovos ali dentro; eles cozinham no vapor junto com o milho.",
+    "**Cuscuz recheado:** coloque metade da massa, uma camada de carne-seca desfiada, frango ou queijo, e cubra com o resto da massa.",
+    "**Com leite de coco:** troque metade da água por leite de coco. Fica perfumado e um pouco adocicado, como em muitas casas do litoral.",
+    "**Sem cuscuzeira:** use uma panela com água e, por cima, um escorredor de metal que encaixe bem; cubra o milho com um pano limpo e tampe. É o antigo \"cuscuz de pano\".",
+    "**Cuscuz de milho de verdade:** em algumas regiões ainda se faz com milho seco pilado em casa. O flocão é a versão prática do mesmo prato."
+  ],
+  "erros_comuns": [
+    "**Colocar água demais.** O flocão encharcado vira uma massa pesada e grudenta. Vá aos poucos até o ponto de farofa úmida.",
+    "**Apertar a massa na cuscuzeira.** O vapor não passa e o cuscuz sai duro por fora e cru no meio.",
+    "**Deixar a água de baixo encostar no milho.** O fundo fica empapado. A água deve ficar abaixo da parte furada.",
+    "**Tirar do fogo antes da hora.** Conte o tempo só depois que o vapor aparecer pela tampa."
+  ],
+  "conservacao": [
+    "O cuscuz é melhor feito na hora, mas o que sobrar dura até 2 dias na geladeira, em pote fechado.",
+    "Para reaquecer, borrife um pouco de água e volte à cuscuzeira por 5 minutos, ou aqueça numa frigideira com manteiga até dourar: o \"cuscuz frito\" do dia seguinte é tão bom quanto o fresco. Não recomendamos congelar, porque ele perde a textura."
+  ],
+  "faq": [
+    {
+      "pergunta": "Qual a diferença entre flocão e fubá?",
+      "resposta": "O flocão é o milho em flocos grossos e pré-cozidos, próprio para cuscuz. O fubá é o milho moído fino, usado em angu, polenta e bolo. Com fubá o cuscuz fica empapado e pesado."
+    },
+    {
+      "pergunta": "Por que meu cuscuz fica duro?",
+      "resposta": "Normalmente é falta de água na hidratação, falta de descanso antes de cozinhar ou massa apertada na cuscuzeira. Acerte o ponto de farofa úmida, espere 10 minutos e coloque a massa solta."
+    },
+    {
+      "pergunta": "Dá para fazer cuscuz no micro-ondas?",
+      "resposta": "Dá. Hidrate o flocão do mesmo jeito, coloque num refratário com tampa sem apertar e leve por 3 a 4 minutos na potência alta. Fica bom, mas menos soltinho que na cuscuzeira."
+    },
+    {
+      "pergunta": "Quanto rende 500 g de flocão?",
+      "resposta": "Um pacote de 500 g rende um cuscuz grande, para 8 a 10 porções. Nesta receita usamos 200 g, que servem bem 4 pessoas."
+    },
+    {
+      "pergunta": "Cuscuz nordestino leva leite?",
+      "resposta": "Na massa, não: só flocão, água e sal. O leite entra na hora de comer, por cima do cuscuz quente, num prato fundo. É o \"cuscuz com leite\" de muitas infâncias."
+    }
+  ],
+  "fontes": [
+    "Luís da Câmara Cascudo, *História da Alimentação no Brasil*, 1967.",
+    "Tabela Brasileira de Composição de Alimentos (TACO), 4ª edição, NEPA/UNICAMP, 2011.",
+    "Agência Nacional de Vigilância Sanitária (Anvisa), RDC nº 150/2017, sobre o enriquecimento das farinhas de trigo e de milho com ferro e ácido fólico."
+  ],
+  "video": {}
+}
