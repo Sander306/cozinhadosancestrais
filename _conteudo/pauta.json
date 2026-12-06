@@ -1,65 +1,605 @@
 {
-  "_como_usar": "Lista de receitas a escrever, na ordem. A skill publicar-receitas pega as primeiras que ainda não têm arquivo em _conteudo/receitas/<slug>.json. Pode reordenar, apagar ou acrescentar à vontade. Alterne categorias: nunca duas do mesmo tipo seguidas.",
-  "receitas": [
-    {"slug": "cuscuz-nordestino-de-milho", "prato": "Cuscuz nordestino de milho (flocão) na cuscuzeira", "categoria": "cafe-da-manha", "ebook": "vitalidade"},
-    {"slug": "caldo-de-feijao-com-couve", "prato": "Caldo de feijão caseiro com couve", "categoria": "sopas-e-caldos", "ebook": "vitalidade"},
-    {"slug": "cha-de-erva-cidreira-com-capim-santo", "prato": "Chá de erva-cidreira com capim-santo", "categoria": "chas-e-bebidas", "ebook": "colecao"},
-    {"slug": "frango-com-quiabo-mineiro", "prato": "Frango com quiabo mineiro", "categoria": "pratos-principais", "ebook": "coracao"},
-    {"slug": "bolo-de-fuba-cremoso", "prato": "Bolo de fubá cremoso de vó", "categoria": "paes-e-bolos", "ebook": "colecao"},
-    {"slug": "angu-de-fuba", "prato": "Angu de fubá mole, do jeito da roça", "categoria": "acompanhamentos", "ebook": "estomago"},
-    {"slug": "canjica-branca-com-amendoim", "prato": "Canjica branca (mungunzá) com amendoim", "categoria": "doces-da-roca", "ebook": "colecao"},
-    {"slug": "canja-de-galinha-caipira", "prato": "Canja de galinha caipira", "categoria": "sopas-e-caldos", "ebook": "estomago"},
-    {"slug": "tapioca-com-coco", "prato": "Tapioca de goma com coco ralado", "categoria": "cafe-da-manha", "ebook": "estomago"},
-    {"slug": "moqueca-capixaba-de-peixe", "prato": "Moqueca capixaba de peixe na panela de barro", "categoria": "pratos-principais", "ebook": "coracao"},
-    {"slug": "pao-de-queijo-mineiro", "prato": "Pão de queijo mineiro com polvilho azedo", "categoria": "paes-e-bolos", "ebook": "colecao"},
-    {"slug": "farofa-de-banana-da-terra", "prato": "Farofa de banana-da-terra", "categoria": "acompanhamentos", "ebook": "vitalidade"},
-    {"slug": "cha-de-boldo", "prato": "Chá de boldo: como as avós preparavam", "categoria": "chas-e-bebidas", "ebook": "figado"},
-    {"slug": "doce-de-abobora-com-coco", "prato": "Doce de abóbora com coco em pedaços", "categoria": "doces-da-roca", "ebook": "colecao"},
-    {"slug": "sopa-de-mandioquinha", "prato": "Sopa de mandioquinha (batata-baroa) com frango", "categoria": "sopas-e-caldos", "ebook": "estomago"},
-    {"slug": "vaca-atolada", "prato": "Vaca atolada (costela com mandioca)", "categoria": "pratos-principais", "ebook": "vitalidade"},
-    {"slug": "mingau-de-aveia-com-banana", "prato": "Mingau de aveia com banana e canela", "categoria": "cafe-da-manha", "ebook": "coracao"},
-    {"slug": "pao-caseiro-de-batata-doce", "prato": "Pão caseiro de batata-doce", "categoria": "paes-e-bolos", "ebook": "vitalidade"},
-    {"slug": "couve-a-mineira", "prato": "Couve refogada à mineira", "categoria": "acompanhamentos", "ebook": "figado"},
-    {"slug": "quentao-de-festa-junina", "prato": "Quentão sem álcool de gengibre e cravo", "categoria": "chas-e-bebidas", "ebook": "colecao"},
-    {"slug": "arroz-doce-de-panela", "prato": "Arroz-doce de panela com canela", "categoria": "doces-da-roca", "ebook": "colecao"},
-    {"slug": "caldo-verde", "prato": "Caldo verde com couve e batata", "categoria": "sopas-e-caldos", "ebook": "coracao"},
-    {"slug": "galinhada-goiana", "prato": "Galinhada goiana com açafrão-da-terra", "categoria": "pratos-principais", "ebook": "vitalidade"},
-    {"slug": "beiju-de-mandioca", "prato": "Beiju de mandioca (receita indígena)", "categoria": "cafe-da-manha", "ebook": "estomago"},
-    {"slug": "broa-de-milho-mineira", "prato": "Broa de milho mineira", "categoria": "paes-e-bolos", "ebook": "colecao"},
-    {"slug": "pirao-de-peixe", "prato": "Pirão de peixe com farinha de mandioca", "categoria": "acompanhamentos", "ebook": "estomago"},
-    {"slug": "cha-de-camomila-com-erva-doce", "prato": "Chá de camomila com erva-doce para a noite", "categoria": "chas-e-bebidas", "ebook": "estomago"},
-    {"slug": "pacoca-de-pilao", "prato": "Paçoca de amendoim de pilão", "categoria": "doces-da-roca", "ebook": "mente"},
-    {"slug": "sopa-de-abobora-com-gengibre", "prato": "Sopa de abóbora cabotiá com gengibre", "categoria": "sopas-e-caldos", "ebook": "figado"},
-    {"slug": "feijao-tropeiro", "prato": "Feijão tropeiro mineiro", "categoria": "pratos-principais", "ebook": "vitalidade"},
-    {"slug": "cuscuz-de-tapioca", "prato": "Cuscuz de tapioca com leite de coco", "categoria": "cafe-da-manha", "ebook": "colecao"},
-    {"slug": "bolo-de-mandioca", "prato": "Bolo de mandioca (macaxeira) com coco", "categoria": "paes-e-bolos", "ebook": "colecao"},
-    {"slug": "quibebe-de-abobora", "prato": "Quibebe de abóbora", "categoria": "acompanhamentos", "ebook": "coracao"},
-    {"slug": "suco-verde-de-couve-com-limao", "prato": "Suco verde de couve, limão e gengibre", "categoria": "chas-e-bebidas", "ebook": "figado"},
-    {"slug": "doce-de-leite-de-tacho", "prato": "Doce de leite de tacho caseiro", "categoria": "doces-da-roca", "ebook": "colecao"},
-    {"slug": "sopa-de-legumes-da-roca", "prato": "Sopa de legumes da roça com macarrão de letrinha", "categoria": "sopas-e-caldos", "ebook": "vitalidade"},
-    {"slug": "peixe-assado-na-folha-de-bananeira", "prato": "Peixe assado na folha de bananeira", "categoria": "pratos-principais", "ebook": "mente"},
-    {"slug": "cuscuz-paulista", "prato": "Cuscuz paulista de sardinha", "categoria": "pratos-principais", "ebook": "mente"},
-    {"slug": "biscoito-de-polvilho", "prato": "Biscoito de polvilho assado", "categoria": "paes-e-bolos", "ebook": "colecao"},
-    {"slug": "maxixe-refogado", "prato": "Maxixe refogado com tomate", "categoria": "acompanhamentos", "ebook": "figado"},
-    {"slug": "mate-gelado-com-limao", "prato": "Chá mate gelado com limão, do jeito antigo", "categoria": "chas-e-bebidas", "ebook": "mente"},
-    {"slug": "cocada-de-forno", "prato": "Cocada de forno", "categoria": "doces-da-roca", "ebook": "colecao"},
-    {"slug": "caldo-de-mocoto", "prato": "Caldo de mocotó", "categoria": "sopas-e-caldos", "ebook": "vitalidade"},
-    {"slug": "baiao-de-dois", "prato": "Baião de dois cearense", "categoria": "pratos-principais", "ebook": "vitalidade"},
-    {"slug": "pamonha-de-milho-verde", "prato": "Pamonha de milho verde salgada", "categoria": "cafe-da-manha", "ebook": "colecao"},
-    {"slug": "pao-de-milho-com-erva-doce", "prato": "Pão de milho com erva-doce", "categoria": "paes-e-bolos", "ebook": "colecao"},
-    {"slug": "jilo-refogado", "prato": "Jiló refogado sem amargor", "categoria": "acompanhamentos", "ebook": "figado"},
-    {"slug": "cha-de-hibisco-com-canela", "prato": "Chá de hibisco com canela", "categoria": "chas-e-bebidas", "ebook": "coracao"},
-    {"slug": "pe-de-moleque", "prato": "Pé de moleque de rapadura", "categoria": "doces-da-roca", "ebook": "mente"},
-    {"slug": "sopa-de-ervilha-seca", "prato": "Sopa de ervilha seca com legumes", "categoria": "sopas-e-caldos", "ebook": "coracao"},
-    {"slug": "escondidinho-de-carne-seca", "prato": "Escondidinho de carne-seca com mandioca", "categoria": "pratos-principais", "ebook": "vitalidade"},
-    {"slug": "ovos-mexidos-com-cheiro-verde", "prato": "Ovos caipiras mexidos com cheiro-verde e tomate", "categoria": "cafe-da-manha", "ebook": "mente"},
-    {"slug": "rosca-de-coco", "prato": "Rosca doce de coco da padaria antiga", "categoria": "paes-e-bolos", "ebook": "colecao"},
-    {"slug": "abobrinha-refogada-com-ovos", "prato": "Abobrinha refogada com ovos", "categoria": "acompanhamentos", "ebook": "estomago"},
-    {"slug": "cha-de-gengibre-com-limao-e-mel", "prato": "Chá de gengibre com limão e mel", "categoria": "chas-e-bebidas", "ebook": "vitalidade"},
-    {"slug": "goiabada-cascao", "prato": "Goiabada cascão caseira", "categoria": "doces-da-roca", "ebook": "colecao"},
-    {"slug": "sopa-de-fuba-com-couve", "prato": "Sopa de fubá com couve (sopa de mulher parida)", "categoria": "sopas-e-caldos", "ebook": "estomago"},
-    {"slug": "sardinha-assada-com-limao", "prato": "Sardinha assada com limão e alho", "categoria": "pratos-principais", "ebook": "mente"},
-    {"slug": "pao-de-forma-integral-caseiro", "prato": "Pão integral caseiro de fermentação lenta", "categoria": "paes-e-bolos", "ebook": "coracao"},
-    {"slug": "banana-assada-com-canela", "prato": "Banana-da-terra assada com canela", "categoria": "doces-da-roca", "ebook": "estomago"}
-  ]
+ "_como_usar": "Receitas dos e-books liberadas no blog (15 por e-book), na ordem de publicação: 1 por dia às 7h. A skill publicar-receitas pega as primeiras que ainda não têm arquivo em _conteudo/receitas/<slug>.json. Texto original de cada receita: pasta ebooks-texto (fora do site). Depois destas 75, usar pauta-reserva.json.",
+ "receitas": [
+  {
+   "slug": "cha-de-hibisco-com-canela",
+   "prato": "Chá de hibisco com canela",
+   "titulo_no_ebook": "Chá Vermelho de Hibisco com Canela em Rama",
+   "ebook": "coracao",
+   "numero": 43,
+   "categoria": "chas-e-bebidas"
+  },
+  {
+   "slug": "sardinha-assada-no-forno-com-ervas",
+   "prato": "Sardinha assada no forno com ervas",
+   "titulo_no_ebook": "Sardinha Assada no Forno com Ervas Aromáticas",
+   "ebook": "mente",
+   "numero": 12,
+   "categoria": "pratos-principais"
+  },
+  {
+   "slug": "cha-de-gengibre-com-casca-de-maca",
+   "prato": "Chá de gengibre com casca de maçã",
+   "titulo_no_ebook": "Infusão de Gengibre Leve com Casca de Maçã",
+   "ebook": "estomago",
+   "numero": 47,
+   "categoria": "chas-e-bebidas"
+  },
+  {
+   "slug": "iscas-de-figado-acebolado-com-vinagre",
+   "prato": "Iscas de fígado acebolado com vinagre",
+   "titulo_no_ebook": "Iscas de Fígado Salteadas com Vinagre de Maçã",
+   "ebook": "vitalidade",
+   "numero": 16,
+   "categoria": "pratos-principais"
+  },
+  {
+   "slug": "sopa-de-lentilha-com-espinafre",
+   "prato": "Sopa de lentilha com espinafre",
+   "titulo_no_ebook": "Sopa Escura de Lentilhas com Espinafre Caipira",
+   "ebook": "mente",
+   "numero": 6,
+   "categoria": "sopas-e-caldos"
+  },
+  {
+   "slug": "peixe-branco-no-vapor-com-alho-poro",
+   "prato": "Peixe branco no vapor com alho-poró",
+   "titulo_no_ebook": "Filé de Peixe Branco com Alho-Poró e Azeite",
+   "ebook": "figado",
+   "numero": 11,
+   "categoria": "pratos-principais"
+  },
+  {
+   "slug": "chucrute-caseiro-suave",
+   "prato": "Chucrute caseiro suave",
+   "titulo_no_ebook": "Chucrute Suave de Repolho Branco (Pouco Sal)",
+   "ebook": "estomago",
+   "numero": 37,
+   "categoria": "temperos-e-conservas"
+  },
+  {
+   "slug": "almondegas-com-aveia-ao-molho-de-tomate",
+   "prato": "Almôndegas com aveia ao molho de tomate",
+   "titulo_no_ebook": "Almôndegas Rústicas com Coração de Aveia",
+   "ebook": "coracao",
+   "numero": 17,
+   "categoria": "pratos-principais"
+  },
+  {
+   "slug": "suco-de-beterraba-com-laranja-e-gengibre",
+   "prato": "Suco de beterraba com laranja e gengibre",
+   "titulo_no_ebook": "Suco Vivo de Beterraba com Laranja e Gengibre",
+   "ebook": "vitalidade",
+   "numero": 49,
+   "categoria": "chas-e-bebidas"
+  },
+  {
+   "slug": "sal-de-ervas-com-gergelim",
+   "prato": "Sal de ervas com gergelim (gersal)",
+   "titulo_no_ebook": "Sal de Ervas Aromáticas (Gersal Ancestral)",
+   "ebook": "coracao",
+   "numero": 38,
+   "categoria": "temperos-e-conservas"
+  },
+  {
+   "slug": "sopa-de-beterraba-com-folhas",
+   "prato": "Sopa de Beterraba com Folhas (Borscht)",
+   "titulo_no_ebook": "Sopa de Beterraba com Folhas (Borscht)",
+   "ebook": "coracao",
+   "numero": 2,
+   "categoria": "sopas-e-caldos"
+  },
+  {
+   "slug": "ovos-caipiras-mexidos-na-manteiga-com-curcuma",
+   "prato": "Ovos Caipiras Mexidos na Manteiga com Cúrcuma",
+   "titulo_no_ebook": "Ovos Caipiras Mexidos na Manteiga com Cúrcuma",
+   "ebook": "mente",
+   "numero": 11,
+   "categoria": "cafe-da-manha"
+  },
+  {
+   "slug": "canja-reconfortante-com-arroz-integral-e-cenoura",
+   "prato": "Canja Reconfortante com Arroz Integral e Cenoura",
+   "titulo_no_ebook": "Canja Reconfortante com Arroz Integral e Cenoura",
+   "ebook": "estomago",
+   "numero": 3,
+   "categoria": "sopas-e-caldos"
+  },
+  {
+   "slug": "caldo-tradicional-de-mocoto-com-curcuma",
+   "prato": "Caldo Tradicional de Mocotó com Cúrcuma e Louro",
+   "titulo_no_ebook": "Caldo Tradicional de Mocotó com Cúrcuma e Louro",
+   "ebook": "vitalidade",
+   "numero": 1,
+   "categoria": "sopas-e-caldos"
+  },
+  {
+   "slug": "sopa-verde-de-chicoria-com-limao-caipira",
+   "prato": "Sopa Verde de Chicória com Limão Caipira",
+   "titulo_no_ebook": "Sopa Verde de Chicória com Limão Caipira",
+   "ebook": "figado",
+   "numero": 2,
+   "categoria": "sopas-e-caldos"
+  },
+  {
+   "slug": "sopa-de-feijao-branco-com-espinafre",
+   "prato": "Sopa de Feijão Branco com Espinafre",
+   "titulo_no_ebook": "Sopa de Feijão Branco com Espinafre",
+   "ebook": "coracao",
+   "numero": 6,
+   "categoria": "sopas-e-caldos"
+  },
+  {
+   "slug": "file-de-peixe-com-crosta-de-nozes",
+   "prato": "Filé de Peixe com Crosta de Nozes e Castanhas",
+   "titulo_no_ebook": "Filé de Peixe com Crosta de Nozes e Castanhas",
+   "ebook": "mente",
+   "numero": 14,
+   "categoria": "pratos-principais"
+  },
+  {
+   "slug": "creme-aveludado-de-abobora-com-erva-doce",
+   "prato": "Creme Aveludado de Abóbora com Erva-Doce",
+   "titulo_no_ebook": "Creme Aveludado de Abóbora com Erva-Doce",
+   "ebook": "estomago",
+   "numero": 4,
+   "categoria": "sopas-e-caldos"
+  },
+  {
+   "slug": "canja-dourada-de-galinha-caipira-com-alho",
+   "prato": "Canja Dourada de Galinha Caipira com Alho Farto",
+   "titulo_no_ebook": "Canja Dourada de Galinha Caipira com Alho Farto",
+   "ebook": "vitalidade",
+   "numero": 2,
+   "categoria": "sopas-e-caldos"
+  },
+  {
+   "slug": "creme-leve-de-couve-flor-com-salsa",
+   "prato": "Creme Leve de Couve-Flor com Salsa Fresca",
+   "titulo_no_ebook": "Creme Leve de Couve-Flor com Salsa Fresca",
+   "ebook": "figado",
+   "numero": 4,
+   "categoria": "sopas-e-caldos"
+  },
+  {
+   "slug": "frango-ensopado-com-quiabo-da-roca",
+   "prato": "Frango Ensopado com Quiabo da Roça",
+   "titulo_no_ebook": "Frango Ensopado com Quiabo da Roça",
+   "ebook": "coracao",
+   "numero": 13,
+   "categoria": "pratos-principais"
+  },
+  {
+   "slug": "ovos-pochados-sobre-cama-de-espinafre",
+   "prato": "Ovos Pochados sobre Cama de Espinafre e Alho",
+   "titulo_no_ebook": "Ovos Pochados sobre Cama de Espinafre e Alho",
+   "ebook": "mente",
+   "numero": 17,
+   "categoria": "cafe-da-manha"
+  },
+  {
+   "slug": "sopa-de-batata-doce-com-folhas",
+   "prato": "Sopa de Batata-Doce com Folhas de Couve",
+   "titulo_no_ebook": "Sopa de Batata-Doce com Folhas de Couve",
+   "ebook": "estomago",
+   "numero": 6,
+   "categoria": "sopas-e-caldos"
+  },
+  {
+   "slug": "caldo-de-peixe-com-camarao-seco",
+   "prato": "Caldo de Peixe com Camarão Seco e Coentro",
+   "titulo_no_ebook": "Caldo de Peixe com Camarão Seco e Coentro",
+   "ebook": "vitalidade",
+   "numero": 5,
+   "categoria": "sopas-e-caldos"
+  },
+  {
+   "slug": "sopa-leve-de-agriao-com-mandioca-amassada",
+   "prato": "Sopa Leve de Agrião com Mandioca Amassada",
+   "titulo_no_ebook": "Sopa Leve de Agrião com Mandioca Amassada",
+   "ebook": "figado",
+   "numero": 8,
+   "categoria": "sopas-e-caldos"
+  },
+  {
+   "slug": "peixe-branco-ao-molho-de-tomate-rustico",
+   "prato": "Peixe Branco ao Molho de Tomate Rústico",
+   "titulo_no_ebook": "Peixe Branco ao Molho de Tomate Rústico",
+   "ebook": "coracao",
+   "numero": 14,
+   "categoria": "temperos-e-conservas"
+  },
+  {
+   "slug": "atum-fresco-selado-na-frigideira-com-gergelim",
+   "prato": "Atum Fresco Selado na Frigideira com Gergelim",
+   "titulo_no_ebook": "Atum Fresco Selado na Frigideira com Gergelim",
+   "ebook": "mente",
+   "numero": 21,
+   "categoria": "pratos-principais"
+  },
+  {
+   "slug": "caldo-protetor-de-peixe-com-coentro",
+   "prato": "Caldo Protetor de Peixe com Coentro e Mandioca",
+   "titulo_no_ebook": "Caldo Protetor de Peixe com Coentro e Mandioca",
+   "ebook": "estomago",
+   "numero": 7,
+   "categoria": "sopas-e-caldos"
+  },
+  {
+   "slug": "sopa-de-feijao-preto-com-alho",
+   "prato": "Sopa de Feijão Preto com Alho e Folhas de Louro",
+   "titulo_no_ebook": "Sopa de Feijão Preto com Alho e Folhas de Louro",
+   "ebook": "vitalidade",
+   "numero": 6,
+   "categoria": "sopas-e-caldos"
+  },
+  {
+   "slug": "creme-dourado-de-abobora-com-gengibre",
+   "prato": "Creme Dourado de Abóbora com Gengibre",
+   "titulo_no_ebook": "Creme Dourado de Abóbora com Gengibre",
+   "ebook": "figado",
+   "numero": 9,
+   "categoria": "sopas-e-caldos"
+  },
+  {
+   "slug": "guisado-de-grao-de-bico-com-bacalhau",
+   "prato": "Guisado de Grão-de-Bico com Bacalhau",
+   "titulo_no_ebook": "Guisado de Grão-de-Bico com Bacalhau",
+   "ebook": "coracao",
+   "numero": 16,
+   "categoria": "pratos-principais"
+  },
+  {
+   "slug": "guisado-de-feijao-fradinho-com-peixe-desfiado",
+   "prato": "Guisado de Feijão Fradinho com Peixe Desfiado",
+   "titulo_no_ebook": "Guisado de Feijão Fradinho com Peixe Desfiado",
+   "ebook": "mente",
+   "numero": 23,
+   "categoria": "pratos-principais"
+  },
+  {
+   "slug": "caldo-de-frango-com-aveia-e-cebolinha",
+   "prato": "Caldo de Frango com Aveia e Cebolinha",
+   "titulo_no_ebook": "Caldo de Frango com Aveia e Cebolinha",
+   "ebook": "estomago",
+   "numero": 10,
+   "categoria": "sopas-e-caldos"
+  },
+  {
+   "slug": "creme-revigorante-de-inhame-com-frango",
+   "prato": "Creme Revigorante de Inhame com Frango",
+   "titulo_no_ebook": "Creme Revigorante de Inhame com Frango",
+   "ebook": "vitalidade",
+   "numero": 7,
+   "categoria": "sopas-e-caldos"
+  },
+  {
+   "slug": "sardinha-na-panela-de-barro-com-vinagre",
+   "prato": "Sardinha na Panela de Barro com Vinagre de Maçã",
+   "titulo_no_ebook": "Sardinha na Panela de Barro com Vinagre de Maçã",
+   "ebook": "figado",
+   "numero": 14,
+   "categoria": "pratos-principais"
+  },
+  {
+   "slug": "moqueca-tradicional-de-peixe-com-coco",
+   "prato": "Moqueca Tradicional de Peixe com Coco",
+   "titulo_no_ebook": "Moqueca Tradicional de Peixe com Coco",
+   "ebook": "coracao",
+   "numero": 21,
+   "categoria": "pratos-principais"
+  },
+  {
+   "slug": "espinafre-refogado-no-azeite-com-passas",
+   "prato": "Espinafre Refogado no Azeite com Passas e Alho",
+   "titulo_no_ebook": "Espinafre Refogado no Azeite com Passas e Alho",
+   "ebook": "mente",
+   "numero": 26,
+   "categoria": "acompanhamentos"
+  },
+  {
+   "slug": "peito-de-frango-desfiado-com-pure",
+   "prato": "Peito de Frango Desfiado com Purê de Inhame",
+   "titulo_no_ebook": "Peito de Frango Desfiado com Purê de Inhame",
+   "ebook": "estomago",
+   "numero": 12,
+   "categoria": "pratos-principais"
+  },
+  {
+   "slug": "rabada-tradicional-cozida-com-agriao-fresco",
+   "prato": "Rabada Tradicional Cozida com Agrião Fresco",
+   "titulo_no_ebook": "Rabada Tradicional Cozida com Agrião Fresco",
+   "ebook": "vitalidade",
+   "numero": 11,
+   "categoria": "pratos-principais"
+  },
+  {
+   "slug": "peito-de-frango-salteado-com-curcuma",
+   "prato": "Peito de Frango Salteado com Cúrcuma e Gengibre",
+   "titulo_no_ebook": "Peito de Frango Salteado com Cúrcuma e Gengibre",
+   "ebook": "figado",
+   "numero": 19,
+   "categoria": "pratos-principais"
+  },
+  {
+   "slug": "couve-rasgada-no-alho-dourado",
+   "prato": "Couve Rasgada no Alho Dourado",
+   "titulo_no_ebook": "Couve Rasgada no Alho Dourado",
+   "ebook": "coracao",
+   "numero": 30,
+   "categoria": "acompanhamentos"
+  },
+  {
+   "slug": "salada-morna-de-beterraba-assada-com-nozes",
+   "prato": "Salada Morna de Beterraba Assada com Nozes",
+   "titulo_no_ebook": "Salada Morna de Beterraba Assada com Nozes",
+   "ebook": "mente",
+   "numero": 27,
+   "categoria": "acompanhamentos"
+  },
+  {
+   "slug": "iscas-de-peixe-branco-no-vapor",
+   "prato": "Iscas de Peixe Branco no Vapor com Louro",
+   "titulo_no_ebook": "Iscas de Peixe Branco no Vapor com Louro",
+   "ebook": "estomago",
+   "numero": 16,
+   "categoria": "pratos-principais"
+  },
+  {
+   "slug": "ovos-caipiras-fritos-na-banha-com-curcuma",
+   "prato": "Ovos Caipiras Fritos na Banha com Cúrcuma",
+   "titulo_no_ebook": "Ovos Caipiras Fritos na Banha com Cúrcuma",
+   "ebook": "vitalidade",
+   "numero": 13,
+   "categoria": "cafe-da-manha"
+  },
+  {
+   "slug": "pescada-cozida-no-vapor-com-legumes-rusticos",
+   "prato": "Pescada Cozida no Vapor com Legumes Rústicos",
+   "titulo_no_ebook": "Pescada Cozida no Vapor com Legumes Rústicos",
+   "ebook": "figado",
+   "numero": 21,
+   "categoria": "pratos-principais"
+  },
+  {
+   "slug": "farofa-de-aveia-com-semente-de-girassol",
+   "prato": "Farofa de Aveia com Semente de Girassol",
+   "titulo_no_ebook": "Farofa de Aveia com Semente de Girassol",
+   "ebook": "coracao",
+   "numero": 32,
+   "categoria": "acompanhamentos"
+  },
+  {
+   "slug": "brocolis-no-vapor-com-raspas-de-limao",
+   "prato": "Brócolis no Vapor com Raspas de Limão e Azeite",
+   "titulo_no_ebook": "Brócolis no Vapor com Raspas de Limão e Azeite",
+   "ebook": "mente",
+   "numero": 28,
+   "categoria": "acompanhamentos"
+  },
+  {
+   "slug": "picadinho-macio-de-patinho-com-mandioquinha",
+   "prato": "Picadinho Macio de Patinho com Mandioquinha",
+   "titulo_no_ebook": "Picadinho Macio de Patinho com Mandioquinha",
+   "ebook": "estomago",
+   "numero": 18,
+   "categoria": "pratos-principais"
+  },
+  {
+   "slug": "musculo-ensopado-com-mandioca-e-cheiro-verde",
+   "prato": "Músculo Ensopado com Mandioca e Cheiro-Verde",
+   "titulo_no_ebook": "Músculo Ensopado com Mandioca e Cheiro-Verde",
+   "ebook": "vitalidade",
+   "numero": 14,
+   "categoria": "pratos-principais"
+  },
+  {
+   "slug": "chicoria-salteada-no-azeite-com-laminas",
+   "prato": "Chicória Salteada no Azeite com Lâminas de Alho",
+   "titulo_no_ebook": "Chicória Salteada no Azeite com Lâminas de Alho",
+   "ebook": "figado",
+   "numero": 26,
+   "categoria": "acompanhamentos"
+  },
+  {
+   "slug": "vinagrete-de-maca-com-cebola-roxa",
+   "prato": "Vinagrete de Maçã com Cebola Roxa e Coentro",
+   "titulo_no_ebook": "Vinagrete de Maçã com Cebola Roxa e Coentro",
+   "ebook": "coracao",
+   "numero": 39,
+   "categoria": "temperos-e-conservas"
+  },
+  {
+   "slug": "couve-refogada-com-gergelim-tostado",
+   "prato": "Couve Refogada com Gergelim Tostado",
+   "titulo_no_ebook": "Couve Refogada com Gergelim Tostado",
+   "ebook": "mente",
+   "numero": 31,
+   "categoria": "acompanhamentos"
+  },
+  {
+   "slug": "abobora-amassada-no-garfo-com-canela",
+   "prato": "Abóbora Amassada no Garfo com Canela em Pó",
+   "titulo_no_ebook": "Abóbora Amassada no Garfo com Canela em Pó",
+   "ebook": "estomago",
+   "numero": 28,
+   "categoria": "acompanhamentos"
+  },
+  {
+   "slug": "sobrecoxas-ensopadas-com-laranja-e-gengibre",
+   "prato": "Sobrecoxas Ensopadas com Laranja e Gengibre",
+   "titulo_no_ebook": "Sobrecoxas Ensopadas com Laranja e Gengibre",
+   "ebook": "vitalidade",
+   "numero": 19,
+   "categoria": "pratos-principais"
+  },
+  {
+   "slug": "rabanetes-tostados-na-frigideira-com-salsa",
+   "prato": "Rabanetes Tostados na Frigideira com Salsa",
+   "titulo_no_ebook": "Rabanetes Tostados na Frigideira com Salsa",
+   "ebook": "figado",
+   "numero": 29,
+   "categoria": "acompanhamentos"
+  },
+  {
+   "slug": "molho-pesto-de-rucula-com-castanha",
+   "prato": "Molho Pesto de Rúcula com Castanha-do-Pará",
+   "titulo_no_ebook": "Molho Pesto de Rúcula com Castanha-do-Pará",
+   "ebook": "coracao",
+   "numero": 40,
+   "categoria": "temperos-e-conservas"
+  },
+  {
+   "slug": "pasta-ancestral-de-nozes-com-azeite",
+   "prato": "Pasta Ancestral de Nozes com Azeite de Oliva",
+   "titulo_no_ebook": "Pasta Ancestral de Nozes com Azeite de Oliva",
+   "ebook": "mente",
+   "numero": 36,
+   "categoria": "temperos-e-conservas"
+  },
+  {
+   "slug": "geleia-caseira-de-maca-com-canela-sem",
+   "prato": "Geleia Caseira de Maçã com Canela sem Açúcar",
+   "titulo_no_ebook": "Geleia Caseira de Maçã com Canela sem Açúcar",
+   "ebook": "estomago",
+   "numero": 36,
+   "categoria": "temperos-e-conservas"
+  },
+  {
+   "slug": "ovos-pochados-sobre-cama-de-couve",
+   "prato": "Ovos Pochados sobre Cama de Couve e Alho",
+   "titulo_no_ebook": "Ovos Pochados sobre Cama de Couve e Alho",
+   "ebook": "vitalidade",
+   "numero": 25,
+   "categoria": "cafe-da-manha"
+  },
+  {
+   "slug": "rucula-com-gotas-de-limao-e-azeite",
+   "prato": "Rúcula com Gotas de Limão e Azeite Extravirgem",
+   "titulo_no_ebook": "Rúcula com Gotas de Limão e Azeite Extravirgem",
+   "ebook": "figado",
+   "numero": 34,
+   "categoria": "acompanhamentos"
+  },
+  {
+   "slug": "suco-protetor-de-roma-com-folhas",
+   "prato": "Suco Protetor de Romã com Folhas de Manjericão",
+   "titulo_no_ebook": "Suco Protetor de Romã com Folhas de Manjericão",
+   "ebook": "coracao",
+   "numero": 50,
+   "categoria": "chas-e-bebidas"
+  },
+  {
+   "slug": "mistura-crocante-de-sementes-de-abobora",
+   "prato": "Mistura Crocante de Sementes de Abóbora e Girassol",
+   "titulo_no_ebook": "Mistura Crocante de Sementes de Abóbora e Girassol",
+   "ebook": "mente",
+   "numero": 38,
+   "categoria": "temperos-e-conservas"
+  },
+  {
+   "slug": "cha-reconfortante-de-camomila-com-erva-doce",
+   "prato": "Chá Reconfortante de Camomila com Erva-Doce",
+   "titulo_no_ebook": "Chá Reconfortante de Camomila com Erva-Doce",
+   "ebook": "estomago",
+   "numero": 44,
+   "categoria": "chas-e-bebidas"
+  },
+  {
+   "slug": "cha-imunitario-de-gengibre-com-alho",
+   "prato": "Chá Imunitário de Gengibre com Alho e Limão",
+   "titulo_no_ebook": "Chá Imunitário de Gengibre com Alho e Limão",
+   "ebook": "vitalidade",
+   "numero": 43,
+   "categoria": "chas-e-bebidas"
+  },
+  {
+   "slug": "picles-rapido-de-rabanete-no-vinagre-vivo",
+   "prato": "Picles Rápido de Rabanete no Vinagre Vivo",
+   "titulo_no_ebook": "Picles Rápido de Rabanete no Vinagre Vivo",
+   "ebook": "figado",
+   "numero": 41,
+   "categoria": "temperos-e-conservas"
+  },
+  {
+   "slug": "repolho-roxo-refogado-no-vinagre-vivo",
+   "prato": "Repolho Roxo Refogado no Vinagre Vivo",
+   "titulo_no_ebook": "Repolho Roxo Refogado no Vinagre Vivo",
+   "ebook": "coracao",
+   "numero": 26,
+   "categoria": "acompanhamentos"
+  },
+  {
+   "slug": "cha-de-salvia-com-hortela-para-clareza",
+   "prato": "Chá de Sálvia com Hortelã para Clareza Mental",
+   "titulo_no_ebook": "Chá de Sálvia com Hortelã para Clareza Mental",
+   "ebook": "mente",
+   "numero": 44,
+   "categoria": "chas-e-bebidas"
+  },
+  {
+   "slug": "agua-de-linhaca-dourada",
+   "prato": "Água de Linhaça Dourada (Mucilagem Pura)",
+   "titulo_no_ebook": "Água de Linhaça Dourada (Mucilagem Pura)",
+   "ebook": "estomago",
+   "numero": 45,
+   "categoria": "chas-e-bebidas"
+  },
+  {
+   "slug": "sopa-fortificante-de-abobora-com-gengibre",
+   "prato": "Sopa Fortificante de Abóbora com Gengibre e Sementes",
+   "titulo_no_ebook": "Sopa Fortificante de Abóbora com Gengibre e Sementes",
+   "ebook": "vitalidade",
+   "numero": 4,
+   "categoria": "sopas-e-caldos"
+  },
+  {
+   "slug": "cha-leve-de-boldo-da-terra-apos",
+   "prato": "Chá Leve de Boldo da Terra após o Almoço",
+   "titulo_no_ebook": "Chá Leve de Boldo da Terra após o Almoço",
+   "ebook": "figado",
+   "numero": 44,
+   "categoria": "chas-e-bebidas"
+  },
+  {
+   "slug": "caldo-da-floresta-com-cogumelos-e-cebolinha",
+   "prato": "Caldo da Floresta com Cogumelos e Cebolinha",
+   "titulo_no_ebook": "Caldo da Floresta com Cogumelos e Cebolinha",
+   "ebook": "mente",
+   "numero": 7,
+   "categoria": "sopas-e-caldos"
+  },
+  {
+   "slug": "infusao-protetora-de-espinheira-santa",
+   "prato": "Infusão Protetora de Espinheira-Santa",
+   "titulo_no_ebook": "Infusão Protetora de Espinheira-Santa",
+   "ebook": "estomago",
+   "numero": 43,
+   "categoria": "chas-e-bebidas"
+  },
+  {
+   "slug": "guisado-de-batata-com-carne-moida",
+   "prato": "Guisado de Batata com Carne Moída e Ervas",
+   "titulo_no_ebook": "Guisado de Batata com Carne Moída e Ervas",
+   "ebook": "vitalidade",
+   "numero": 22,
+   "categoria": "pratos-principais"
+  },
+  {
+   "slug": "infusao-suave-de-alcachofra-com-erva-doce",
+   "prato": "Infusão Suave de Alcachofra com Erva-Doce",
+   "titulo_no_ebook": "Infusão Suave de Alcachofra com Erva-Doce",
+   "ebook": "figado",
+   "numero": 46,
+   "categoria": "chas-e-bebidas"
+  },
+  {
+   "slug": "sopa-de-rabanete-e-cenoura-com-coentro",
+   "prato": "Sopa de Rabanete e Cenoura com Coentro",
+   "titulo_no_ebook": "Sopa de Rabanete e Cenoura com Coentro",
+   "ebook": "figado",
+   "numero": 6,
+   "categoria": "sopas-e-caldos"
+  }
+ ]
 }

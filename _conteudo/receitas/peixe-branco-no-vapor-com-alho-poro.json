@@ -1,0 +1,129 @@
+{
+  "slug": "peixe-branco-no-vapor-com-alho-poro",
+  "titulo": "Peixe branco com alho-poró na frigideira: leve, macio e pronto em 20 minutos",
+  "titulo_curto": "Peixe branco com alho-poró",
+  "titulo_seo": "Peixe com alho-poró na frigideira (leve e rápido)",
+  "descricao": "Filé de pescada ou tilápia no vapor sobre alho-poró e azeite, leve e rápido, e o que as diretrizes médicas dizem sobre alimentação e gordura no fígado.",
+  "data": "2026-12-13",
+  "hora": "07:00",
+  "categoria": "pratos-principais",
+  "tags": ["peixe com alho-poró", "filé de tilápia na frigideira", "pescada no vapor", "receita leve de peixe", "gordura no fígado alimentação", "dieta mediterrânea"],
+  "ebook": "figado",
+  "origem": {"numero": 11},
+  "emoji": "🐟",
+  "imagem": "/receitas/img/peixe-branco-no-vapor-com-alho-poro/capa.jpg",
+  "imagem_alt": "Frigideira com filés de peixe branco cozidos sobre uma cama de alho-poró em rodelas, com fatias de limão",
+  "tempo_preparo_min": 10,
+  "tempo_cozimento_min": 15,
+  "rendimento": "2 porções",
+  "dificuldade": "Fácil",
+  "introducao": [
+    "Esta é a receita para quem acha que peixe dá trabalho. Os filés cozinham **no vapor, sobre uma cama de alho-poró** refogado no azeite, com a frigideira tampada. Não gruda, não desmancha, não espalha cheiro de fritura e fica pronto em 20 minutos.",
+    "O alho-poró, quando cozido devagar, fica macio e adocicado, e vira um molho natural para o peixe. Umas gotas de limão no final completam o prato.",
+    "Abaixo, além do passo a passo, explicamos o que médicos e pesquisadores recomendam para quem tem **gordura no fígado**, um problema cada vez mais comum, e onde este prato se encaixa."
+  ],
+  "secoes": [
+    {
+      "titulo": "O que a ciência diz",
+      "paragrafos": [
+        "A gordura no fígado (chamada de esteatose hepática, ou doença hepática gordurosa) é muito comum em adultos, principalmente em quem tem sobrepeso, diabetes ou colesterol alto. Na maioria das vezes não dá sintomas e é descoberta num ultrassom de rotina.",
+        "As sociedades europeias de estudo do fígado, do diabetes e da obesidade publicaram em 2016 diretrizes conjuntas (EASL, EASD e EASO) sobre o tema. A recomendação principal é a **perda de peso gradual**, quando há excesso, junto com atividade física, e o padrão alimentar indicado é o da **dieta mediterrânea**: peixes, azeite de oliva, verduras, legumes, grãos integrais e pouco açúcar e ultraprocessados.",
+        "Um estudo australiano publicado no *Journal of Hepatology* em 2013 (Ryan e colaboradores) comparou, nas mesmas pessoas com gordura no fígado, seis semanas de dieta mediterrânea com seis semanas de uma dieta pobre em gordura e rica em carboidratos. Com a mediterrânea, a gordura do fígado diminuiu mais, **mesmo sem perda de peso**. O estudo foi pequeno, mas o resultado vai na mesma direção das diretrizes.",
+        "**Importante:** nenhum alimento sozinho \"limpa\" o fígado. O que faz diferença é o conjunto da alimentação, o peso, a atividade física e evitar o álcool. Este peixe com azeite e alho-poró é um exemplo de prato que se encaixa nesse padrão. Quem tem gordura no fígado deve fazer acompanhamento médico."
+      ]
+    },
+    {
+      "titulo": "Por que pescada ou tilápia",
+      "paragrafos": [
+        "Pescada e tilápia são peixes de carne branca, magra e de sabor suave, fáceis de encontrar e com preço acessível. Os filés altos (mais grossos) aguentam melhor o cozimento no vapor e ficam suculentos.",
+        "Segundo a Tabela Brasileira de Composição de Alimentos (TACO), esses peixes são boas fontes de proteína com pouca gordura, uma ótima troca para quem quer reduzir carnes gordurosas e embutidos."
+      ]
+    }
+  ],
+  "ingredientes": [
+    {
+      "grupo": "",
+      "itens": [
+        "2 filés altos de pescada ou tilápia fresca (cerca de 400 g)",
+        "1 talo inteiro de alho-poró cortado em rodelas finas",
+        "2 dentes de alho picados",
+        "2 colheres (sopa) de azeite de oliva extravirgem",
+        "Gotas de limão (meio limão)",
+        "Sal e pimenta-do-reino a gosto",
+        "Opcional: salsinha ou endro picados e 2 colheres (sopa) de água"
+      ]
+    }
+  ],
+  "modo_preparo": [
+    {
+      "titulo": "Limpe o alho-poró",
+      "texto": "Corte fora a raiz e a parte verde-escura mais dura. Corte o talo em rodelas finas e lave muito bem numa tigela com água: a terra costuma ficar escondida entre as camadas. Escorra."
+    },
+    {
+      "titulo": "Tempere o peixe",
+      "texto": "Seque os filés com papel-toalha e tempere com uma pitada de sal e pimenta dos dois lados. Deixe descansar enquanto prepara o alho-poró."
+    },
+    {
+      "titulo": "Refogue o alho-poró",
+      "texto": "Numa frigideira larga com tampa, aqueça o azeite em fogo médio-baixo. Junte o alho-poró e uma pitada de sal e cozinhe por **6 a 8 minutos**, mexendo de vez em quando, até ficar bem macio. Junte o alho e mexa por mais 1 minuto."
+    },
+    {
+      "titulo": "Cozinhe o peixe no vapor",
+      "texto": "Espalhe o alho-poró formando uma cama e coloque os filés por cima. Se a frigideira estiver seca, pingue 2 colheres de água. Tampe e cozinhe em **fogo baixo por 8 a 10 minutos**, até o peixe ficar branco e opaco e se soltar em lascas com o garfo."
+    },
+    {
+      "titulo": "Finalize",
+      "texto": "Desligue, pingue o limão sobre o peixe, salpique salsinha e sirva direto da frigideira, com arroz, batatas cozidas ou legumes no vapor."
+    }
+  ],
+  "dicas": [
+    "**Peixe fresco** tem carne firme, brilhante e cheiro suave. Filé que solta muita água ou tem cheiro forte não está bom.",
+    "Se usar **filé congelado**, descongele na geladeira de um dia para o outro e seque muito bem antes de temperar.",
+    "Filés finos cozinham mais rápido: comece a conferir aos 6 minutos.",
+    "Não mexa no peixe enquanto cozinha. Ele é delicado e se parte facilmente."
+  ],
+  "substituicoes": [
+    "**Cebola no lugar do alho-poró:** fatie 1 cebola grande bem fininha e refogue até ficar macia.",
+    "**Com tomate:** junte 1 tomate em cubos ao alho-poró antes de colocar o peixe.",
+    "**Outros peixes:** merluza, linguado, robalo e saint-peter funcionam do mesmo jeito.",
+    "**Com legumes:** coloque rodelas de abobrinha junto com o alho-poró para uma refeição completa numa panela só."
+  ],
+  "erros_comuns": [
+    "**Não lavar bem o alho-poró.** A terra entre as camadas estraga o prato.",
+    "**Fogo alto.** O alho-poró queima e amarga, e o peixe resseca. Fogo baixo e tampa.",
+    "**Cozinhar demais.** Peixe passado do ponto fica seco e esfarelado. Pare quando estiver opaco por inteiro.",
+    "**Frigideira sem tampa.** Sem o vapor preso, o peixe não cozinha por igual."
+  ],
+  "conservacao": [
+    "O peixe é melhor feito na hora. Se sobrar, guarde em pote fechado na geladeira por até 1 dia e aqueça com cuidado, tampado, em fogo baixo.",
+    "Não recomendamos congelar o prato pronto: o peixe perde a textura."
+  ],
+  "faq": [
+    {
+      "pergunta": "Quem tem gordura no fígado pode comer peixe?",
+      "resposta": "Pode e deve. Peixes, de preferência assados, cozidos ou no vapor, fazem parte da dieta mediterrânea, o padrão recomendado pelas diretrizes para quem tem gordura no fígado. Siga sempre a orientação do seu médico."
+    },
+    {
+      "pergunta": "Qual parte do alho-poró se usa?",
+      "resposta": "A parte branca e a verde-clara, que são macias. A parte verde-escura é dura, mas pode ir para caldos de legumes."
+    },
+    {
+      "pergunta": "Posso usar tilápia congelada?",
+      "resposta": "Pode. Descongele na geladeira, escorra a água e seque bem com papel-toalha antes de temperar."
+    },
+    {
+      "pergunta": "Como saber se o peixe está cozido?",
+      "resposta": "A carne muda de translúcida para branca e opaca e se separa em lascas quando você encosta o garfo."
+    },
+    {
+      "pergunta": "Azeite é bom para o fígado?",
+      "resposta": "O azeite de oliva é a gordura principal da dieta mediterrânea, recomendada para quem tem gordura no fígado. Mas é calórico: use com medida, cerca de 1 colher por pessoa."
+    }
+  ],
+  "fontes": [
+    "EASL, EASD e EASO. Clinical Practice Guidelines for the management of non-alcoholic fatty liver disease. *Journal of Hepatology*, 2016.",
+    "Ryan MC e colaboradores. The Mediterranean diet improves hepatic steatosis and insulin sensitivity in individuals with non-alcoholic fatty liver disease. *Journal of Hepatology*, 2013.",
+    "Tabela Brasileira de Composição de Alimentos (TACO), 4ª edição, NEPA/UNICAMP, 2011."
+  ],
+  "video": {}
+}

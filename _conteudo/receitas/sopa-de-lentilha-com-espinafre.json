@@ -1,0 +1,135 @@
+{
+  "slug": "sopa-de-lentilha-com-espinafre",
+  "titulo": "Sopa de lentilha com espinafre: simples, nutritiva e boa para a memória",
+  "titulo_curto": "Sopa de lentilha com espinafre",
+  "titulo_seo": "Sopa de lentilha com espinafre e cominho (fácil)",
+  "descricao": "Receita de sopa de lentilha com espinafre e cominho, pronta em 35 minutos, e o que um grande estudo mostrou sobre comer folhas verdes e a memória na velhice.",
+  "data": "2026-12-12",
+  "hora": "07:00",
+  "categoria": "sopas-e-caldos",
+  "tags": ["sopa de lentilha", "sopa de lentilha com espinafre", "receita de lentilha", "alimentos para a memória", "sopa nutritiva", "folato"],
+  "ebook": "mente",
+  "origem": {"numero": 6},
+  "emoji": "🥣",
+  "imagem": "/receitas/img/sopa-de-lentilha-com-espinafre/capa.jpg",
+  "imagem_alt": "Tigela de cerâmica com sopa de lentilha marrom com folhas de espinafre murchas e um fio de azeite",
+  "tempo_preparo_min": 10,
+  "tempo_cozimento_min": 30,
+  "rendimento": "4 porções",
+  "dificuldade": "Fácil",
+  "introducao": [
+    "No Brasil, a lentilha costuma aparecer só na virada do ano, para trazer sorte. É uma pena, porque ela é um dos grãos mais práticos da despensa: **não precisa de remolho, cozinha em 25 minutos** e rende uma sopa encorpada com pouquíssimos ingredientes.",
+    "Nesta versão, a lentilha cozinha com cebola roxa, alho e cominho, e o espinafre entra só no fim, com o fogo desligado, para ficar verde e macio. É uma sopa completa para o jantar, que esquenta e sustenta sem pesar.",
+    "Abaixo você encontra o passo a passo e o que diz um dos maiores estudos já feitos sobre alimentação e memória em idosos."
+  ],
+  "secoes": [
+    {
+      "titulo": "O que a ciência diz",
+      "paragrafos": [
+        "Em 2018, pesquisadores da Universidade Rush, em Chicago, publicaram na revista *Neurology* os resultados de um estudo que acompanhou cerca de 960 idosos por quase cinco anos (Morris e colaboradores). Quem comia **folhas verdes**, como espinafre, couve e alface, todos os dias, cerca de uma porção, teve um declínio da memória bem mais lento do que quem quase não comia. A diferença foi comparada a ter o cérebro **cerca de 11 anos mais jovem**.",
+        "Os pesquisadores apontaram alguns nutrientes das folhas como possíveis responsáveis, entre eles o **folato** (ácido fólico natural), a vitamina K e a luteína. A lentilha também é muito rica em folato: segundo a base de dados do Departamento de Agricultura dos Estados Unidos (USDA), uma xícara de lentilha cozida fornece quase toda a necessidade diária de um adulto.",
+        "**O limite do estudo:** ele é observacional, ou seja, mostra que as duas coisas andam juntas, mas não prova sozinho que as folhas protegem a memória. Ainda assim, comer mais folhas verdes e leguminosas é uma recomendação segura, barata e que combina com o que os especialistas em alimentação saudável já indicam.",
+        "A lentilha ainda traz **proteína vegetal e fibras**, o que faz desta sopa uma refeição que dá saciedade e ajuda o intestino."
+      ]
+    },
+    {
+      "titulo": "Um grão muito antigo",
+      "paragrafos": [
+        "A lentilha está entre as primeiras plantas cultivadas pela humanidade, no Oriente Médio, há milhares de anos. Ela aparece até na Bíblia, no ensopado vermelho pelo qual Esaú trocou o direito de primogenitura.",
+        "Os portugueses, os italianos e, mais tarde, os imigrantes árabes trouxeram para o Brasil o costume das sopas de lentilha, que ainda hoje é comum em muitas famílias, principalmente no inverno."
+      ]
+    }
+  ],
+  "ingredientes": [
+    {
+      "grupo": "",
+      "itens": [
+        "1 xícara (chá) de lentilha crua, bem lavada (cerca de 200 g)",
+        "2 xícaras (chá) de folhas de espinafre picadas (cerca de 1 maço pequeno)",
+        "1 cebola roxa picada",
+        "2 dentes de alho picados",
+        "1 colher (café) de cominho em pó",
+        "1 colher (sopa) de azeite de oliva, mais um fio para servir",
+        "1,2 litro de água filtrada quente",
+        "1 colher (chá) de sal, ou a gosto",
+        "Opcional: 1 cenoura em cubinhos e gotas de limão para servir"
+      ]
+    }
+  ],
+  "modo_preparo": [
+    {
+      "titulo": "Lave a lentilha",
+      "texto": "Coloque a lentilha numa peneira, retire pedrinhas e grãos estragados e lave em água corrente. A lentilha não precisa ficar de molho."
+    },
+    {
+      "titulo": "Faça o refogado",
+      "texto": "Numa panela média, aqueça o azeite em fogo médio e refogue a cebola roxa por 4 minutos. Junte o alho e o cominho e mexa por 1 minuto, até perfumar. Se for usar cenoura, coloque agora."
+    },
+    {
+      "titulo": "Cozinhe a lentilha",
+      "texto": "Junte a lentilha e a água quente. Quando ferver, abaixe o fogo, tampe parcialmente e cozinhe por **25 minutos**, até a lentilha ficar bem macia. Mexa de vez em quando."
+    },
+    {
+      "titulo": "Acerte a consistência",
+      "texto": "Coloque o sal. Se quiser uma sopa mais cremosa, amasse uma parte da lentilha com a concha contra a parede da panela ou bata uma concha no liquidificador e devolva. Se estiver grossa demais, acrescente água quente."
+    },
+    {
+      "titulo": "Espinafre com o fogo desligado",
+      "texto": "Desligue o fogo, junte as folhas de espinafre, mexa e **tampe por 3 minutos**. O calor da sopa murcha as folhas sem cozinhar demais."
+    },
+    {
+      "titulo": "Sirva",
+      "texto": "Sirva quente, com um fio de azeite e, se gostar, gotas de limão, que realçam o sabor."
+    }
+  ],
+  "dicas": [
+    "**Lentilha velha demora a cozinhar.** Compre de embalagens com data de validade longa e grãos inteiros, sem furinhos.",
+    "O **limão** no final não é só sabor: a vitamina C ajuda o corpo a aproveitar o ferro da lentilha e do espinafre.",
+    "Para uma sopa com mais sustância, junte 1 batata em cubos junto com a lentilha.",
+    "Prefere sem pedaços? Bata toda a sopa antes de colocar o espinafre e sirva como creme."
+  ],
+  "substituicoes": [
+    "**Couve no lugar do espinafre:** corte bem fininha e deixe 5 minutos no calor da sopa.",
+    "**Lentilha vermelha:** cozinha em 15 minutos e desmancha, deixando a sopa naturalmente cremosa.",
+    "**Com carne:** doure 150 g de músculo ou linguiça em cubos antes da cebola, para uma versão mais forte.",
+    "**Sem cominho:** use páprica doce ou só louro."
+  ],
+  "erros_comuns": [
+    "**Salgar no começo.** O sal pode deixar o grão mais firme. Coloque quando a lentilha já estiver macia.",
+    "**Cozinhar o espinafre junto.** Ele escurece, perde a cor e fica com gosto amargo.",
+    "**Deixar grudar no fundo.** A lentilha solta amido e pega na panela. Fogo baixo e mexa de vez em quando.",
+    "**Exagerar no cominho.** Uma colher de café basta; mais que isso domina tudo."
+  ],
+  "conservacao": [
+    "A sopa dura até 3 dias na geladeira e até 3 meses no congelador, em porções. O ideal é congelar antes de colocar o espinafre e juntar as folhas na hora de servir.",
+    "Ela engrossa ao esfriar: reaqueça com um pouco de água quente."
+  ],
+  "faq": [
+    {
+      "pergunta": "Precisa deixar a lentilha de molho?",
+      "resposta": "Não. A lentilha cozinha em 20 a 30 minutos sem remolho. Se quiser deixar, 1 a 2 horas bastam e o cozimento fica um pouco mais rápido."
+    },
+    {
+      "pergunta": "Lentilha dá gases?",
+      "resposta": "Menos que o feijão, mas pode dar em quem não está acostumado. Comece com porções pequenas, lave bem os grãos e use cominho ou louro no tempero."
+    },
+    {
+      "pergunta": "Quem toma anticoagulante pode comer espinafre?",
+      "resposta": "Pode, mas o espinafre tem vitamina K, que interfere em remédios como a varfarina. O importante é não variar muito a quantidade de uma semana para outra e avisar o médico sobre a alimentação."
+    },
+    {
+      "pergunta": "Dá para fazer na panela de pressão?",
+      "resposta": "Dá: 8 minutos depois de pegar pressão. Espere a pressão sair sozinha, acerte o sal e junte o espinafre com o fogo desligado."
+    },
+    {
+      "pergunta": "Posso congelar a sopa de lentilha?",
+      "resposta": "Pode, por até 3 meses. Congele sem o espinafre e acrescente as folhas frescas na hora de servir."
+    }
+  ],
+  "fontes": [
+    "Morris MC e colaboradores. Nutrients and bioactives in green leafy vegetables and cognitive decline: prospective study. *Neurology*, 2018.",
+    "Departamento de Agricultura dos Estados Unidos (USDA), FoodData Central: lentilha cozida.",
+    "Tabela Brasileira de Composição de Alimentos (TACO), 4ª edição, NEPA/UNICAMP, 2011."
+  ],
+  "video": {}
+}

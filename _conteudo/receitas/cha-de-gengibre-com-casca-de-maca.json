@@ -1,0 +1,121 @@
+{
+  "slug": "cha-de-gengibre-com-casca-de-maca",
+  "titulo": "Chá de gengibre com casca de maçã: suave, perfumado e amigo da digestão",
+  "titulo_curto": "Chá de gengibre com casca de maçã",
+  "titulo_seo": "Chá de gengibre com casca de maçã para a digestão",
+  "descricao": "Receita de chá de gengibre suave com casca de maçã, sem arder, e o que os estudos mostram sobre o gengibre, o enjoo e o estômago que demora a esvaziar.",
+  "data": "2026-12-10",
+  "hora": "07:00",
+  "categoria": "chas-e-bebidas",
+  "tags": ["chá de gengibre", "chá de gengibre com maçã", "chá para digestão", "gengibre e enjoo", "chá de casca de maçã", "chá para estômago"],
+  "ebook": "estomago",
+  "origem": {"numero": 47},
+  "emoji": "🍵",
+  "imagem": "/receitas/img/cha-de-gengibre-com-casca-de-maca/capa.jpg",
+  "imagem_alt": "Xícara de chá dourado e claro, com cascas de maçã vermelha e uma rodela fina de gengibre ao lado",
+  "tempo_preparo_min": 3,
+  "tempo_cozimento_min": 9,
+  "rendimento": "1 caneca grande (350 ml)",
+  "dificuldade": "Fácil",
+  "introducao": [
+    "Tem gente que ama gengibre e tem gente que foge dele por causa do ardor. Este chá foi pensado para o segundo grupo: leva **só uma rodela fina** de gengibre, que perfuma sem queimar, e as cascas de uma maçã madura, que deixam a bebida dourada e levemente adocicada, sem açúcar.",
+    "É um daqueles chás de avó para depois de um almoço mais pesado ou para começar a manhã com o estômago tranquilo. E, entre as plantas usadas para a digestão, o gengibre é uma das que mais foi estudada pela ciência.",
+    "Abaixo estão o preparo, o que as pesquisas realmente mostraram, quem deve ter cuidado e as variações mais pedidas."
+  ],
+  "secoes": [
+    {
+      "titulo": "O que a ciência diz",
+      "paragrafos": [
+        "O gengibre (*Zingiber officinale*) tem compostos picantes, como o **gingerol** e o **shogaol**, que agem no estômago e no intestino. A área com mais evidência é o **enjoo**: uma revisão sistemática publicada no *Nutrition Journal* em 2014 (Viljoen e colaboradores), que reuniu estudos com gestantes, concluiu que o gengibre ajudou a reduzir a náusea em comparação com placebo.",
+        "Também há estudos sobre a sensação de estômago cheio. Em Taiwan, pesquisadores deram cápsulas de gengibre em pó a voluntários saudáveis e mediram o esvaziamento do estômago depois de uma refeição (Wu e colaboradores, *European Journal of Gastroenterology & Hepatology*, 2008). Com o gengibre, o estômago esvaziou mais depressa. Um estudo do mesmo grupo com pessoas que sofrem de dispepsia funcional (má digestão sem causa aparente) encontrou resultado parecido.",
+        "**Um detalhe honesto:** nesses estudos as pessoas tomaram mais de 1 grama de gengibre em pó por dia, em cápsulas. Uma rodela fina no chá tem bem menos. Por isso, pense neste chá como um costume gostoso e suave para a digestão, não como um remédio. Se a azia, o enjoo ou o estômago pesado forem frequentes, procure um médico: podem ser sinais de algo que precisa ser investigado.",
+        "A casca da maçã entra pelo sabor e pelo aroma. Ela também tem fibras e compostos naturais da fruta, mas, no chá, o que se aproveita é principalmente o perfume e a cor."
+      ]
+    },
+    {
+      "titulo": "Quem deve ter cuidado",
+      "paragrafos": [
+        "Quem toma **anticoagulante** (como a varfarina) deve conversar com o médico antes de usar gengibre todos os dias, porque ele pode influenciar a coagulação. Quem tem **gastrite ou refluxo** às vezes sente ardor com o gengibre: por isso esta receita usa pouco. Se arder, diminua ou suspenda.",
+        "Grávidas que quiserem usar gengibre para o enjoo devem combinar a quantidade com o obstetra."
+      ]
+    }
+  ],
+  "ingredientes": [
+    {
+      "grupo": "",
+      "itens": [
+        "1 rodela bem fina de gengibre fresco (uns 2 mm, só para perfumar)",
+        "Cascas bem lavadas de 1 maçã vermelha madura",
+        "350 ml de água filtrada"
+      ]
+    }
+  ],
+  "modo_preparo": [
+    {
+      "titulo": "Lave bem a maçã",
+      "texto": "Como vamos usar a casca, lave a maçã com água corrente e uma escovinha. Se quiser, deixe 10 minutos de molho em água com uma colher de bicarbonato e enxágue. Descasque e reserve a polpa para comer ou fazer uma compota."
+    },
+    {
+      "titulo": "Ferva com a panela tampada",
+      "texto": "Coloque a água, as cascas da maçã e a rodela de gengibre numa panela pequena. Tampe e deixe ferver por **5 minutos** em fogo baixo. A tampa segura o perfume dentro da panela."
+    },
+    {
+      "titulo": "Abafe",
+      "texto": "Desligue o fogo e deixe descansar **tampado por mais 4 minutos**. O chá fica dourado e com cheiro de maçã cozida."
+    },
+    {
+      "titulo": "Coe e sirva",
+      "texto": "Coe e tome morno, de manhã ou uns 20 minutos antes de uma refeição. Se quiser, aproveite as cascas cozidas: elas são macias e podem ser comidas."
+    }
+  ],
+  "dicas": [
+    "**Escolha um gengibre firme**, de casca lisa e brilhante. Gengibre murcho ou enrugado está velho e tem menos aroma.",
+    "Não precisa descascar o gengibre: basta lavar bem. A rodela pode ser fina como uma moeda.",
+    "Guarde a raiz de gengibre no congelador, inteira. Ela dura meses e fica até mais fácil de cortar fininho.",
+    "Maçãs bem maduras e vermelhas dão um chá mais doce e de cor mais bonita."
+  ],
+  "substituicoes": [
+    "**Com canela:** um pedacinho de canela em pau na fervura deixa o chá ainda mais aconchegante.",
+    "**Com erva-doce:** meia colher (chá) de sementes de erva-doce na fase de abafar combina muito com a maçã.",
+    "**Com limão:** umas gotas de limão na xícara dão frescor, mas evite se tiver azia.",
+    "**Gengibre em pó:** use só uma pitada; ele é mais forte e arde mais que o fresco."
+  ],
+  "erros_comuns": [
+    "**Exagerar no gengibre.** Muitas rodelas deixam o chá picante e podem irritar o estômago sensível.",
+    "**Ferver sem tampa.** O aroma da maçã e do gengibre vai embora com o vapor.",
+    "**Usar casca sem lavar.** A casca pode ter resíduos; lave bem antes.",
+    "**Tomar muito quente.** Bebidas muito quentes incomodam quem tem refluxo. Espere ficar morno."
+  ],
+  "conservacao": [
+    "O chá fica melhor feito na hora. Se sobrar, guarde numa garrafa de vidro na geladeira por até 1 dia e aqueça sem deixar ferver.",
+    "Se quiser deixar as cascas prontas, guarde-as limpas num saquinho no congelador e use direto, sem descongelar."
+  ],
+  "faq": [
+    {
+      "pergunta": "Chá de gengibre faz mal para quem tem gastrite?",
+      "resposta": "Em pouca quantidade, muita gente com gastrite tolera bem. Mas o gengibre pode arder em algumas pessoas. Comece com uma rodela fina, como nesta receita, e pare se sentir queimação."
+    },
+    {
+      "pergunta": "Posso tomar chá de gengibre todos os dias?",
+      "resposta": "Para a maioria dos adultos, uma a duas xícaras por dia de um chá suave como este não costuma trazer problemas. Quem toma anticoagulante ou vai fazer cirurgia deve conversar com o médico."
+    },
+    {
+      "pergunta": "O chá de gengibre ajuda no enjoo?",
+      "resposta": "Os estudos mais fortes sobre enjoo usaram gengibre em cápsulas, em quantidade maior. Muita gente sente alívio com o chá, mas se o enjoo for frequente, procure um médico para saber a causa."
+    },
+    {
+      "pergunta": "Posso adoçar com mel?",
+      "resposta": "Pode, uma colherinha, depois que o chá amornar. Mas experimente antes sem nada: a maçã já deixa o chá levemente doce."
+    },
+    {
+      "pergunta": "Que horas é melhor tomar?",
+      "resposta": "De manhã ou uns 20 minutos antes do almoço. À noite também pode, pois o chá não tem cafeína."
+    }
+  ],
+  "fontes": [
+    "Viljoen E e colaboradores. A systematic review and meta-analysis of the effect and safety of ginger in the treatment of pregnancy-associated nausea and vomiting. *Nutrition Journal*, 2014.",
+    "Wu KL e colaboradores. Effects of ginger on gastric emptying and motility in healthy humans. *European Journal of Gastroenterology & Hepatology*, 2008.",
+    "Hu ML e colaboradores. Effect of ginger on gastric motility and symptoms of functional dyspepsia. *World Journal of Gastroenterology*, 2011."
+  ],
+  "video": {}
+}

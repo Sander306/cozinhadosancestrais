@@ -5,7 +5,9 @@
   "email": "cozinhadosancestrais@gmail.com",
   "adsense_client": "",
   "data_politicas": "2026-12-06",
-  "horarios": ["07:00", "17:00"],
+  "horarios": [
+    "07:00"
+  ],
   "por_pagina": 24,
   "categorias": {
     "sopas-e-caldos": "Sopas e caldos",
@@ -14,33 +16,39 @@
     "paes-e-bolos": "Pães e bolos",
     "acompanhamentos": "Acompanhamentos",
     "chas-e-bebidas": "Chás e bebidas",
-    "doces-da-roca": "Doces da roça"
+    "doces-da-roca": "Doces da roça",
+    "temperos-e-conservas": "Temperos e conservas"
   },
   "ebooks": {
     "coracao": {
       "titulo": "Coração Forte & Artérias Limpas",
       "texto": "Receitas tradicionais pensadas para o coração e a circulação, com ingredientes de feira e letras grandes.",
-      "url": "https://pay.hotmart.com/I108119934E"
+      "url": "https://pay.hotmart.com/I108119934E",
+      "total": 50
     },
     "mente": {
       "titulo": "Mente Jovem & Cérebro Ativo",
       "texto": "Receitas antigas que alimentam a memória e o foco, fáceis de fazer no dia a dia.",
-      "url": "https://pay.hotmart.com/V108124073N"
+      "url": "https://pay.hotmart.com/V108124073N",
+      "total": 50
     },
     "figado": {
       "titulo": "Fígado Leve & Desintoxicação",
       "texto": "Pratos leves e caseiros, do jeito que as avós faziam, para dar um descanso ao fígado.",
-      "url": "https://pay.hotmart.com/I108124178K"
+      "url": "https://pay.hotmart.com/I108124178K",
+      "total": 50
     },
     "estomago": {
       "titulo": "Estômago Calmo & Intestino Vivo",
       "texto": "Caldos, sopas e receitas suaves para quem sofre com azia, refluxo e intestino preso.",
-      "url": "https://pay.hotmart.com/Q108124234X"
+      "url": "https://pay.hotmart.com/Q108124234X",
+      "total": 50
     },
     "vitalidade": {
       "titulo": "Vitalidade & Imunidade de Ferro",
       "texto": "Receitas de energia e disposição para as juntas e a imunidade, com ingredientes simples.",
-      "url": "https://pay.hotmart.com/Q108124349V"
+      "url": "https://pay.hotmart.com/Q108124349V",
+      "total": 50
     },
     "colecao": {
       "titulo": "Coleção Ouro — os 5 livros + 2 bônus",

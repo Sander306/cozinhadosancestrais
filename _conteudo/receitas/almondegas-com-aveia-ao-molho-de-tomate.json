@@ -1,0 +1,142 @@
+{
+  "slug": "almondegas-com-aveia-ao-molho-de-tomate",
+  "titulo": "Almôndegas com aveia ao molho de tomate: macias, sem fritura e boas para o colesterol",
+  "titulo_curto": "Almôndegas com aveia ao molho",
+  "titulo_seo": "Almôndegas com aveia ao molho de tomate, sem fritar",
+  "descricao": "Receita de almôndegas de patinho com aveia cozidas direto no molho de tomate, sem fritura, e o que os estudos mostram sobre a beta-glucana da aveia e o colesterol.",
+  "data": "2026-12-15",
+  "hora": "07:00",
+  "categoria": "pratos-principais",
+  "tags": ["almôndegas com aveia", "almôndega sem fritura", "almôndegas ao molho", "aveia e colesterol", "beta-glucana", "receita com patinho moído"],
+  "ebook": "coracao",
+  "origem": {"numero": 17},
+  "emoji": "🍝",
+  "imagem": "/receitas/img/almondegas-com-aveia-ao-molho-de-tomate/capa.jpg",
+  "imagem_alt": "Panela com almôndegas de carne cozidas em molho de tomate vermelho, com folhas de manjericão por cima",
+  "tempo_preparo_min": 20,
+  "tempo_cozimento_min": 25,
+  "rendimento": "4 porções (cerca de 16 almôndegas)",
+  "dificuldade": "Fácil",
+  "introducao": [
+    "Almôndega ao molho é comida de domingo, de casa de vó, de prato fundo com macarrão ou arroz branco. Nesta versão, ela fica mais leve sem perder o aconchego: a farinha de rosca dá lugar à **aveia em flocos**, e as bolinhas **cozinham direto no molho**, sem passar pela fritura.",
+    "O resultado são almôndegas macias e suculentas, que absorvem o sabor do tomate, e uma panela só para lavar.",
+    "Abaixo você encontra o passo a passo, os truques para as almôndegas não desmancharem e o que a ciência diz sobre a aveia e o colesterol, incluindo a conta honesta de quanto este prato contribui."
+  ],
+  "secoes": [
+    {
+      "titulo": "O que a ciência diz",
+      "paragrafos": [
+        "A aveia tem um tipo de fibra solúvel chamada **beta-glucana**. No intestino, ela forma um gel que diminui a reabsorção dos ácidos biliares, que o corpo produz a partir do colesterol. Para repor esses ácidos, o fígado retira mais colesterol do sangue.",
+        "O efeito é bem estabelecido. Uma meta-análise de 28 ensaios clínicos publicada no *American Journal of Clinical Nutrition* em 2014 (Whitehead e colaboradores) concluiu que consumir **3 gramas ou mais de beta-glucana de aveia por dia** reduz o LDL, o \"colesterol ruim\", de forma modesta. A Autoridade Europeia de Segurança Alimentar (EFSA) reconheceu essa relação, e a Anvisa também aceita, nos rótulos, que a beta-glucana da aveia ajuda a reduzir a absorção de colesterol, quando acompanhada de alimentação equilibrada.",
+        "**Agora, a conta honesta:** a aveia em flocos tem cerca de 4% de beta-glucana. As 4 colheres desta receita somam uns 35 g de aveia, ou seja, pouco mais de 1 g de beta-glucana para a panela toda. Cada porção fica com cerca de um décimo do que os estudos usaram por dia. Para chegar aos 3 g, a aveia precisa aparecer em outros momentos do dia, como num mingau de aveia no café da manhã.",
+        "Mesmo assim, a troca vale a pena: a aveia substitui a farinha refinada, a almôndega não é frita e a carne usada é o patinho, um corte magro. Quem tem colesterol alto deve seguir o tratamento e as orientações do médico."
+      ]
+    },
+    {
+      "titulo": "Uma receita que atravessou oceanos",
+      "paragrafos": [
+        "A almôndega tem parentes em muitos países: as *albóndigas* espanholas, as *polpette* italianas, as *köfte* turcas. O nome em português vem do árabe *al-bunduqa*, que quer dizer \"a bolinha\", herança dos séculos de presença moura na Península Ibérica.",
+        "No Brasil, a receita ganhou força com os imigrantes italianos, e a almôndega ao sugo virou prato de família em todo o país."
+      ]
+    }
+  ],
+  "ingredientes": [
+    {
+      "grupo": "Para as almôndegas",
+      "itens": [
+        "500 g de patinho bovino moído",
+        "4 colheres (sopa) de aveia em flocos finos (cerca de 35 g)",
+        "1 cebola pequena ralada",
+        "2 dentes de alho picados",
+        "1 ovo (opcional, ajuda a dar liga)",
+        "1 colher (chá) de sal e pimenta-do-reino a gosto",
+        "2 colheres (sopa) de salsinha picada"
+      ]
+    },
+    {
+      "grupo": "Para o molho",
+      "itens": [
+        "2 xícaras (chá) de molho de tomate caseiro (ou 6 tomates maduros batidos e coados)",
+        "1 colher (sopa) de azeite",
+        "Folhas de manjericão a gosto",
+        "½ xícara (chá) de água, se precisar"
+      ]
+    }
+  ],
+  "modo_preparo": [
+    {
+      "titulo": "Misture a massa",
+      "texto": "Numa tigela, junte a carne moída, a aveia, a cebola ralada, o alho, o ovo, o sal, a pimenta e a salsinha. Misture com as mãos só até ficar homogêneo, **sem sovar demais**, para as almôndegas não ficarem duras."
+    },
+    {
+      "titulo": "Descanse",
+      "texto": "Deixe a massa descansar **10 minutos**. Nesse tempo, a aveia absorve a umidade da carne e ajuda a dar liga."
+    },
+    {
+      "titulo": "Modele",
+      "texto": "Com as mãos levemente molhadas, faça bolinhas do tamanho de uma noz grande (cerca de 30 g cada). Rende umas 16."
+    },
+    {
+      "titulo": "Aqueça o molho",
+      "texto": "Numa panela larga, aqueça o azeite e o molho de tomate em fogo médio até começar a borbulhar. O molho precisa cobrir pelo menos metade das almôndegas: se estiver pouco, junte a água."
+    },
+    {
+      "titulo": "Cozinhe direto no molho",
+      "texto": "Coloque as almôndegas no molho uma a uma, sem amontoar. Tampe e cozinhe em **fogo baixo por 18 a 20 minutos**. Na metade do tempo, vire-as com cuidado usando uma colher. Não mexa antes de 8 minutos, para não desmancharem."
+    },
+    {
+      "titulo": "Confira o ponto e sirva",
+      "texto": "Corte uma almôndega ao meio: o centro deve estar **cozido, sem parte rosada**. Junte folhas de manjericão e sirva com arroz, macarrão integral, purê ou polenta."
+    }
+  ],
+  "dicas": [
+    "**Mãos molhadas** evitam que a carne grude e deixam as bolinhas lisinhas.",
+    "Quer mais beta-glucana? Troque metade da aveia em flocos por **farelo de aveia**, que é mais concentrado.",
+    "Para um molho mais encorpado, deixe a panela destampada nos últimos 5 minutos.",
+    "Molho caseiro rápido: refogue alho no azeite, junte tomates maduros batidos, sal e cozinhe 15 minutos."
+  ],
+  "substituicoes": [
+    "**Frango moído:** fica mais leve; acrescente 1 colher (sopa) a mais de aveia.",
+    "**Sem ovo:** aumente a aveia para 5 colheres; a liga fica um pouco menor, mas funciona.",
+    "**Com legumes escondidos:** junte 1 cenoura ou 1 abobrinha ralada fininha (bem espremida) à massa.",
+    "**Assadas:** asse as bolinhas a 200 °C por 15 minutos e depois junte ao molho quente por 5 minutos."
+  ],
+  "erros_comuns": [
+    "**Sovar demais a massa.** As almôndegas ficam duras. Misture só até incorporar.",
+    "**Colocar no molho frio.** Elas soltam a gordura e desmancham. O molho deve estar borbulhando.",
+    "**Mexer cedo demais.** Espere elas firmarem antes de virar.",
+    "**Servir mal cozidas.** Carne moída precisa cozinhar por completo, sem centro rosado."
+  ],
+  "conservacao": [
+    "Na geladeira, em pote fechado e com o molho, duram até 3 dias. Congeladas, até 3 meses: descongele na geladeira e aqueça em fogo baixo.",
+    "Dá para congelar as almôndegas cruas, modeladas, numa assadeira e depois num saco. Cozinhe direto no molho, sem descongelar, com 10 minutos a mais."
+  ],
+  "faq": [
+    {
+      "pergunta": "Aveia substitui a farinha de rosca na almôndega?",
+      "resposta": "Sim. A aveia em flocos finos dá liga e deixa a almôndega macia. Use a mesma quantidade e deixe a massa descansar 10 minutos."
+    },
+    {
+      "pergunta": "Quanto de aveia preciso comer para ajudar no colesterol?",
+      "resposta": "Os estudos usaram cerca de 3 g de beta-glucana por dia, o que equivale a uns 70 a 80 g de aveia em flocos, ou menos com farelo de aveia. O ideal é distribuir ao longo do dia, junto com uma alimentação equilibrada e o tratamento indicado pelo médico."
+    },
+    {
+      "pergunta": "Por que minhas almôndegas desmancham?",
+      "resposta": "Geralmente porque o molho estava frio, a massa ficou muito mole ou elas foram mexidas cedo. Deixe a massa descansar, use o ovo e só vire depois de 8 minutos."
+    },
+    {
+      "pergunta": "Posso usar aveia em flocos grossos?",
+      "resposta": "Pode, mas bata rapidamente no liquidificador antes, para as almôndegas ficarem mais lisas."
+    },
+    {
+      "pergunta": "Patinho é uma carne magra?",
+      "resposta": "Sim. O patinho está entre os cortes bovinos com menos gordura, segundo a Tabela Brasileira de Composição de Alimentos (TACO). Peça para o açougueiro moer na hora."
+    }
+  ],
+  "fontes": [
+    "Whitehead A e colaboradores. Cholesterol-lowering effects of oat β-glucan: a meta-analysis of randomized controlled trials. *American Journal of Clinical Nutrition*, 2014.",
+    "EFSA, Painel de Produtos Dietéticos, Nutrição e Alergias. Parecer científico sobre beta-glucanas de aveia e redução do colesterol sanguíneo, 2010.",
+    "Tabela Brasileira de Composição de Alimentos (TACO), 4ª edição, NEPA/UNICAMP, 2011."
+  ],
+  "video": {}
+}

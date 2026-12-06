@@ -323,16 +323,25 @@ def schema_trilha(itens):
                                 for n, (nome, url) in enumerate(itens, 1)]}
 
 
-def bloco_ebook(chave):
+def bloco_ebook(chave, origem=None):
     if not chave:
         chave = "colecao"
     e = CFG["ebooks"][chave]
+    if origem and e.get("total"):
+        outras = e["total"] - 1
+        gancho = (f'<p><strong>Esta é a receita nº {origem["numero"]} do e-book {escape(e["titulo"])}.</strong> '
+                  f'Gostou? Lá estão outras {outras} receitas como esta, organizadas por objetivo, '
+                  'com ingredientes de feira e letras grandes para ler no celular ou imprimir.</p>')
+        selo = "Receita do nosso e-book"
+    else:
+        gancho = f"<p>{escape(e['texto'])}</p>"
+        selo = "E-book da Cozinha dos Ancestrais"
     preco = (f'<p class="preco">De <s>{e["preco_de"]}</s> por <strong>{e["preco"]}</strong></p>'
              if e.get("preco") else '<p class="preco">De <s>R$ 29,90</s> por <strong>R$ 9,90</strong></p>')
     return f"""<aside class="chamada-livro">
-  <span class="selo">E-book da Cozinha dos Ancestrais</span>
-  <h2>{escape(e['titulo'])}</h2>
-  <p>{escape(e['texto'])}</p>
+  <span class="selo">{selo}</span>
+  <h2 id="livro">{escape(e['titulo'])}</h2>
+  {gancho}
   {preco}
   <a class="botao" href="{e['url']}" rel="nofollow sponsored">Quero este livro</a>
   <a class="botao botao-claro" href="/#catalogo">Ver todos os livros</a>
@@ -363,6 +372,10 @@ def pagina_receita(r, todas):
     atualizado = f' · atualizado em {data_extenso(r["atualizado"])}' if r.get("atualizado") else ""
     corpo.append(f'<div class="meta-post"><span>Por <strong>{escape(r.get("autor", CFG["autor"]))}</strong></span>'
                  f'<span>Publicado em <time datetime="{r["data"]}">{data_extenso(r["data"])}</time>{atualizado}</span></div>')
+    if r.get("origem") and r.get("ebook") in CFG["ebooks"]:
+        corpo.append(f'<p class="caixa" style="margin:.4rem 0 1rem">📖 Receita nº {r["origem"]["numero"]} do e-book '
+                     f'<a href="#livro"><strong>{escape(CFG["ebooks"][r["ebook"]]["titulo"])}</strong></a>, '
+                     'explicada passo a passo e com o que dizem os estudos.</p>')
     corpo.append(f'<figure style="margin:0">{foto(r, "foto-principal")}'
                  + (f'<figcaption>{escape(r["legenda_imagem"])}</figcaption>' if r.get("legenda_imagem") else "")
                  + "</figure>")
@@ -437,7 +450,7 @@ def pagina_receita(r, todas):
         corpo.append("<h2>Como guardar</h2>")
         corpo.append(paragrafos(r["conservacao"] if isinstance(r["conservacao"], list) else [r["conservacao"]]))
 
-    corpo.append(bloco_ebook(r.get("ebook")))
+    corpo.append(bloco_ebook(r.get("ebook"), r.get("origem")))
 
     if r.get("faq"):
         corpo.append('<h2>Perguntas frequentes</h2><div class="faq">')

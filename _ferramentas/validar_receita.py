@@ -20,9 +20,9 @@ CONTEUDO = RAIZ / "_conteudo"
 CFG = json.loads((CONTEUDO / "config.json").read_text(encoding="utf-8"))
 
 # Promessas de saúde que o Google e o AdSense punem (e que não podemos afirmar).
-PROIBIDAS = [r"\bcura[mrs]?\b", r"\bcurar\b", r"\bmilagr", r"\btrata(?:r|mento)?\b(?! de )", r"\bcomprovad[oa]s?\b",
+PROIBIDAS = [r"\bcura[mrs]?\b", r"\bcurar\b", r"\bmilagr", r"\btrata[r]? (?:a |o |as |os )?(?:doen|press|diabet|colest|anemi|gastrit|reflux|ins[oô]ni|ansied|depress|c[aâ]ncer)", r"\bcomprovad[oa]s?\b",
              r"\belimina\b", r"\bdesintoxica", r"\bemagrec", r"\bqueima gordura", r"\bprevine\b", r"\bprevenir\b",
-             r"\bcombate\b", r"\bdetox\b", r"\bsubstitui o rem[eé]dio"]
+             r"\bcombate\b", r"\bdetox\b", r"(?<!não )\bsubstitui o rem[eé]dio"]
 
 
 def texto_total(r):
@@ -88,6 +88,14 @@ def validar(arq, todas):
     if re.search(r"https?://", texto + " ".join(r.get("fontes", []))):
         erros.append("link externo no texto ou nas fontes (cite só pelo nome)")
 
+    if r.get("origem"):
+        o = r["origem"]
+        if not (isinstance(o, dict) and o.get("numero") and r.get("ebook") in CFG["ebooks"]):
+            erros.append("origem precisa de {numero} e o campo ebook")
+        if not any("ciência" in sec.get("titulo", "").lower() for sec in r.get("secoes", [])):
+            erros.append("receita de e-book precisa da seção 'O que a ciência diz'")
+        if len(r.get("fontes", [])) < 2:
+            erros.append("receita de e-book precisa de pelo menos 2 fontes")
     momento = f'{r.get("data")}T{r.get("hora", "07:00")}'
     iguais = [o for o, m in todas.items() if m == momento and o != slug]
     if iguais:

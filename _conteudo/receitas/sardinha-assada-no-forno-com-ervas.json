@@ -1,0 +1,142 @@
+{
+  "slug": "sardinha-assada-no-forno-com-ervas",
+  "titulo": "Sardinha assada no forno com ervas: simples, barata e boa para o cérebro",
+  "titulo_curto": "Sardinha assada no forno com ervas",
+  "titulo_seo": "Sardinha assada no forno com alho, limão e ervas",
+  "descricao": "Receita de sardinha assada no forno com alho, limão e orégano, pronta em 15 minutos, e o que os estudos dizem sobre comer peixe e a memória com o passar dos anos.",
+  "data": "2026-12-09",
+  "hora": "07:00",
+  "categoria": "pratos-principais",
+  "tags": [
+    "sardinha assada no forno",
+    "sardinha assada",
+    "receita de sardinha",
+    "ômega-3 e memória",
+    "peixe para o cérebro",
+    "sardinha fresca"
+  ],
+  "ebook": "mente",
+  "origem": {
+    "numero": 12
+  },
+  "emoji": "🐟",
+  "imagem": "/receitas/img/sardinha-assada-no-forno-com-ervas/capa.jpg",
+  "imagem_alt": "Sardinhas abertas assadas numa assadeira, douradas, com alho picado, orégano e rodelas de limão",
+  "tempo_preparo_min": 10,
+  "tempo_cozimento_min": 15,
+  "rendimento": "3 porções",
+  "dificuldade": "Fácil",
+  "introducao": [
+    "A sardinha foi, por muito tempo, o peixe da mesa simples: barata, farta nas peixarias do litoral e fácil de fazer. Hoje ela volta com outro prestígio, porque é um dos peixes mais ricos em ômega-3, a gordura que os cientistas mais estudam quando o assunto é o cérebro com o passar dos anos.",
+    "Nesta receita a sardinha vai aberta ao forno, com alho, limão, orégano e azeite. Fica pronta em 15 minutos, sem cheiro de fritura pela casa e sem precisar virar o peixe.",
+    "Abaixo você vê o passo a passo, como limpar e abrir a sardinha (ou pedir para o peixeiro fazer) e o que os estudos mostraram sobre comer peixe e a memória."
+  ],
+  "secoes": [
+    {
+      "titulo": "O que a ciência diz",
+      "paragrafos": [
+        "A sardinha é rica em **EPA e DHA**, os dois tipos de ômega-3 de origem marinha. O DHA é um dos principais componentes das membranas das células do cérebro.",
+        "Um dos estudos mais conhecidos acompanhou idosos de Chicago, nos Estados Unidos, por vários anos (Morris e colaboradores, *Archives of Neurology*, 2005). Quem comia peixe pelo menos uma vez por semana teve um declínio da memória e do raciocínio mais lento do que quem quase não comia peixe. O mesmo grupo de pesquisadores incluiu o peixe semanal na **dieta MIND**, um padrão alimentar associado, em estudos de observação, a menor risco de Alzheimer.",
+        "**É importante entender o limite dessas pesquisas.** Elas mostram uma associação: quem come peixe costuma ter outros hábitos saudáveis também. E os estudos que deram **cápsulas** de ômega-3 para pessoas saudáveis, em geral, não mostraram melhora da memória. Por isso a recomendação mais segura é a do prato, não a do frasco: comer peixe de verdade, uma ou duas vezes por semana, dentro de uma alimentação equilibrada.",
+        "De quebra, a sardinha traz proteína de boa qualidade e, quando comida com as espinhas bem macias (como na sardinha em conserva ou na panela de pressão), também cálcio, segundo a Tabela Brasileira de Composição de Alimentos (TACO)."
+      ]
+    },
+    {
+      "titulo": "Por que assar em vez de fritar",
+      "paragrafos": [
+        "No forno, a sardinha cozinha no próprio azeite e no suco do limão, sem absorver óleo de fritura. O resultado é um peixe macio por dentro, levemente dourado por fora, e muito mais leve para quem tem o estômago sensível.",
+        "Além disso, a cozinha fica livre daquele cheiro forte que gruda nas cortinas, um dos motivos que faz muita gente desistir da sardinha fresca."
+      ]
+    }
+  ],
+  "ingredientes": [
+    {
+      "grupo": "",
+      "itens": [
+        "6 sardinhas frescas inteiras, limpas e abertas (espalmadas), cerca de 600 g",
+        "2 dentes de alho bem picadinhos",
+        "Suco de 1 limão",
+        "1 colher (sopa) de orégano fresco ou seco",
+        "2 colheres (sopa) de azeite de oliva extravirgem, mais um pouco para untar",
+        "Sal e pimenta-do-reino a gosto",
+        "Para servir (opcional): rodelas de limão, salsinha picada, batatas cozidas e salada verde"
+      ]
+    }
+  ],
+  "modo_preparo": [
+    {
+      "titulo": "Prepare as sardinhas",
+      "texto": "Se comprou inteiras, peça ao peixeiro para limpar e abrir (espalmar). Em casa, lave rapidamente em água corrente e seque bem com papel-toalha. Peixe seco doura melhor."
+    },
+    {
+      "titulo": "Preaqueça o forno",
+      "texto": "Ligue o forno a **200 °C** por 10 minutos. Unte uma assadeira com um fio de azeite."
+    },
+    {
+      "titulo": "Arrume na assadeira",
+      "texto": "Coloque as sardinhas abertas, **com a pele para baixo**, uma ao lado da outra, sem sobrepor. Tempere com uma pitada de sal e pimenta."
+    },
+    {
+      "titulo": "Tempere com alho, limão e orégano",
+      "texto": "Regue com o suco de limão, espalhe o alho picado e o orégano por cima e finalize com as 2 colheres de azeite."
+    },
+    {
+      "titulo": "Asse",
+      "texto": "Leve ao forno por **12 a 15 minutos**, até a carne ficar opaca e se soltar facilmente com um garfo. Não precisa virar. Cuidado para não passar do ponto: sardinha assada demais fica seca."
+    },
+    {
+      "titulo": "Sirva",
+      "texto": "Sirva quente, com salsinha picada, mais limão e batatas cozidas ou salada. Ela também fica ótima fria no dia seguinte, sobre uma fatia de pão."
+    }
+  ],
+  "dicas": [
+    "**Como saber se a sardinha está fresca:** olhos brilhantes e salientes, guelras vermelhas, corpo firme e cheiro de mar, não de peixe velho.",
+    "Peça ao peixeiro para **espalmar** (abrir como um livro e tirar a espinha central). Facilita muito na hora de comer.",
+    "Quer uma casquinha mais dourada? Nos 3 minutos finais, ligue o grill do forno.",
+    "Sobrou? Desfie a sardinha assada, misture com tomate, cebola e azeite e use como recheio de sanduíche ou de torta."
+  ],
+  "substituicoes": [
+    "**Sardinha em lata:** sem tempo de ir à peixaria, escorra uma lata de sardinha em óleo ou água, tempere do mesmo jeito e leve ao forno só por 8 minutos para aquecer.",
+    "**Outros peixes pequenos:** manjuba e pescadinha funcionam bem, com 2 ou 3 minutos a menos de forno.",
+    "**Outras ervas:** troque o orégano por alecrim, tomilho ou salsinha.",
+    "**Com tomate:** forre a assadeira com rodelas de tomate e cebola antes de colocar as sardinhas; fica mais suculento."
+  ],
+  "erros_comuns": [
+    "**Assar com o forno frio.** O peixe solta água e cozinha em vez de assar. Sempre preaqueça.",
+    "**Amontoar as sardinhas.** Uma em cima da outra, elas cozinham no vapor e ficam moles.",
+    "**Passar do ponto.** Sardinha é fina e assa rápido. Comece a conferir aos 12 minutos.",
+    "**Não secar o peixe.** A água da lavagem impede que doure."
+  ],
+  "conservacao": [
+    "A sardinha assada dura até 2 dias na geladeira, em pote fechado. Coma fria ou aqueça rapidamente no forno.",
+    "A sardinha fresca crua deve ser preparada no mesmo dia da compra ou congelada limpa, por até 3 meses."
+  ],
+  "faq": [
+    {
+      "pergunta": "Sardinha em lata tem ômega-3?",
+      "resposta": "Tem. A sardinha em conserva também é uma boa fonte de ômega-3 e, como as espinhas ficam macias, de cálcio. Prefira a conservada em água ou em azeite e confira o sal no rótulo."
+    },
+    {
+      "pergunta": "Quantas vezes por semana devo comer peixe?",
+      "resposta": "As recomendações de saúde costumam sugerir peixe pelo menos duas vezes por semana, de preferência os mais gordurosos, como sardinha, salmão, atum e cavalinha."
+    },
+    {
+      "pergunta": "Precisa tirar a espinha da sardinha?",
+      "resposta": "Na sardinha espalmada a espinha central já sai. As espinhas pequenas que ficam são finas e, depois de assadas, podem ser comidas por quem não se incomoda."
+    },
+    {
+      "pergunta": "Como tirar o cheiro de peixe da casa?",
+      "resposta": "Asse em vez de fritar, abra a janela e, depois, ferva uma panelinha com água, casca de limão e canela por alguns minutos."
+    },
+    {
+      "pergunta": "Cápsula de ômega-3 substitui o peixe?",
+      "resposta": "Não da mesma forma. Os estudos com cápsulas em pessoas saudáveis não mostraram benefício para a memória. O peixe traz outros nutrientes juntos. Suplemento só com orientação de médico ou nutricionista."
+    }
+  ],
+  "fontes": [
+    "Morris MC e colaboradores. Fish consumption and cognitive decline with age in a large community study. *Archives of Neurology*, 2005.",
+    "Morris MC e colaboradores. MIND diet associated with reduced incidence of Alzheimer's disease. *Alzheimer's & Dementia*, 2015.",
+    "Tabela Brasileira de Composição de Alimentos (TACO), 4ª edição, NEPA/UNICAMP, 2011."
+  ],
+  "video": {}
+}
