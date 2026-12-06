@@ -26,7 +26,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy1.outputs.page_url || steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
@@ -49,7 +49,17 @@ jobs:
         with:
           path: _site
 
+      # O GitHub às vezes recusa o deploy por instabilidade ("try again later"): tenta de novo.
+      - id: deploy1
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      - name: Esperar antes da 2ª tentativa
+        if: steps.deploy1.outcome == 'failure'
+        run: sleep 60
+
       - id: deploy
+        if: steps.deploy1.outcome == 'failure'
         uses: actions/deploy-pages@v4
 
       - name: Avisar Bing e outros buscadores (IndexNow)
