@@ -209,10 +209,12 @@ document.getElementById('cookies-ok').onclick=function(){localStorage.setItem('c
 
 
 def anuncio():
-    if not CFG.get("adsense_client"):
+    # blocos manuais só depois da aprovação, com o ID do bloco ("adsense_slot" em config.json);
+    # até lá, só o código do AdSense no <head> (verificação e anúncios automáticos)
+    if not (CFG.get("adsense_client") and CFG.get("adsense_slot")):
         return ""
     return ('<div class="anuncio"><ins class="adsbygoogle" style="display:block" '
-            f'data-ad-client="{CFG["adsense_client"]}" data-ad-format="auto" data-full-width-responsive="true"></ins>'
+            f'data-ad-client="{CFG["adsense_client"]}" data-ad-slot="{CFG["adsense_slot"]}" data-ad-format="auto" data-full-width-responsive="true"></ins>'
             '<script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div>')
 
 
