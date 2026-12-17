@@ -1,0 +1,135 @@
+{
+  "slug": "caldo-tradicional-de-mocoto-com-curcuma",
+  "titulo": "Caldo de mocotó caseiro com cúrcuma e louro, na panela de pressão",
+  "titulo_curto": "Caldo de mocotó com cúrcuma e louro",
+  "titulo_seo": "Caldo de mocotó caseiro na pressão (com cúrcuma)",
+  "descricao": "Caldo de mocotó caseiro na panela de pressão, com cúrcuma, louro e alho, do jeito tradicional, e o que a ciência diz de verdade sobre colágeno e as juntas.",
+  "data": "2026-12-21",
+  "hora": "07:00",
+  "categoria": "sopas-e-caldos",
+  "tags": ["caldo de mocotó", "mocotó", "caldo de mocotó caseiro", "caldo de mocotó na pressão", "colágeno", "caldo para as juntas"],
+  "ebook": "vitalidade",
+  "origem": {"numero": 1},
+  "emoji": "🍲",
+  "imagem": "/receitas/img/caldo-tradicional-de-mocoto-com-curcuma/capa.jpg",
+  "imagem_alt": "Cumbuca de barro com caldo de mocotó dourado e espesso, pedaços de mocotó e cheiro-verde picado por cima",
+  "tempo_preparo_min": 20,
+  "tempo_cozimento_min": 90,
+  "rendimento": "6 porções",
+  "dificuldade": "Média",
+  "introducao": [
+    "O caldo de mocotó é daqueles pratos que dividem a família: tem quem torça o nariz e tem quem atravesse a cidade por uma cumbuca bem quente. No Nordeste e no interior de Minas e de São Paulo, ele é servido nas noites frias, nos botecos de esquina e depois de festa, com fama de **dar sustança**.",
+    "Mocotó é a pata do boi, cheia de cartilagem e tendão. Cozida devagar, ela solta **gelatina**, que deixa o caldo grosso e brilhante, daquele que vira geleia na geladeira. Nesta versão, o mocotó cozinha na panela de pressão com cebola, alho e louro, e a cúrcuma entra no fim para dar cor dourada.",
+    "Abaixo você encontra o passo a passo, o truque para tirar a gordura e o que os estudos dizem de verdade sobre colágeno e as juntas."
+  ],
+  "secoes": [
+    {
+      "titulo": "O que a ciência diz",
+      "paragrafos": [
+        "A fama do mocotó para as juntas vem do **colágeno**, a proteína que forma cartilagens e tendões. No cozimento longo, esse colágeno vira gelatina e vai para o caldo. A ideia é antiga: comer cartilagem para ajudar a cartilagem.",
+        "Os estudos que mostraram algum alívio da dor nas juntas usaram **colágeno em pó, em doses medidas**, geralmente 10 gramas por dia, durante meses. Caldo caseiro é diferente. Em 2019, pesquisadores do Instituto Australiano do Esporte analisaram caldos de osso feitos em casa e comprados prontos (Alcock e colaboradores, *International Journal of Sport Nutrition and Exercise Metabolism*). A quantidade dos aminoácidos do colágeno **variou muito de um caldo para outro** e ficou abaixo das doses usadas nas pesquisas.",
+        "Ou seja: o caldo de mocotó é uma comida nutritiva e reconfortante, rica em gelatina e proteína, mas **não há prova de que ele refaça a cartilagem** dos joelhos ou do quadril.",
+        "**E a cúrcuma?** Uma revisão de oito estudos publicada em 2016 no *Journal of Medicinal Food* (Daily e colaboradores) viu que extratos de cúrcuma reduziram a dor de artrite de forma parecida com alguns analgésicos. Mas os estudos eram pequenos e usaram **cápsulas concentradas**, não a cúrcuma em pó do tempero. No caldo, ela entra pelo sabor e pela cor.",
+        "**Quem deve ter cuidado:** o mocotó tem bastante gordura. Quem tem colesterol alto, doença do coração ou da vesícula deve tirar bem a gordura (veja o truque abaixo) e comer em porção pequena. Quem toma anticoagulante deve evitar grandes quantidades de cúrcuma e conversar com o médico."
+      ]
+    },
+    {
+      "titulo": "Um prato de aproveitamento",
+      "paragrafos": [
+        "O mocotó nasceu do aproveitamento: as partes do boi que sobravam depois dos cortes nobres viravam comida nas casas mais simples. Panela grande, fogo baixo e muitas horas transformavam pata, rabo e tutano em pratos de muita sustância.",
+        "Com a panela de pressão, o que levava a tarde inteira passou a ficar pronto em pouco mais de uma hora."
+      ]
+    }
+  ],
+  "ingredientes": [
+    {
+      "grupo": "",
+      "itens": [
+        "1 kg de mocotó bovino limpo, cortado em rodelas grossas (peça ao açougueiro)",
+        "1 cebola grande inteira, com casca, lavada",
+        "4 dentes de alho amassados",
+        "3 folhas de louro",
+        "1 colher (sopa) de cúrcuma em pó",
+        "2,5 litros de água filtrada",
+        "1 colher (sopa) de sal, ou a gosto",
+        "Cheiro-verde picado para servir",
+        "Para a pré-fervura: água para cobrir e 2 colheres (sopa) de vinagre ou o suco de 1 limão"
+      ]
+    }
+  ],
+  "modo_preparo": [
+    {
+      "titulo": "Lave e escalde o mocotó",
+      "texto": "Lave bem as rodelas de mocotó em água corrente. Coloque numa panela, cubra com água, junte o vinagre ou o limão e deixe ferver por **10 minutos**. Descarte essa água e lave as peças de novo. Esse passo, que as avós sempre faziam, tira impurezas e o cheiro forte."
+    },
+    {
+      "titulo": "Cozinhe na pressão",
+      "texto": "Passe o mocotó para a panela de pressão com a cebola inteira com casca, o alho, o louro, o sal e os 2,5 litros de água. A panela não deve passar de dois terços da capacidade. Feche e, quando pegar pressão, cozinhe por **1 hora** em fogo médio-baixo."
+    },
+    {
+      "titulo": "Espere a pressão sair",
+      "texto": "Desligue e espere a pressão sair sozinha, sem levantar a válvula. Abra a panela com cuidado, longe do rosto."
+    },
+    {
+      "titulo": "Engrosse com a cúrcuma",
+      "texto": "Retire a cebola e o louro. Junte a cúrcuma e deixe ferver **sem tampa**, em fogo baixo, por mais **15 minutos**, mexendo de vez em quando, até o caldo engrossar e ficar dourado."
+    },
+    {
+      "titulo": "Separe os ossos",
+      "texto": "Retire as peças maiores. Separe a carne e a cartilagem macia dos ossos, pique em pedaços pequenos e devolva ao caldo. Descarte os ossos."
+    },
+    {
+      "titulo": "Sirva",
+      "texto": "Prove o sal e sirva bem quente, numa cumbuca, com cheiro-verde picado na hora. Quem gosta pode pingar algumas gotas de limão ou de pimenta."
+    }
+  ],
+  "dicas": [
+    "**O truque da gordura:** deixe o caldo esfriar e passe a noite na geladeira. A gordura endurece por cima, numa camada branca, e sai inteira com uma colher. O caldo fica bem mais leve.",
+    "Na geladeira, o caldo vira uma **geleia firme**. É sinal de que a gelatina saiu do mocotó. No fogo, ele volta a ser líquido.",
+    "Peça ao açougueiro para cortar o mocotó em rodelas: em casa, com faca comum, não dá.",
+    "Sirva com torradas ou pão para molhar no caldo."
+  ],
+  "substituicoes": [
+    "**Sem panela de pressão:** cozinhe em panela comum, tampada, em fogo baixo, por 3 a 4 horas, completando com água quente.",
+    "**Com legumes:** junte batata, mandioca ou abóbora em cubos nos últimos 15 minutos.",
+    "**Pé de frango** no lugar do mocotó: cozinha em 40 minutos na pressão e dá um caldo mais leve.",
+    "**Colorau** no lugar da cúrcuma, para um caldo avermelhado."
+  ],
+  "erros_comuns": [
+    "**Pular a pré-fervura.** O caldo fica turvo e com cheiro forte.",
+    "**Abrir a panela de pressão com pressa.** Além do risco, o caldo espirra. Espere a pressão sair sozinha.",
+    "**Encher demais a panela de pressão.** Passou de dois terços, a válvula pode entupir com a espuma.",
+    "**Servir com toda a gordura.** O caldo fica pesado e enjoa. Retire a camada de cima."
+  ],
+  "conservacao": [
+    "Dura até 4 dias na geladeira e até 3 meses no congelador, em potes fechados.",
+    "Reaqueça em fogo baixo, mexendo: o caldo volta a ficar líquido em poucos minutos. Ferva por um minuto antes de servir."
+  ],
+  "faq": [
+    {
+      "pergunta": "Caldo de mocotó faz bem para as juntas?",
+      "resposta": "Ele é rico em gelatina, que vem do colágeno. Mas os estudos que viram alívio da dor usaram colágeno em pó em doses medidas, e os caldos caseiros têm quantidades muito variáveis. É uma comida nutritiva, não um tratamento para artrose."
+    },
+    {
+      "pergunta": "Caldo de mocotó engorda?",
+      "resposta": "Ele tem bastante gordura e calorias se for servido sem tirar a camada de cima. Tirando a gordura na geladeira, fica bem mais leve. Uma cumbuca pequena basta."
+    },
+    {
+      "pergunta": "Onde compro mocotó?",
+      "resposta": "Em açougues e mercados maiores, muitas vezes já limpo e cortado. Peça para cortar em rodelas grossas."
+    },
+    {
+      "pergunta": "Por que o caldo virou geleia na geladeira?",
+      "resposta": "É a gelatina do mocotó. Quanto mais firme a geleia, mais gelatina o caldo tem. No fogo, ela derrete de novo."
+    },
+    {
+      "pergunta": "Quem tem gota pode comer?",
+      "resposta": "Carnes e caldos de carne em grande quantidade podem piorar a gota. Quem tem gota ou ácido úrico alto deve comer pouco e conversar com o médico."
+    }
+  ],
+  "fontes": [
+    "Alcock RD, Shaw GC, Burke LM. Bone broth unlikely to provide reliable concentrations of collagen precursors compared with supplemental sources of collagen used in collagen research. *International Journal of Sport Nutrition and Exercise Metabolism*, 2019.",
+    "Daily JW, Yang M, Park S. Efficacy of turmeric extracts and curcumin for alleviating the symptoms of joint arthritis: a systematic review and meta-analysis of randomized clinical trials. *Journal of Medicinal Food*, 2016."
+  ],
+  "video": {}
+}

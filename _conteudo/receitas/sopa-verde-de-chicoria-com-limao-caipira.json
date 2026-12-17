@@ -1,0 +1,129 @@
+{
+  "slug": "sopa-verde-de-chicoria-com-limao-caipira",
+  "titulo": "Sopa verde de chicória com chuchu e limão: leve, rápida e amarguinha",
+  "titulo_curto": "Sopa verde de chicória com limão",
+  "titulo_seo": "Sopa de chicória com chuchu e limão (leve e rápida)",
+  "descricao": "Sopa leve de chicória com chuchu, alho e limão, pronta em 25 minutos, e o que a ciência diz sobre alimentação e gordura no fígado, sem promessas de limpeza.",
+  "data": "2026-12-22",
+  "hora": "07:00",
+  "categoria": "sopas-e-caldos",
+  "tags": ["sopa de chicória", "sopa de chuchu", "sopa leve", "sopa verde", "gordura no fígado alimentação", "receita com chicória"],
+  "ebook": "figado",
+  "origem": {"numero": 2},
+  "emoji": "🥬",
+  "imagem": "/receitas/img/sopa-verde-de-chicoria-com-limao-caipira/capa.jpg",
+  "imagem_alt": "Tigela com sopa verde-clara de chuchu amassado com folhas de chicória murchas, gomo de limão ao lado",
+  "tempo_preparo_min": 10,
+  "tempo_cozimento_min": 20,
+  "rendimento": "3 porções",
+  "dificuldade": "Fácil",
+  "introducao": [
+    "Chicória é aquela folha de feira de gosto amarguinho, que muita gente só come refogada. Na roça, as avós colocavam um maço no caldo no fim do dia, com o que tivesse na horta. Esta sopa é desse jeito: **chuchu, alho, chicória e limão**, pronta em menos de meia hora.",
+    "O chuchu, que muitos acham sem graça, aqui é o segredo: ele cozinha rápido, amassa fácil e dá corpo à sopa sem pesar. A chicória entra **com o fogo desligado** e murcha só no calor da panela, ficando verde e macia. O limão no final equilibra o amargor.",
+    "É uma sopa leve, de poucas calorias, boa para o jantar. Abaixo, o passo a passo e o que se sabe de verdade sobre alimentação e o fígado."
+  ],
+  "secoes": [
+    {
+      "titulo": "O que a ciência diz",
+      "paragrafos": [
+        "Muita gente procura receitas para \"limpar o fígado\". É importante dizer com clareza: o fígado faz a própria limpeza, e **nenhum alimento sozinho limpa o fígado**. Também não encontramos estudos em pessoas mostrando que a chicória faz a vesícula \"expulsar bile estagnada\", como se diz por aí. O gosto amargo da chicória vem de substâncias naturais da planta, mas os efeitos dela foram vistos principalmente em laboratório e em animais.",
+        "O que a ciência mostra com bastante segurança é outra coisa. A diretriz das sociedades europeias de fígado, diabetes e obesidade, publicada em 2016 no *Journal of Hepatology* (EASL, EASD e EASO), diz que a principal forma de reduzir a **gordura no fígado** é perder peso com uma alimentação equilibrada e atividade física. Perder de **7% a 10% do peso** já melhora o fígado em muitas pessoas. A alimentação no estilo mediterrâneo, com muitas verduras, legumes, azeite e peixe, e com pouco açúcar e pouca comida ultraprocessada, é uma das recomendadas.",
+        "É aí que esta sopa ajuda: ela é **farta em verdura, com pouquíssima gordura e poucas calorias**. Segundo a Tabela Brasileira de Composição de Alimentos (TACO), o chuchu cozido tem cerca de 20 calorias a cada 100 gramas. Uma tigela grande sacia e cabe bem num jantar mais leve.",
+        "**Quem deve ter cuidado:** a chicória tem bastante vitamina K. Quem toma anticoagulante como a varfarina pode comer, mas deve manter a quantidade de folhas parecida de uma semana para outra e avisar o médico. E quem tem pedra na vesícula com dor deve seguir a orientação do médico sobre a alimentação."
+      ]
+    },
+    {
+      "titulo": "Chicória, escarola ou almeirão?",
+      "paragrafos": [
+        "No Brasil, o nome chicória é usado para folhas parecidas da mesma família. Em muitas feiras, chicória é a folha crespa e recortada, parente da **escarola**. O **almeirão**, de folhas compridas, também é da família e é ainda mais amargo.",
+        "Qualquer uma delas serve nesta sopa. Se a sua for muito amarga, use um pouco menos ou junte metade de escarola."
+      ]
+    }
+  ],
+  "ingredientes": [
+    {
+      "grupo": "",
+      "itens": [
+        "1 maço de chicória fresca, lavada e picada (cerca de 250 g de folhas)",
+        "1 chuchu médio descascado, em cubos",
+        "2 dentes de alho picados",
+        "1 colher (sopa) de azeite de oliva, mais um fio para servir",
+        "1 litro de água quente",
+        "1 colher (chá) rasa de sal, ou a gosto",
+        "Suco de 1/2 limão caipira (ou limão-cravo)",
+        "Opcional: 1 batata pequena em cubos, para uma sopa mais encorpada"
+      ]
+    }
+  ],
+  "modo_preparo": [
+    {
+      "titulo": "Lave bem a chicória",
+      "texto": "Separe as folhas, deixe de molho por alguns minutos em água com um pouco de vinagre e enxágue em água corrente. A chicória costuma vir com terra no pé. Pique as folhas e os talos mais finos."
+    },
+    {
+      "titulo": "Refogue o alho e o chuchu",
+      "texto": "Numa panela média, aqueça o azeite em fogo baixo e doure levemente o alho, sem queimar. Junte o chuchu em cubos (e a batata, se usar) e mexa por 2 minutos."
+    },
+    {
+      "titulo": "Cozinhe o chuchu",
+      "texto": "Cubra com a água quente, junte o sal e cozinhe com a panela semitampada por **15 minutos**, até o chuchu ficar bem macio, quase transparente."
+    },
+    {
+      "titulo": "Chicória com o fogo desligado",
+      "texto": "Desligue o fogo, junte a chicória picada, mexa e **tampe a panela por 5 minutos**. O calor murcha as folhas sem cozinhar demais, e elas ficam verdes e macias."
+    },
+    {
+      "titulo": "Amasse e finalize",
+      "texto": "Amasse o chuchu grosseiramente com um garfo ou com a concha, contra a parede da panela, para engrossar a sopa. Esprema o limão, prove o sal e sirva com um fio de azeite cru."
+    }
+  ],
+  "dicas": [
+    "**O limão vai no fim**, com o fogo desligado: assim o sabor fica fresco e equilibra o amargor da chicória.",
+    "Gosta de sopa lisa? Bata tudo no liquidificador depois dos 5 minutos de descanso.",
+    "Para virar um jantar completo, junte um ovo pochê ou um pouco de frango desfiado no prato.",
+    "Chicória murcha rápido na geladeira. Compre no dia ou guarde embrulhada em pano úmido."
+  ],
+  "substituicoes": [
+    "**Escarola ou almeirão** no lugar da chicória, na mesma quantidade.",
+    "**Abobrinha** no lugar do chuchu: cozinha em 10 minutos.",
+    "**Couve fatiada fininha** no lugar da chicória, para uma sopa menos amarga.",
+    "**Limão-taiti** se não achar o caipira: use um pouco menos, porque é mais ácido."
+  ],
+  "erros_comuns": [
+    "**Cozinhar a chicória junto com o chuchu.** Ela escurece e o amargor fica muito mais forte.",
+    "**Lavar mal as folhas.** A terra do pé da chicória range no dente.",
+    "**Queimar o alho.** Ele amarga e se soma ao amargor da folha.",
+    "**Esquecer o sal.** O chuchu é muito suave e precisa de tempero."
+  ],
+  "conservacao": [
+    "Dura até 2 dias na geladeira, em pote fechado. As folhas escurecem um pouco, mas o sabor continua bom.",
+    "Não recomendamos congelar depois de pronta: a chicória fica mole. Se quiser congelar, congele só a base de chuchu e junte as folhas frescas na hora."
+  ],
+  "faq": [
+    {
+      "pergunta": "Sopa de chicória limpa o fígado?",
+      "resposta": "Nenhum alimento limpa o fígado sozinho. O que os estudos mostram é que perder peso e comer mais verduras, legumes e menos açúcar ajuda quem tem gordura no fígado. Esta sopa é leve e cheia de verdura, então combina com essa alimentação."
+    },
+    {
+      "pergunta": "Como tirar o amargo da chicória?",
+      "resposta": "Não cozinhe demais, use o limão no final e combine com um legume adocicado, como o chuchu ou a abóbora. Se for muito amarga, misture com escarola."
+    },
+    {
+      "pergunta": "Quem toma varfarina pode comer chicória?",
+      "resposta": "Pode, mas a chicória tem vitamina K. O importante é não mudar muito a quantidade de folhas verdes de uma semana para outra e avisar o médico."
+    },
+    {
+      "pergunta": "Chuchu tem algum valor nutritivo?",
+      "resposta": "Ele tem muita água, poucas calorias e um pouco de fibra e vitamina C. Não é o legume mais rico, mas é ótimo para dar volume e saciedade às sopas."
+    },
+    {
+      "pergunta": "Posso usar a sopa no jantar todos os dias?",
+      "resposta": "Pode, variando as verduras ao longo da semana. Para não ficar com fome à noite, acompanhe com uma proteína, como ovo, frango ou feijão."
+    }
+  ],
+  "fontes": [
+    "European Association for the Study of the Liver (EASL), European Association for the Study of Diabetes (EASD) e European Association for the Study of Obesity (EASO). EASL-EASD-EASO Clinical Practice Guidelines for the management of non-alcoholic fatty liver disease. *Journal of Hepatology*, 2016.",
+    "Tabela Brasileira de Composição de Alimentos (TACO), 4ª edição, NEPA/UNICAMP, 2011."
+  ],
+  "video": {}
+}

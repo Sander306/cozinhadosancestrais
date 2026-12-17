@@ -1,0 +1,135 @@
+{
+  "slug": "canja-reconfortante-com-arroz-integral-e-cenoura",
+  "titulo": "Canja de galinha com arroz e cenoura ralada: a sopa leve para o estômago",
+  "titulo_curto": "Canja reconfortante com arroz e cenoura",
+  "titulo_seo": "Canja de galinha leve com arroz e cenoura ralada",
+  "descricao": "Receita de canja de galinha leve, com peito de frango, arroz bem cozido e cenoura ralada, para dias de estômago sensível, e o que a ciência já estudou sobre ela.",
+  "data": "2026-12-20",
+  "hora": "07:00",
+  "categoria": "sopas-e-caldos",
+  "tags": ["canja de galinha", "canja", "sopa para o estômago", "canja leve", "sopa de frango com arroz", "comida para quem está doente"],
+  "ebook": "estomago",
+  "origem": {"numero": 3},
+  "emoji": "🍲",
+  "imagem": "/receitas/img/canja-reconfortante-com-arroz-integral-e-cenoura/capa.jpg",
+  "imagem_alt": "Prato fundo com canja de galinha cremosa, arroz bem cozido, frango desfiado e cenoura ralada alaranjada",
+  "tempo_preparo_min": 10,
+  "tempo_cozimento_min": 40,
+  "rendimento": "3 porções",
+  "dificuldade": "Fácil",
+  "introducao": [
+    "Poucas comidas são tão brasileiras quanto a canja. É a sopa que a avó fazia quando alguém da casa estava de cama, com gripe, com o estômago ruim ou simplesmente sem fome. Ela esquenta, hidrata e desce fácil.",
+    "Esta versão é a canja mais leve possível, pensada para **dias de estômago sensível**: peito de frango em cubinhos, arroz cozido até desmanchar, cenoura ralada bem fina e uma folha de louro. Sem fritura, sem gordura sobrando, só um fio de azeite cru no prato.",
+    "Abaixo você encontra o passo a passo, a diferença entre usar arroz branco ou integral e o que os pesquisadores já descobriram sobre a velha canja."
+  ],
+  "secoes": [
+    {
+      "titulo": "O que a ciência diz",
+      "paragrafos": [
+        "A canja virou até objeto de pesquisa. Em 2000, o médico Stephen Rennard e sua equipe, da Universidade de Nebraska, publicaram na revista *Chest* um estudo em que testaram, em laboratório, a sopa de galinha feita pela avó de um dos pesquisadores. Ela **diminuiu o movimento dos neutrófilos**, células de defesa ligadas à inflamação das vias respiratórias (Rennard e colaboradores).",
+        "**O limite:** foi um teste em células, no laboratório, e não em pessoas doentes. O próprio autor disse que é uma evidência limitada. Um estudo bem mais antigo, de 1978, também na *Chest*, viu que beber líquido quente, principalmente sopa de galinha, ajudou o muco do nariz a escorrer mais depressa em voluntários saudáveis (Saketkhoo e colaboradores).",
+        "Para o estômago, a explicação é mais simples e não precisa de estudo sofisticado: a canja é **morna, salgadinha, com pouca gordura** e com amido bem cozido. Ela repõe líquido e sal, o que ajuda quando há vômito ou diarreia, e o arroz que desmancha é fácil de digerir. Por isso ela é tão usada como comida leve depois de um mal-estar.",
+        "**Quando procurar o médico:** se a diarreia ou o vômito durarem mais de dois dias, se houver sangue, febre alta, muita fraqueza, boca muito seca ou pouco xixi. Em pessoas mais velhas, a desidratação acontece mais rápido. A canja ajuda a se alimentar, mas não substitui o soro de reidratação quando ele é necessário."
+      ]
+    },
+    {
+      "titulo": "Arroz branco ou integral?",
+      "paragrafos": [
+        "O e-book traz a canja com arroz integral, que tem mais fibras e ajuda o intestino nos dias normais. Mas, **nos dias em que o estômago está irritado**, o arroz branco é mais suave: tem menos fibra e desmancha mais fácil. Por isso deixamos as duas opções.",
+        "Se usar o integral, ele precisa de mais tempo e de mais água. Os tempos estão no passo a passo."
+      ]
+    },
+    {
+      "titulo": "De onde vem a canja",
+      "paragrafos": [
+        "A palavra canja chegou ao português vinda da Ásia, pelas navegações, e se referia a um caldo de arroz. Os portugueses juntaram a galinha, e a canja se espalhou pelo Brasil como a sopa de cuidado por excelência, servida a doentes e a mulheres de resguardo depois do parto."
+      ]
+    }
+  ],
+  "ingredientes": [
+    {
+      "grupo": "",
+      "itens": [
+        "300 g de peito de frango sem pele, em cubinhos",
+        "1/3 de xícara (chá) de arroz lavado (cerca de 65 g), branco ou integral",
+        "1 cenoura média ralada fina",
+        "1 folha de louro",
+        "1 litro de água filtrada (1,3 litro se o arroz for integral)",
+        "1 colher (chá) rasa de sal",
+        "1 fio de azeite de oliva cru para servir",
+        "Opcional: salsinha picada bem fininha"
+      ]
+    }
+  ],
+  "modo_preparo": [
+    {
+      "titulo": "Cozinhe o frango com o louro",
+      "texto": "Coloque o frango em cubinhos, a folha de louro, o sal e a água numa panela. Leve ao fogo médio e, quando ferver, abaixe e cozinhe por **15 minutos**. Retire com uma escumadeira a espuma que subir: assim o caldo fica limpo e leve."
+    },
+    {
+      "titulo": "Junte o arroz e a cenoura",
+      "texto": "Acrescente o arroz lavado e a cenoura ralada fina. Mexa para o arroz não grudar no fundo."
+    },
+    {
+      "titulo": "Cozinhe até o arroz desmanchar",
+      "texto": "Deixe em **fogo baixo**, com a panela semitampada, mexendo de vez em quando. Com arroz branco, são cerca de **25 minutos**; com integral, de **35 a 40 minutos**. O ponto é quando o arroz se abre e o caldo fica grosso e cremoso. Se secar demais, junte água quente."
+    },
+    {
+      "titulo": "Desfie o frango",
+      "texto": "Retire alguns cubos de frango, desfie com dois garfos e devolva à panela. Quem tem dificuldade para mastigar pode desfiar todo o frango."
+    },
+    {
+      "titulo": "Tire o louro e sirva",
+      "texto": "Descarte a folha de louro, prove o sal e sirva **morna**, com um fio de azeite cru por cima e, se quiser, um pouco de salsinha."
+    }
+  ],
+  "dicas": [
+    "**Ralar a cenoura no ralo fino** faz ela cozinhar por inteiro e quase sumir no caldo, sem precisar mastigar.",
+    "Para um caldo mais saboroso, use um pedaço de frango com osso, como sobrecoxa, e retire a pele e o osso antes de servir.",
+    "Em dias de estômago muito sensível, deixe a canja **morna**, não pelando.",
+    "Para quem está sem apetite, sirva porções pequenas várias vezes ao dia."
+  ],
+  "substituicoes": [
+    "**Inhame ou batata** em cubinhos no lugar do arroz: também desmancham e engrossam o caldo.",
+    "**Cevadinha** no lugar do arroz integral: precisa de uns 40 minutos.",
+    "**Abobrinha ralada** no lugar da cenoura, nos últimos 10 minutos.",
+    "**Sem louro:** um raminho de salsinha com talo, retirado no fim."
+  ],
+  "erros_comuns": [
+    "**Refogar com muito óleo ou alho frito** quando o estômago está ruim. A canja de dia de mal-estar deve ser leve.",
+    "**Pouca água.** O arroz absorve muito líquido e a canja vira papa. Tenha água quente por perto.",
+    "**Salgar demais.** Depois de mal-estar a boca pede sal, mas exagerar dá mais sede.",
+    "**Não tirar a espuma.** O caldo fica turvo e com gosto mais forte."
+  ],
+  "conservacao": [
+    "Dura até 3 dias na geladeira e até 3 meses no congelador, em porções.",
+    "A canja engrossa muito ao esfriar. Reaqueça com um pouco de água quente, mexendo, até voltar a ficar cremosa."
+  ],
+  "faq": [
+    {
+      "pergunta": "Canja faz bem para o estômago?",
+      "resposta": "Ela é uma das comidas mais leves que existem: morna, com pouca gordura e com arroz bem cozido. Por isso costuma cair bem em dias de estômago sensível. Se o mal-estar não passar em dois dias, procure o médico."
+    },
+    {
+      "pergunta": "Canja ajuda na gripe?",
+      "resposta": "Ela hidrata, aquece e é fácil de comer quando falta apetite. Um estudo de laboratório viu efeito sobre células de inflamação, mas isso não foi testado em pessoas doentes. Ela é um conforto, não um remédio."
+    },
+    {
+      "pergunta": "Posso fazer na panela de pressão?",
+      "resposta": "Pode: cozinhe o frango, o arroz e a cenoura juntos por 10 minutos depois de pegar pressão (15 minutos com arroz integral). Espere a pressão sair sozinha e acerte a consistência com água quente."
+    },
+    {
+      "pergunta": "Qual a diferença entre canja e sopa de frango?",
+      "resposta": "A canja tem arroz bem cozido, que engrossa o caldo. A sopa de frango costuma ter legumes em pedaços e macarrão ou batata."
+    },
+    {
+      "pergunta": "Posso dar canja para criança e idoso?",
+      "resposta": "Pode. É uma das comidas mais indicadas para quem tem dificuldade para mastigar ou está sem fome. Só confira a temperatura antes de servir."
+    }
+  ],
+  "fontes": [
+    "Rennard BO e colaboradores. Chicken soup inhibits neutrophil chemotaxis in vitro. *Chest*, 2000.",
+    "Saketkhoo K, Januszkiewicz A, Sackner MA. Effects of drinking hot water, cold water, and chicken soup on nasal mucus velocity and nasal airflow resistance. *Chest*, 1978."
+  ],
+  "video": {}
+}

@@ -1,0 +1,137 @@
+{
+  "slug": "sopa-de-beterraba-com-folhas",
+  "titulo": "Sopa de beterraba com repolho (borscht caseiro): fácil e boa para a pressão",
+  "titulo_curto": "Sopa de beterraba com folhas (borscht)",
+  "titulo_seo": "Sopa de beterraba com repolho (borscht caseiro)",
+  "descricao": "Sopa de beterraba com repolho, cenoura e limão, o borscht caseiro pronto em 30 minutos, e o que os estudos mostram sobre a beterraba e a pressão arterial.",
+  "data": "2026-12-18",
+  "hora": "07:00",
+  "categoria": "sopas-e-caldos",
+  "tags": ["sopa de beterraba", "borscht", "sopa de beterraba com repolho", "beterraba pressão alta", "sopa saudável", "receita de borscht"],
+  "ebook": "coracao",
+  "origem": {"numero": 2},
+  "emoji": "🥣",
+  "imagem": "/receitas/img/sopa-de-beterraba-com-folhas/capa.jpg",
+  "imagem_alt": "Tigela branca com sopa de beterraba vermelho-escura, com repolho e cenoura, salsinha picada por cima",
+  "tempo_preparo_min": 15,
+  "tempo_cozimento_min": 25,
+  "rendimento": "4 porções",
+  "dificuldade": "Fácil",
+  "introducao": [
+    "A sopa de beterraba é um dos pratos mais conhecidos do Leste Europeu. Lá ela se chama **borscht** e cada família tem a sua: com carne, sem carne, quente no inverno, fria no verão. A cor vermelho-rubi é o que todo mundo lembra.",
+    "Esta é a versão mais simples, do jeito da nossa cozinha: beterraba crua ralada, cenoura, repolho e cebola roxa, cozidos por 20 minutos e finalizados com limão e salsinha. **Não precisa de caldo pronto** nem de ingrediente difícil. Tudo se acha na feira.",
+    "É uma sopa leve, adocicada e muito colorida, que esquenta sem pesar. E a beterraba é um dos alimentos mais estudados quando o assunto é pressão arterial. Abaixo, o passo a passo e o que os estudos mostraram."
+  ],
+  "secoes": [
+    {
+      "titulo": "O que a ciência diz",
+      "paragrafos": [
+        "A beterraba é rica em **nitrato**, uma substância natural que o corpo transforma em óxido nítrico. O óxido nítrico ajuda os vasos sanguíneos a relaxar, e vasos mais relaxados costumam significar pressão um pouco mais baixa.",
+        "Em 2015, pesquisadores da Universidade Queen Mary, em Londres, publicaram na revista *Hypertension* um estudo com **68 pessoas com pressão alta** (Kapil e colaboradores). Metade tomou 250 ml de suco de beterraba por dia, durante 4 semanas; a outra metade tomou um suco de beterraba sem nitrato, que tinha a mesma cara e o mesmo gosto. No grupo do nitrato, a pressão medida no consultório caiu em média cerca de **7,7 mmHg na máxima** e 2,4 mmHg na mínima.",
+        "Uma revisão de vários estudos, publicada em 2013 no *Journal of Nutrition* (Siervo e colaboradores), encontrou um efeito menor, de cerca de **4 mmHg na pressão máxima**. É um efeito modesto, mas real, e vem de um alimento barato.",
+        "**Os limites:** os estudos usaram suco concentrado, todos os dias, e duraram poucas semanas. Uma tigela de sopa traz menos nitrato que um copo de suco, e parte dele passa para a água do cozimento. A boa notícia é que, na sopa, você toma essa água junto. A beterraba ajuda, mas **não substitui o remédio de pressão**: nunca pare a medicação por conta própria.",
+        "**Quem deve ter cuidado:** quem já teve pedra nos rins do tipo oxalato deve conversar com o médico, porque a beterraba tem oxalato. E não se assuste se a urina ou as fezes ficarem avermelhadas no dia seguinte: é o pigmento da beterraba, e é inofensivo."
+      ]
+    },
+    {
+      "titulo": "Uma sopa de muitas avós",
+      "paragrafos": [
+        "O borscht é comum na Ucrânia, na Polônia, na Rússia e em outros países da região, e cada um tem orgulho da sua receita. Ele chegou ao Brasil com os imigrantes do Leste Europeu, principalmente no Paraná e em Santa Catarina, onde ainda aparece em festas de comunidade.",
+        "As receitas tradicionais costumam levar algo ácido no final, como vinagre ou limão. Não é só sabor: o ácido ajuda a beterraba a manter aquele vermelho vivo em vez de ficar marrom."
+      ]
+    }
+  ],
+  "ingredientes": [
+    {
+      "grupo": "",
+      "itens": [
+        "2 beterrabas médias cruas, descascadas e raladas no ralo grosso (cerca de 300 g)",
+        "1 cenoura em rodelas finas",
+        "2 xícaras (chá) de repolho branco fatiado fino (cerca de 150 g)",
+        "1 cebola roxa picada",
+        "1 colher (sopa) de azeite de oliva",
+        "1 litro de água quente",
+        "Suco de 1/2 limão",
+        "1 colher (chá) de sal, ou a gosto",
+        "Salsinha fresca picada para servir",
+        "Opcional: as folhas e os talos novos da beterraba, picados"
+      ]
+    }
+  ],
+  "modo_preparo": [
+    {
+      "titulo": "Prepare os legumes",
+      "texto": "Descasque e rale a beterraba no ralo grosso. Use luvas ou um saco plástico na mão se não quiser ficar com os dedos vermelhos. Corte a cenoura em rodelas finas, fatie o repolho bem fininho e pique a cebola."
+    },
+    {
+      "titulo": "Refogue a cebola",
+      "texto": "Numa panela média, aqueça o azeite em fogo médio e refogue a cebola roxa por 4 a 5 minutos, até ficar macia e começar a dourar nas pontas."
+    },
+    {
+      "titulo": "Junte os legumes e a água",
+      "texto": "Coloque a beterraba, a cenoura e o repolho e mexa por 1 minuto. Cubra com o litro de água quente e acrescente o sal. Se tiver as folhas da beterraba, pique os talos e coloque agora."
+    },
+    {
+      "titulo": "Cozinhe por 20 minutos",
+      "texto": "Quando ferver, abaixe o fogo, tampe parcialmente e cozinhe por **20 minutos**, até a cenoura e o repolho ficarem bem macios. Se for usar as folhas da beterraba, junte nos últimos 3 minutos."
+    },
+    {
+      "titulo": "Limão com o fogo desligado",
+      "texto": "Desligue o fogo e **esprema o limão** dentro da panela. Mexa e prove o sal. É o limão que deixa a cor vermelha e viva e dá o toque azedinho do borscht."
+    },
+    {
+      "titulo": "Sirva",
+      "texto": "Sirva quente, com salsinha picada na hora por cima. Quem gostar pode colocar uma colherada de iogurte natural no centro do prato, como no Leste Europeu."
+    }
+  ],
+  "dicas": [
+    "**Não jogue fora as folhas da beterraba.** Os talos e as folhas novas vão muito bem na sopa e têm o mesmo cuidado de cozimento da couve.",
+    "Para uma sopa mais encorpada, junte **1 batata em cubos** com os outros legumes.",
+    "O borscht fica ainda mais gostoso no **dia seguinte**, quando os sabores se misturam.",
+    "Se a sopa ficar doce demais para o seu gosto, mais algumas gotas de limão equilibram."
+  ],
+  "substituicoes": [
+    "**Vinagre de maçã no lugar do limão:** 1 colher (sopa), também no fim.",
+    "**Repolho roxo:** deixa a sopa ainda mais escura e tem o mesmo tempo de cozimento.",
+    "**Com carne:** cozinhe antes 300 g de músculo em cubos na pressão por 25 minutos e use esse caldo no lugar da água.",
+    "**Endro (dill) no lugar da salsinha:** é o tempero clássico do borscht no Leste Europeu."
+  ],
+  "erros_comuns": [
+    "**Cozinhar a beterraba por tempo demais.** Ela perde a cor e o sabor fica sem graça. Vinte minutos bastam, já que ela está ralada.",
+    "**Colocar o limão com a sopa fervendo.** O sabor fica menos fresco. Coloque com o fogo desligado.",
+    "**Esquecer o sal.** A beterraba é doce, e sem sal a sopa fica parecendo suco quente.",
+    "**Ralar fino demais.** No ralo fino a beterraba vira papa. Use o ralo grosso ou corte em palitos."
+  ],
+  "conservacao": [
+    "Dura até 3 dias na geladeira, em pote fechado, e até 3 meses no congelador, em porções.",
+    "Reaqueça só o que for comer, sem deixar ferver muito, e acrescente mais umas gotas de limão para reavivar a cor."
+  ],
+  "faq": [
+    {
+      "pergunta": "Posso usar beterraba cozida?",
+      "resposta": "Pode, mas a cor e o sabor ficam mais fracos. Se usar beterraba já cozida, corte em cubos e junte só nos últimos 5 minutos."
+    },
+    {
+      "pergunta": "Sopa de beterraba baixa a pressão?",
+      "resposta": "Os estudos com suco de beterraba mostraram uma queda modesta da pressão em poucas semanas. A sopa entra como parte de uma alimentação boa para o coração, junto com menos sal e mais verduras, mas não substitui o tratamento indicado pelo médico."
+    },
+    {
+      "pergunta": "Quem tem diabetes pode comer?",
+      "resposta": "Pode, em porção normal de sopa. A beterraba tem um pouco de açúcar natural, mas a sopa também tem fibras do repolho e da cenoura. Quem controla a glicemia deve contar a sopa como parte da refeição."
+    },
+    {
+      "pergunta": "Por que meu xixi ficou vermelho?",
+      "resposta": "É o pigmento da beterraba, chamado betalaína. Acontece com muita gente e é inofensivo. Se a cor avermelhada continuar dias depois de você parar de comer beterraba, procure o médico."
+    },
+    {
+      "pergunta": "Pode servir fria?",
+      "resposta": "Pode. No verão, em vários países, o borscht é servido gelado, com iogurte e pepino picado."
+    }
+  ],
+  "fontes": [
+    "Kapil V e colaboradores. Dietary nitrate provides sustained blood pressure lowering in hypertensive patients: a randomized, phase 2, double-blind, placebo-controlled study. *Hypertension*, 2015.",
+    "Siervo M e colaboradores. Inorganic nitrate and beetroot juice supplementation reduces blood pressure in adults: a systematic review and meta-analysis. *Journal of Nutrition*, 2013.",
+    "Tabela Brasileira de Composição de Alimentos (TACO), 4ª edição, NEPA/UNICAMP, 2011."
+  ],
+  "video": {}
+}
