@@ -6,7 +6,52 @@
   <atom:link href="https://cozinhadosancestrais.com.br/receitas/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Receitas tradicionais brasileiras, com a história de cada prato.</description>
   <language>pt-BR</language>
-  <lastBuildDate>Thu, 17 Dec 2026 23:30:53 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 12:37:37 +0000</lastBuildDate>
+  <item>
+    <title>Sopa verde de chicória com chuchu e limão: leve, rápida e amarguinha</title>
+    <link>https://cozinhadosancestrais.com.br/receitas/sopa-verde-de-chicoria-com-limao-caipira/</link>
+    <guid isPermaLink="true">https://cozinhadosancestrais.com.br/receitas/sopa-verde-de-chicoria-com-limao-caipira/</guid>
+    <pubDate>Tue, 22 Dec 2026 07:00:00 -0300</pubDate>
+    <category>Sopas e caldos</category>
+    <description>Sopa leve de chicória com chuchu, alho e limão, pronta em 25 minutos, e o que a ciência diz sobre alimentação e gordura no fígado, sem promessas de limpeza.</description>
+    <enclosure url="https://cozinhadosancestrais.com.br/receitas/img/sopa-verde-de-chicoria-com-limao-caipira/capa.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Caldo de mocotó caseiro com cúrcuma e louro, na panela de pressão</title>
+    <link>https://cozinhadosancestrais.com.br/receitas/caldo-tradicional-de-mocoto-com-curcuma/</link>
+    <guid isPermaLink="true">https://cozinhadosancestrais.com.br/receitas/caldo-tradicional-de-mocoto-com-curcuma/</guid>
+    <pubDate>Mon, 21 Dec 2026 07:00:00 -0300</pubDate>
+    <category>Sopas e caldos</category>
+    <description>Caldo de mocotó caseiro na panela de pressão, com cúrcuma, louro e alho, do jeito tradicional, e o que a ciência diz de verdade sobre colágeno e as juntas.</description>
+    <enclosure url="https://cozinhadosancestrais.com.br/receitas/img/caldo-tradicional-de-mocoto-com-curcuma/capa.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Canja de galinha com arroz e cenoura ralada: a sopa leve para o estômago</title>
+    <link>https://cozinhadosancestrais.com.br/receitas/canja-reconfortante-com-arroz-integral-e-cenoura/</link>
+    <guid isPermaLink="true">https://cozinhadosancestrais.com.br/receitas/canja-reconfortante-com-arroz-integral-e-cenoura/</guid>
+    <pubDate>Sun, 20 Dec 2026 07:00:00 -0300</pubDate>
+    <category>Sopas e caldos</category>
+    <description>Receita de canja de galinha leve, com peito de frango, arroz bem cozido e cenoura ralada, para dias de estômago sensível, e o que a ciência já estudou sobre ela.</description>
+    <enclosure url="https://cozinhadosancestrais.com.br/receitas/img/canja-reconfortante-com-arroz-integral-e-cenoura/capa.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Ovos mexidos cremosos na manteiga com cúrcuma: o café da manhã da memória</title>
+    <link>https://cozinhadosancestrais.com.br/receitas/ovos-caipiras-mexidos-na-manteiga-com-curcuma/</link>
+    <guid isPermaLink="true">https://cozinhadosancestrais.com.br/receitas/ovos-caipiras-mexidos-na-manteiga-com-curcuma/</guid>
+    <pubDate>Sat, 19 Dec 2026 07:00:00 -0300</pubDate>
+    <category>Café da manhã</category>
+    <description>Como fazer ovos mexidos cremosos na manteiga com cúrcuma e cebolinha, em fogo baixo, e o que os estudos dizem sobre a colina da gema e a memória.</description>
+    <enclosure url="https://cozinhadosancestrais.com.br/receitas/img/ovos-caipiras-mexidos-na-manteiga-com-curcuma/capa.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Sopa de beterraba com repolho (borscht caseiro): fácil e boa para a pressão</title>
+    <link>https://cozinhadosancestrais.com.br/receitas/sopa-de-beterraba-com-folhas/</link>
+    <guid isPermaLink="true">https://cozinhadosancestrais.com.br/receitas/sopa-de-beterraba-com-folhas/</guid>
+    <pubDate>Fri, 18 Dec 2026 07:00:00 -0300</pubDate>
+    <category>Sopas e caldos</category>
+    <description>Sopa de beterraba com repolho, cenoura e limão, o borscht caseiro pronto em 30 minutos, e o que os estudos mostram sobre a beterraba e a pressão arterial.</description>
+    <enclosure url="https://cozinhadosancestrais.com.br/receitas/img/sopa-de-beterraba-com-folhas/capa.jpg" type="image/jpeg" length="0"/>
+  </item>
   <item>
     <title>Sal de ervas com gergelim (gersal): mais sabor com muito menos sal</title>
     <link>https://cozinhadosancestrais.com.br/receitas/sal-de-ervas-com-gergelim/</link>

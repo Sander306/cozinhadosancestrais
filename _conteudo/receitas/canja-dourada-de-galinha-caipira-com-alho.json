@@ -1,0 +1,144 @@
+{
+  "slug": "canja-dourada-de-galinha-caipira-com-alho",
+  "hora": "07:00",
+  "imagem": "/receitas/img/canja-dourada-de-galinha-caipira-com-alho/capa.jpg",
+  "titulo": "Canja de galinha caipira com alho e cúrcuma, dourada e bem encorpada",
+  "titulo_curto": "Canja de galinha caipira com alho",
+  "titulo_seo": "Canja de galinha caipira com alho e cúrcuma",
+  "descricao": "Canja de galinha caipira com uma cabeça de alho, cúrcuma e arroz integral, com o tempo certo de cozimento, e o que a ciência diz sobre canja, alho e gripe.",
+  "data": "2026-12-28",
+  "categoria": "sopas-e-caldos",
+  "ebook": "vitalidade",
+  "origem": {
+    "numero": 2
+  },
+  "emoji": "🍲",
+  "tags": [
+    "canja de galinha caipira",
+    "canja de galinha",
+    "canja com alho",
+    "canja para gripe",
+    "galinha caipira",
+    "canja com cúrcuma"
+  ],
+  "imagem_alt": "Prato fundo de canja de galinha dourada com arroz, cenoura e cheiro-verde",
+  "tempo_preparo_min": 20,
+  "tempo_cozimento_min": 80,
+  "rendimento": "4 porções",
+  "dificuldade": "Média",
+  "introducao": [
+    "Bastava alguém espirrar em casa para a avó ir à cozinha. A canja de galinha caipira é daquelas comidas que a gente reconhece pelo cheiro, antes de ver o prato. Nesta versão, ela leva **uma cabeça inteira de alho** e cúrcuma, que deixa o caldo dourado.",
+    "Não se assuste com o alho. Cozido devagar, ele perde o ardido, fica doce e some no caldo.",
+    "Uma diferença importante: a galinha **caipira** tem a carne mais firme que a do frango de granja e precisa de mais tempo de fogo. Por isso, o passo a passo cozinha primeiro a galinha e só depois põe o arroz."
+  ],
+  "secoes": [
+    {
+      "titulo": "O que a ciência diz",
+      "paragrafos": [
+        "A canja para gripe já foi parar no laboratório. No ano 2000, a revista médica *Chest* publicou um teste de Rennard e colaboradores: em tubos de ensaio, uma sopa de galinha caseira **diminuiu o movimento de células de defesa ligadas à inflamação** que dá nariz entupido e tosse. É um resultado curioso, mas de laboratório, não de pessoas doentes.",
+        "Antes disso, em 1978, outra pesquisa na mesma revista (Saketkhoo e colaboradores) viu que tomar canja quente fazia o muco do nariz **andar mais rápido**, por pouco tempo, mais do que água fria. O calor e o vapor explicam boa parte disso.",
+        "**E o alho?** Uma revisão da Cochrane de 2014 (Lissiman e colaboradores) procurou bons estudos sobre alho e resfriado e só encontrou **um**. Nele, 146 pessoas tomaram suplemento de alho ou cápsulas sem efeito por 12 semanas. Houve 24 resfriados no grupo do alho e 65 no outro. Parece muito, mas é um estudo só, com suplemento, e os autores concluíram que **a evidência ainda é insuficiente**.",
+        "Resumindo: a canja hidrata, alimenta quem está sem fome e conforta. **Não faz a gripe ir embora** e não toma o lugar da vacina nem do médico.",
+        "**Quem deve ter cuidado:** quem usa anticoagulante deve evitar exagero de alho e cúrcuma e avisar o médico. Febre por mais de três dias, falta de ar, confusão ou muita fraqueza, principalmente em idosos, pedem **atendimento rápido**."
+      ]
+    },
+    {
+      "titulo": "A canja que veio de longe",
+      "paragrafos": [
+        "A palavra canja veio da Ásia, trazida pelos portugueses: na Índia, *kanji* era o nome de um caldo de arroz cozido até desmanchar. No caminho até a nossa mesa, ela ganhou a galinha.",
+        "No Brasil, virou comida de resguardo, de criança doente e de domingo à noite. Cada família tem a sua, com batata, com hortelã ou com muito cheiro-verde."
+      ]
+    }
+  ],
+  "ingredientes": [
+    {
+      "grupo": "",
+      "itens": [
+        "500 g de galinha caipira em pedaços, com osso",
+        "1 cabeça de alho, com os dentes descascados e picados grosseiramente",
+        "1 colher (sobremesa) de cúrcuma em pó",
+        "1/3 de xícara (chá) de arroz integral ou cevadinha",
+        "1 cenoura média em cubinhos",
+        "1,5 litro de água, mais 1 xícara de água quente se precisar",
+        "1 colher (sopa) de azeite ou óleo",
+        "Sal a gosto e cheiro-verde para servir"
+      ]
+    }
+  ],
+  "modo_preparo": [
+    {
+      "titulo": "Prepare a galinha",
+      "texto": "Retire o excesso de pele e gordura. **Não lave a galinha na pia:** os respingos espalham bactérias pela cozinha. O cozimento resolve. Seque com papel-toalha e tempere com sal."
+    },
+    {
+      "titulo": "Doure os pedaços",
+      "texto": "Aqueça o azeite numa panela funda, em fogo médio, e doure a galinha por uns **4 minutos de cada lado**. Essa casquinha no fundo dá cor e sabor ao caldo."
+    },
+    {
+      "titulo": "Junte o alho e a cúrcuma",
+      "texto": "Baixe o fogo e só então acrescente o alho. Mexa por **1 minuto**, sem deixar escurecer. Junte a cúrcuma e mexa mais alguns segundos."
+    },
+    {
+      "titulo": "Cozinhe a galinha primeiro",
+      "texto": "Cubra com 1,5 litro de água, raspe o fundo e cozinhe com a panela semitampada, em fogo baixo, por **40 minutos**. Na panela de pressão, bastam 15 a 20 minutos depois de pegar pressão."
+    },
+    {
+      "titulo": "Acrescente o arroz e a cenoura",
+      "texto": "Junte o arroz integral e a cenoura e cozinhe por mais **35 a 40 minutos**, até o arroz abrir e o caldo engrossar. Se secar, complete com água quente."
+    },
+    {
+      "titulo": "Desfie e sirva",
+      "texto": "Retire os pedaços. A carne deve soltar do osso sem esforço e não ter nenhuma parte rosada. Desfie, **confira bem os ossinhos**, devolva à panela e sirva quente, com cheiro-verde."
+    }
+  ],
+  "dicas": [
+    "Faça de véspera: na geladeira, a gordura endurece por cima e sai com a colher, e o sabor melhora.",
+    "Para um caldo mais grosso, amasse parte do arroz e da cenoura na lateral da panela.",
+    "A cúrcuma mancha. Cuidado com pano de prato claro e colher de plástico.",
+    "Para quem está com dor de garganta, sirva morna e bem macia, quase um mingau."
+  ],
+  "substituicoes": [
+    "**Frango comum** no lugar da caipira: cozinhe junto com o arroz integral, por cerca de 40 minutos no total.",
+    "**Arroz branco:** entra só nos 15 a 20 minutos finais e deixa a canja mais leve.",
+    "**Menos alho:** comece com quatro dentes se o seu estômago é sensível.",
+    "**Estômago ruim?** Prefira a nossa [canja leve com cenoura](/receitas/canja-reconfortante-com-arroz-integral-e-cenoura/), sem alho e sem cúrcuma."
+  ],
+  "erros_comuns": [
+    "**Pôr o arroz junto com a galinha caipira.** O arroz desmancha e a carne continua dura.",
+    "**Dourar o alho desde o começo.** Ele queima enquanto a galinha doura e amarga o caldo.",
+    "**Ferver em fogo alto.** O caldo fica turvo e a carne, seca. Fogo baixo e paciência.",
+    "**Deixar a panela no fogão até o dia seguinte.** Guarde na geladeira em até duas horas."
+  ],
+  "conservacao": [
+    "Dura até 3 dias na geladeira e até 3 meses no congelador, em potes pequenos, que esfriam mais rápido.",
+    "O arroz continua sugando o caldo. Ao reaquecer, junte água quente e deixe **ferver** antes de servir."
+  ],
+  "faq": [
+    {
+      "pergunta": "Canja é boa para gripe?",
+      "resposta": "Ela hidrata, alimenta e o calor alivia o nariz entupido por um tempo. Os estudos são pequenos ou de laboratório. A gripe passa com repouso, líquidos e, quando preciso, remédio receitado."
+    },
+    {
+      "pergunta": "Quanto tempo cozinha a galinha caipira?",
+      "resposta": "Em panela comum, conte de 1 hora a 1 hora e meia no total, conforme a idade da ave. Na pressão, uns 20 minutos antes de juntar o arroz."
+    },
+    {
+      "pergunta": "Uma cabeça de alho não fica forte?",
+      "resposta": "Não. Cozido por mais de uma hora, o alho fica doce e se mistura ao caldo. Forte é o alho cru."
+    },
+    {
+      "pergunta": "Posso congelar canja com arroz?",
+      "resposta": "Pode. O arroz fica mais mole, o que na canja não atrapalha. Se preferir, congele só o caldo com a carne e cozinhe o arroz no dia."
+    },
+    {
+      "pergunta": "Por que não devo lavar a galinha?",
+      "resposta": "Porque a água espalha bactérias na pia, nos panos e em outros alimentos. O calor do cozimento é que deixa a carne segura."
+    }
+  ],
+  "fontes": [
+    "Rennard BO, Ertl RF, Gossman GL, Robbins RA, Rennard SI. Chicken soup inhibits neutrophil chemotaxis in vitro. *Chest*, 2000.",
+    "Saketkhoo K, Januszkiewicz A, Sackner MA. Effects of drinking hot water, cold water, and chicken soup on nasal mucus velocity and nasal airflow resistance. *Chest*, 1978.",
+    "Lissiman E, Bhasale AL, Cohen M. Garlic for the common cold. *Cochrane Database of Systematic Reviews*, 2014."
+  ],
+  "video": {}
+}

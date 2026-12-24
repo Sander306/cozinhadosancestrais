@@ -1,0 +1,149 @@
+{
+  "slug": "file-de-peixe-com-crosta-de-nozes",
+  "hora": "07:00",
+  "imagem": "/receitas/img/file-de-peixe-com-crosta-de-nozes/capa.jpg",
+  "titulo": "Filé de peixe com crosta de nozes e castanha-do-pará, no forno ou na frigideira",
+  "titulo_curto": "Filé de peixe com crosta de nozes",
+  "titulo_seo": "Filé de peixe com crosta de nozes e castanha-do-pará",
+  "descricao": "Filé de peixe com crosta crocante de nozes e castanha-do-pará, pronto em 25 minutos, sem fritura, e o que os estudos dizem sobre castanhas e memória.",
+  "data": "2026-12-26",
+  "categoria": "pratos-principais",
+  "ebook": "mente",
+  "origem": {
+    "numero": 14
+  },
+  "emoji": "🐟",
+  "tags": [
+    "peixe com crosta de nozes",
+    "peixe com crosta de castanha",
+    "filé de peixe no forno",
+    "tilápia com crosta",
+    "castanha-do-pará",
+    "peixe sem fritura"
+  ],
+  "imagem_alt": "Filé de peixe branco assado com crosta dourada de nozes e castanhas, com limão ao lado",
+  "tempo_preparo_min": 10,
+  "tempo_cozimento_min": 15,
+  "rendimento": "2 porções",
+  "dificuldade": "Fácil",
+  "introducao": [
+    "Peixe de forno tem fama de ser comida sem graça. Aqui a história é outra: por cima vai uma **farofa úmida de nozes e castanha-do-pará**, com alho e azeite, que doura e fica crocante enquanto o peixe cozinha por baixo, macio e suculento.",
+    "É prato de visita feito em menos de meia hora, sem fritura, sem farinha e sem ovo. Funciona com tilápia, pescada, robalo ou qualquer filé branco mais alto.",
+    "Veja também a parte sobre a quantidade de castanha-do-pará. Ela é muito nutritiva, mas é daqueles alimentos em que **mais não é melhor**, e por isso ajustamos a medida da receita."
+  ],
+  "secoes": [
+    {
+      "titulo": "O que a ciência diz",
+      "paragrafos": [
+        "A castanha-do-pará é um dos alimentos com mais **selênio**, um mineral que o corpo usa nas suas defesas antioxidantes. Pesquisadores da Universidade de São Paulo testaram a castanha em idosos com **comprometimento cognitivo leve**, aquela fase em que a memória já falha mais do que o esperado para a idade (Rita Cardoso e colaboradores, *European Journal of Nutrition*, 2016).",
+        "Um grupo comeu **uma castanha por dia durante seis meses**; o outro, não. Quem comeu passou a ter mais selênio no sangue e foi melhor em dois testes: falar palavras rapidamente e copiar desenhos. Mas o estudo era **muito pequeno**: começou com 31 pessoas e só 20 chegaram ao fim. É um sinal interessante, não uma garantia para a memória.",
+        "**Por que não exagerar?** O selênio varia demais de uma castanha para outra, conforme o solo. Num estudo com castanhas da Amazônia, uma única unidade dava de **11%** (em Mato Grosso) até **288%** (no Amazonas) do que um homem adulto precisa por dia (Silva Junior e colaboradores, *Chemosphere*, 2017). O limite usado para adultos é de cerca de **400 microgramas por dia**, e duas castanhas das mais ricas já chegam perto disso. Em excesso e por muito tempo, o selênio causa queda de cabelo, unhas fracas e mal-estar.",
+        "Por isso a crosta leva **uma castanha-do-pará por pessoa** e ganha volume com nozes comuns. No dia em que comer este prato, não coma outras castanhas-do-pará.",
+        "**Quem deve ter cuidado:** pessoas com alergia a castanhas, nozes ou peixe não devem comer. Quem já toma suplemento com selênio deve conversar com o médico."
+      ]
+    },
+    {
+      "titulo": "A castanha que vem da floresta",
+      "paragrafos": [
+        "A castanheira é uma das árvores mais altas da Amazônia. Os frutos, chamados ouriços, são duros como madeira e caem sozinhos no chão, onde são recolhidos por famílias extrativistas durante a época das chuvas.",
+        "Na cozinha do Norte, a castanha vira leite, farofa, bolo e acompanha peixe há muito tempo. A crosta é um jeito moderno de juntar os dois."
+      ]
+    }
+  ],
+  "ingredientes": [
+    {
+      "grupo": "Peixe",
+      "itens": [
+        "2 filés altos de peixe branco fresco, como pescada, tilápia ou robalo (cerca de 150 g cada)",
+        "1 dente de alho picadinho",
+        "Suco de meio limão",
+        "Sal e pimenta-do-reino a gosto"
+      ]
+    },
+    {
+      "grupo": "Crosta",
+      "itens": [
+        "2 castanhas-do-pará raladas ou picadas bem fino",
+        "3 colheres (sopa) de nozes picadas bem fino (cerca de 25 g)",
+        "1 colher (sopa) de azeite extravirgem",
+        "1 colher (sopa) de salsinha picada (opcional)"
+      ]
+    }
+  ],
+  "modo_preparo": [
+    {
+      "titulo": "Seque e tempere o peixe",
+      "texto": "Aqueça o forno a **180 °C**. Seque bem os filés com papel-toalha, porque peixe molhado solta água e a crosta não doura. Tempere com o limão, o alho, o sal e a pimenta."
+    },
+    {
+      "titulo": "Misture a crosta",
+      "texto": "Junte as nozes, as castanhas, o azeite, a salsinha e uma pitada de sal. O ponto é o de uma **farofa úmida**, que gruda quando você aperta entre os dedos."
+    },
+    {
+      "titulo": "Cubra os filés",
+      "texto": "Coloque os filés numa assadeira untada com um fio de azeite. Espalhe a mistura por cima e **pressione com as costas da colher**, para ela aderir."
+    },
+    {
+      "titulo": "Asse",
+      "texto": "Leve ao forno por **12 a 15 minutos**. A crosta deve ficar dourada, e o peixe, opaco e soltando lascas ao toque do garfo. Se dourar antes da hora, cubra com papel-alumínio."
+    },
+    {
+      "titulo": "Ou faça na frigideira",
+      "texto": "Aqueça uma frigideira antiaderente untada, em fogo baixo. Coloque os filés com a crosta para cima, tampe e cozinhe por **8 a 10 minutos**, sem virar."
+    },
+    {
+      "titulo": "Descanse e sirva",
+      "texto": "Espere 2 minutos antes de servir, para a crosta firmar. Use uma espátula larga e sirva com gomos de limão."
+    }
+  ],
+  "dicas": [
+    "Pique as nozes na faca ou dê poucos pulsos no processador. Se bater demais, elas soltam óleo e viram pasta.",
+    "Peixe congelado: descongele na geladeira, de um dia para o outro, e seque muito bem.",
+    "Passe os dedos pelo filé antes de temperar, para achar espinhas. Vale o cuidado, principalmente com crianças e idosos.",
+    "Combina com purê, legumes no vapor ou arroz soltinho. Se gosta de peixe leve, veja também o [peixe com alho-poró](/receitas/peixe-branco-no-vapor-com-alho-poro/)."
+  ],
+  "substituicoes": [
+    "**Sem castanha-do-pará:** use só nozes, ou castanha-de-caju sem sal.",
+    "**Para baratear:** troque metade das nozes por aveia em flocos finos.",
+    "**Sardinha ou salmão** no lugar do peixe branco: têm mais ômega-3 e combinam com a mesma crosta.",
+    "**Alergia a castanhas:** faça a crosta com farinha de rosca, salsinha, alho e azeite."
+  ],
+  "erros_comuns": [
+    "**Usar filé muito fino.** Ele resseca antes de a crosta dourar. Se só tiver fino, dobre ao meio.",
+    "**Não secar o peixe.** A água vira vapor e amolece a crosta.",
+    "**Forno alto demais.** As nozes queimam rápido e amargam. Fique nos 180 °C.",
+    "**Virar o filé na frigideira.** A crosta solta inteira. Use a tampa para cozinhar por cima."
+  ],
+  "conservacao": [
+    "Fica melhor na hora. Na geladeira, em pote fechado, dura até 2 dias; reaqueça no forno para recuperar a crosta.",
+    "A mistura da crosta pronta aguenta 5 dias na geladeira, em pote fechado. Guarde nozes e castanhas longe do calor, porque rançam com facilidade."
+  ],
+  "faq": [
+    {
+      "pergunta": "Castanha-do-pará melhora a memória?",
+      "resposta": "Um estudo brasileiro pequeno viu melhora em dois testes depois de seis meses com uma castanha por dia, em idosos que já tinham falhas de memória. São só 20 pessoas no fim, então ainda não dá para prometer."
+    },
+    {
+      "pergunta": "Quantas castanhas-do-pará posso comer por dia?",
+      "resposta": "Uma por dia é uma medida prudente para a maioria dos adultos. O selênio varia muito entre as castanhas, e o excesso constante faz mal."
+    },
+    {
+      "pergunta": "Qual peixe é melhor para esta receita?",
+      "resposta": "Filés brancos e altos, de pelo menos dois dedos: pescada, robalo, tilápia mais grossa ou badejo."
+    },
+    {
+      "pergunta": "Posso preparar antes?",
+      "resposta": "Pode deixar a crosta pronta e o peixe temperado na geladeira por até 2 horas. Monte só na hora de assar."
+    },
+    {
+      "pergunta": "Dá para fazer na airfryer?",
+      "resposta": "Dá. Asse a 170 °C por 9 a 12 minutos e olhe a partir dos 8, porque a crosta doura mais depressa."
+    }
+  ],
+  "fontes": [
+    "Rita Cardoso B, Apolinário D, da Silva Bandeira V e colaboradores. Effects of Brazil nut consumption on selenium status and cognitive performance in older adults with mild cognitive impairment: a randomized controlled pilot trial. *European Journal of Nutrition*, 2016.",
+    "Silva Junior EC, Wadt LHO, Silva KE e colaboradores. Natural variation of selenium in Brazil nuts and soils from the Amazon region. *Chemosphere*, 2017.",
+    "Institute of Medicine. Dietary Reference Intakes for Vitamin C, Vitamin E, Selenium, and Carotenoids. National Academies Press, 2000."
+  ],
+  "video": {}
+}

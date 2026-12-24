@@ -1,0 +1,141 @@
+{
+  "slug": "creme-aveludado-de-abobora-com-erva-doce",
+  "hora": "07:00",
+  "imagem": "/receitas/img/creme-aveludado-de-abobora-com-erva-doce/capa.jpg",
+  "titulo": "Creme de abóbora com erva-doce: aveludado, leve e sem creme de leite",
+  "titulo_curto": "Creme de abóbora com erva-doce",
+  "titulo_seo": "Creme de abóbora com erva-doce, sem creme de leite",
+  "descricao": "Creme de abóbora com sementes de erva-doce tostadas, sem creme de leite e pronto em 30 minutos, e o que os estudos dizem sobre erva-doce e barriga estufada.",
+  "data": "2026-12-27",
+  "categoria": "sopas-e-caldos",
+  "ebook": "estomago",
+  "origem": {
+    "numero": 4
+  },
+  "emoji": "🎃",
+  "tags": [
+    "creme de abóbora",
+    "sopa de abóbora",
+    "creme de abóbora sem creme de leite",
+    "erva-doce",
+    "barriga estufada",
+    "jantar leve"
+  ],
+  "imagem_alt": "Tigela de creme de abóbora bem laranja com sementes de erva-doce por cima",
+  "tempo_preparo_min": 12,
+  "tempo_cozimento_min": 20,
+  "rendimento": "2 porções",
+  "dificuldade": "Fácil",
+  "introducao": [
+    "Tem dia em que o almoço pesa, a barriga estufa e a gente só quer uma coisa morna e macia no jantar. Este creme é para esse dia: **abóbora, erva-doce, um pouquinho de manteiga e água**. Só isso.",
+    "O que muda tudo é tostar as sementes de erva-doce antes. Em um minuto elas soltam um perfume adocicado, que combina com a abóbora e faz ninguém sentir falta do creme de leite.",
+    "O ponto aveludado vem da própria abóbora, amassada com a concha. Fica pronto em meia hora e suja uma panela só."
+  ],
+  "secoes": [
+    {
+      "titulo": "O que a ciência diz",
+      "paragrafos": [
+        "A erva-doce tem fama antiga de **aliviar gases e barriga estufada**. A pesquisa existe, mas quase toda com óleo concentrado, não com a semente na comida.",
+        "O estudo mais conhecido foi feito com 121 pessoas com **síndrome do intestino irritável** leve a moderada (Portincasa e colaboradores, *Journal of Gastrointestinal and Liver Diseases*, 2016). Durante 30 dias, parte delas tomou cápsulas com curcumina e óleo essencial de funcho, planta que no Brasil também chamamos de erva-doce. A nota dos sintomas caiu cerca de 50% nesse grupo e 26% no grupo que tomou cápsulas sem efeito.",
+        "Repare em dois limites: as cápsulas tinham **duas substâncias juntas**, então não dá para saber quanto foi da erva-doce, e a dose não é a de uma pitada de sementes numa sopa. Aqui, ela entra como tempero tradicional.",
+        "**E a azia?** Não encontramos estudo que mostre que abóbora ou erva-doce acabem com a queimação. O que costuma ajudar é o conjunto: porção menor, pouca gordura e jantar pelo menos **duas a três horas antes de deitar**. Esta receita cabe bem nesse tipo de jantar.",
+        "A abóbora madura é fonte de **betacaroteno**, que o corpo transforma em vitamina A, e tem poucas calorias, segundo a Tabela Brasileira de Composição de Alimentos (TACO).",
+        "**Quem deve ter cuidado:** quem tem alergia a aipo, cenoura ou anis pode reagir à erva-doce. Grávidas devem ficar só na quantidade de tempero e evitar óleos e chás concentrados. Azia mais de duas vezes por semana, dificuldade para engolir, perda de peso sem motivo ou fezes escuras pedem **consulta médica**."
+      ]
+    },
+    {
+      "titulo": "Erva-doce, funcho ou anis?",
+      "paragrafos": [
+        "No Brasil, o mesmo nome serve para duas plantas. A erva-doce de sementinhas pequenas e bem aromáticas, vendida para chá, costuma ser o **anis** (*Pimpinella anisum*). O **funcho** (*Foeniculum vulgare*) tem sementes maiores, esverdeadas, e um bulbo que se come como legume.",
+        "As duas têm sabor parecido, e as duas funcionam nesta receita. Se usar a semente miúda de chá, ponha um pouco menos, porque é mais forte."
+      ]
+    }
+  ],
+  "ingredientes": [
+    {
+      "grupo": "",
+      "itens": [
+        "400 g de abóbora moranga ou cabotiá sem casca, em cubos (cerca de 3 xícaras)",
+        "1 colher (café) de sementes inteiras de erva-doce",
+        "1 colher (sobremesa) de manteiga ghee, manteiga comum ou azeite",
+        "750 ml de água fervente",
+        "Sal a gosto"
+      ]
+    }
+  ],
+  "modo_preparo": [
+    {
+      "titulo": "Corte a abóbora",
+      "texto": "Descasque e corte em cubos do mesmo tamanho, de uns **2 cm**, para cozinharem juntos. Se a casca estiver muito dura, leve a abóbora inteira ao micro-ondas por 2 a 3 minutos, com alguns furos: ela amolece e a faca entra com segurança."
+    },
+    {
+      "titulo": "Toste a erva-doce",
+      "texto": "Numa panela, derreta a manteiga em fogo baixo e junte as sementes. Mexa por cerca de **1 minuto**, até perfumar a cozinha. Não deixe escurecer."
+    },
+    {
+      "titulo": "Junte a abóbora",
+      "texto": "Acrescente os cubos e uma pitada de sal. Mexa por 2 minutos, para a abóbora pegar o perfume."
+    },
+    {
+      "titulo": "Cozinhe",
+      "texto": "Cubra com a água fervente, tampe e cozinhe em fogo médio por cerca de **18 minutos**, até o garfo entrar sem esforço."
+    },
+    {
+      "titulo": "Amasse até ficar aveludado",
+      "texto": "Reserve uma xícara do caldo. Amasse a abóbora com a concha ou com um amassador, ali na panela, e devolva o caldo aos poucos, até o ponto que você gosta."
+    },
+    {
+      "titulo": "Sirva morno",
+      "texto": "Prove o sal e sirva **morno**, não pelando. Algumas sementes tostadas por cima dão perfume e enfeitam o prato."
+    }
+  ],
+  "dicas": [
+    "Para um creme bem liso, passe na peneira ou bata com o mixer depois de desligar o fogo.",
+    "A abóbora cabotiá é mais seca e dá um creme mais grosso. A moranga solta mais água: comece com 600 ml.",
+    "Quem não gosta de morder sementes pode tostar, amassar no pilão e só então juntar a abóbora.",
+    "Coma devagar e em porção pequena. Prato cheio também estufa, mesmo quando a comida é leve."
+  ],
+  "substituicoes": [
+    "**Gengibre ralado**, meia colher de café, no lugar da erva-doce, para um sabor mais picante.",
+    "**Metade abóbora, metade cenoura:** fica mais doce e com cor mais forte.",
+    "**Azeite** no lugar da manteiga, para uma versão sem nada de origem animal.",
+    "**Para virar refeição:** sirva com frango desfiado ou um ovo cozido. Outra opção leve é a [sopa de inhame com gengibre](/receitas/sopa-de-inhame-com-gengibre/)."
+  ],
+  "erros_comuns": [
+    "**Queimar as sementes.** Passam do ponto em segundos e amargam o creme todo.",
+    "**Colocar toda a água de uma vez na hora de amassar.** Vira sopa rala. Guarde uma parte e ajuste.",
+    "**Exagerar na erva-doce.** Mais de uma colher de café toma conta do sabor.",
+    "**Bater no liquidificador fechado com o creme fervendo.** O vapor empurra a tampa. Espere amornar."
+  ],
+  "conservacao": [
+    "Na geladeira, em pote fechado, dura até 3 dias. No congelador, até 3 meses.",
+    "Ao descongelar, o creme pode separar um pouco. Reaqueça em fogo baixo e mexa com um batedor que ele volta ao normal."
+  ],
+  "faq": [
+    {
+      "pergunta": "Creme de abóbora dá gases?",
+      "resposta": "Costuma ser bem tolerado, porque a abóbora cozida é macia. Mas cada pessoa reage de um jeito. Comece com porção pequena e observe."
+    },
+    {
+      "pergunta": "Quem tem gastrite pode comer?",
+      "resposta": "Em geral, sim: é um prato pouco gorduroso, sem pimenta e sem ácido. Se algum ingrediente incomoda você, retire, e siga a orientação do seu médico."
+    },
+    {
+      "pergunta": "Posso usar chá de erva-doce em sachê?",
+      "resposta": "Pode. Abra um sachê, toste o conteúdo por poucos segundos e use só metade, porque é bem fino e forte."
+    },
+    {
+      "pergunta": "Precisa tirar a casca da abóbora?",
+      "resposta": "Nesta receita, sim, para o creme ficar liso. A casca da cabotiá é comestível, mas deixa pedacinhos."
+    },
+    {
+      "pergunta": "Posso dar para criança?",
+      "resposta": "Pode, sem exagerar no sal e na temperatura certa. Para bebês, siga a orientação do pediatra."
+    }
+  ],
+  "fontes": [
+    "Portincasa P, Bonfrate L, Scribano MLL e colaboradores. Curcumin and fennel essential oil improve symptoms and quality of life in patients with irritable bowel syndrome. *Journal of Gastrointestinal and Liver Diseases*, 2016.",
+    "Tabela Brasileira de Composição de Alimentos (TACO), NEPA/Unicamp, 4ª edição, 2011."
+  ],
+  "video": {}
+}

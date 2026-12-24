@@ -1,0 +1,143 @@
+{
+  "slug": "sopa-de-feijao-branco-com-espinafre",
+  "hora": "07:00",
+  "imagem": "/receitas/img/sopa-de-feijao-branco-com-espinafre/capa.jpg",
+  "titulo": "Sopa de feijão branco com espinafre e alecrim, cremosa sem creme de leite",
+  "titulo_curto": "Sopa de feijão branco com espinafre",
+  "titulo_seo": "Sopa de feijão branco com espinafre (fácil e cremosa)",
+  "descricao": "Sopa de feijão branco com espinafre, alho e alecrim, pronta em 15 minutos com o feijão cozido, e o que os estudos dizem sobre feijão e colesterol.",
+  "data": "2026-12-25",
+  "categoria": "sopas-e-caldos",
+  "ebook": "coracao",
+  "origem": {
+    "numero": 6
+  },
+  "emoji": "🥣",
+  "tags": [
+    "sopa de feijão branco",
+    "feijão branco com espinafre",
+    "sopa de feijão",
+    "sopa cremosa sem creme de leite",
+    "feijão e colesterol",
+    "sopa rápida"
+  ],
+  "imagem_alt": "Tigela de sopa cremosa de feijão branco com folhas de espinafre e um raminho de alecrim",
+  "tempo_preparo_min": 10,
+  "tempo_cozimento_min": 15,
+  "rendimento": "2 porções",
+  "dificuldade": "Fácil",
+  "introducao": [
+    "Depois de uma ceia farta, o corpo pede uma panela simples. Esta sopa resolve o jantar em **15 minutos** quando o feijão branco já está cozido: alho dourado no azeite, um raminho de alecrim, metade dos grãos amassada com o garfo e o espinafre no fim.",
+    "O segredo está no garfo. O feijão branco tem muito amido e, amassado, engrossa o caldo sozinho. A sopa fica cremosa **sem creme de leite, sem farinha e sem liquidificador**, com grãos inteiros no meio para mastigar.",
+    "Abaixo você encontra o passo a passo, como cozinhar o feijão branco do zero, como usar o de lata sem exagerar no sal e o que as pesquisas dizem sobre feijão e colesterol."
+  ],
+  "secoes": [
+    {
+      "titulo": "O que a ciência diz",
+      "paragrafos": [
+        "O feijão é um dos alimentos mais estudados quando o assunto é **colesterol**. Em 2014, a revista da Associação Médica Canadense (*CMAJ*) publicou uma análise que juntou 26 estudos, com 1.037 pessoas (Ha e colaboradores). Metade comia feijão, lentilha, grão-de-bico ou ervilha; a outra metade, uma dieta com as mesmas calorias, mas sem esses grãos.",
+        "Com cerca de **130 gramas de grãos cozidos por dia**, mais ou menos uma concha cheia, o LDL, o chamado colesterol ruim, caiu em média 0,17 mmol/L, o que dá uns 6 ou 7 mg/dL. É um efeito **modesto**. Os próprios autores pediram estudos mais longos e de melhor qualidade.",
+        "O feijão branco e o espinafre também têm **potássio**. Uma revisão publicada no *BMJ* em 2013 (Aburto e colaboradores), feita para apoiar as recomendações da Organização Mundial da Saúde, viu que comer mais potássio está associado a uma pressão um pouco menor em quem tem pressão alta. Isso vale para a alimentação do dia a dia, não para um prato só.",
+        "Ou seja: a sopa é uma ótima troca para um jantar pesado, mas **não toma o lugar do remédio nem dos exames**.",
+        "**Quem deve ter cuidado:** pessoas com doença nos rins podem precisar limitar o potássio e devem falar com o médico ou o nutricionista antes. Quem toma varfarina deve manter parecida, de uma semana para outra, a quantidade de folhas verdes, porque o espinafre tem muita vitamina K."
+      ]
+    },
+    {
+      "titulo": "Feijão com verdura, casamento antigo",
+      "paragrafos": [
+        "Feijão branco com folhas verdes aparece em muitas cozinhas de família ao redor do Mediterrâneo, sobretudo na Itália e em Portugal. É comida de aproveitamento: um punhado de grãos, as folhas da horta, alho e azeite.",
+        "No Brasil, o feijão branco costuma aparecer na dobradinha e nos cozidos com carne. Nesta receita, ele é o prato principal, e o alecrim faz o papel de tempero forte no lugar do toucinho."
+      ]
+    }
+  ],
+  "ingredientes": [
+    {
+      "grupo": "",
+      "itens": [
+        "2 xícaras (chá) de feijão branco já cozido, com o caldo do cozimento",
+        "2 xícaras (chá) de folhas de espinafre frescas, lavadas",
+        "3 dentes de alho em fatias finas",
+        "1 ramo de alecrim fresco",
+        "1 colher (sopa) de azeite de oliva",
+        "Água quente para ajustar o ponto, até 1 xícara",
+        "Sal e pimenta-do-reino a gosto"
+      ]
+    }
+  ],
+  "modo_preparo": [
+    {
+      "titulo": "Cozinhe o feijão, se for do zero",
+      "texto": "Deixe 1 xícara de feijão branco cru de molho por 8 a 12 horas e jogue essa água fora. Cozinhe na panela de pressão com água nova, dois dedos acima dos grãos, por cerca de **20 minutos** depois de pegar pressão. Rende mais ou menos o que a receita pede. Guarde o caldo."
+    },
+    {
+      "titulo": "Doure o alho com o alecrim",
+      "texto": "Aqueça o azeite em fogo baixo com as fatias de alho e o ramo de alecrim. Mexa por **1 a 2 minutos**, só até o alho ficar cor de palha. Se escurecer, amarga a sopa inteira."
+    },
+    {
+      "titulo": "Junte o feijão e amasse a metade",
+      "texto": "Coloque o feijão com o caldo. Com um garfo ou amassador, esmague mais ou menos **metade dos grãos** ali mesmo, na panela. Se estiver muito grosso, junte água quente aos poucos."
+    },
+    {
+      "titulo": "Ferva por 5 minutos",
+      "texto": "Deixe ferver em fogo médio-baixo por **5 minutos**, mexendo o fundo, até o caldo ficar cremoso. Prove e acerte o sal e a pimenta. Retire o ramo de alecrim."
+    },
+    {
+      "titulo": "Desligue e junte o espinafre",
+      "texto": "Desligue o fogo, misture as folhas cruas de espinafre e **tampe por 3 minutos**. O calor da sopa murcha as folhas e mantém a cor verde viva."
+    },
+    {
+      "titulo": "Sirva",
+      "texto": "Sirva quente, com um fio de azeite cru por cima. Uma fatia de pão torrado esfregada com alho combina muito."
+    }
+  ],
+  "dicas": [
+    "**Feijão de lata:** escorra e lave bem em água corrente, para tirar parte do sal, e use água ou caldo sem sal no lugar do líquido da lata.",
+    "Cozinhe meio quilo de feijão branco de uma vez e congele em potes de duas xícaras. A sopa vira jantar de 15 minutos.",
+    "Gotas de limão na hora de servir realçam o sabor e deixam você usar menos sal.",
+    "Se o feijão costuma dar gases, faça o molho longo, troque a água e comece com meia porção."
+  ],
+  "substituicoes": [
+    "**Couve ou acelga** no lugar do espinafre: pique fininho e cozinhe por 3 minutos antes de desligar.",
+    "**Alecrim seco:** use 1 colher (café) rasa, porque é mais forte.",
+    "**Grão-de-bico** no lugar do feijão branco: fica mais firme e rende uma sopa menos cremosa.",
+    "**Para dar mais sustância:** junte frango desfiado ou um ovo cozido em cada prato. Veja também a nossa [sopa de lentilha com espinafre](/receitas/sopa-de-lentilha-com-espinafre/)."
+  ],
+  "erros_comuns": [
+    "**Queimar o alho.** É o erro que mais estraga esta sopa. Fogo baixo e olho na panela.",
+    "**Ferver o espinafre.** Ele perde a cor e solta muita água. Fogo desligado e tampa bastam.",
+    "**Amassar todos os grãos.** Vira purê. Metade inteira, metade amassada é o ponto certo.",
+    "**Salgar antes de provar.** O caldo do feijão ou a lata podem já ter sal."
+  ],
+  "conservacao": [
+    "Na geladeira, em pote fechado, dura até 3 dias. Ela engrossa bastante: solte com água quente ao reaquecer.",
+    "Para congelar, guarde só a base de feijão, por até 3 meses, e junte o espinafre fresco no dia."
+  ],
+  "faq": [
+    {
+      "pergunta": "Feijão branco baixa o colesterol?",
+      "resposta": "Em estudos, comer perto de uma concha de feijão, lentilha ou grão-de-bico por dia reduziu um pouco o LDL. O efeito é modesto e depende da alimentação inteira. Não troque o remédio pela sopa."
+    },
+    {
+      "pergunta": "Posso usar feijão branco de lata?",
+      "resposta": "Pode. Escorra, lave bem para tirar parte do sal e complete com água ou caldo sem sal."
+    },
+    {
+      "pergunta": "Precisa deixar o feijão branco de molho?",
+      "resposta": "É o melhor. O molho de 8 a 12 horas encurta o cozimento e, com a troca da água, costuma diminuir os gases."
+    },
+    {
+      "pergunta": "Quem tem problema nos rins pode comer?",
+      "resposta": "Depende. Feijão e espinafre têm bastante potássio, que algumas pessoas com doença renal precisam limitar. Pergunte ao médico ou ao nutricionista."
+    },
+    {
+      "pergunta": "Posso bater no liquidificador?",
+      "resposta": "Pode, se preferir um creme liso. Bata só a parte do feijão, com o caldo morno, e junte o espinafre inteiro depois."
+    }
+  ],
+  "fontes": [
+    "Ha V, Sievenpiper JL, de Souza RJ e colaboradores. Effect of dietary pulse intake on established therapeutic lipid targets for cardiovascular risk reduction: a systematic review and meta-analysis of randomized controlled trials. *CMAJ*, 2014.",
+    "Aburto NJ, Hanson S, Gutierrez H e colaboradores. Effect of increased potassium intake on cardiovascular risk factors and disease: systematic review and meta-analyses. *BMJ*, 2013.",
+    "Tabela Brasileira de Composição de Alimentos (TACO), NEPA/Unicamp, 4ª edição, 2011."
+  ],
+  "video": {}
+}
