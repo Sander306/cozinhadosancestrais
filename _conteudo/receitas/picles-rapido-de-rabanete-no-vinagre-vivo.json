@@ -1,0 +1,157 @@
+{
+  "slug": "picles-rapido-de-rabanete-no-vinagre-vivo",
+  "data": "2027-01-05",
+  "hora": "17:00",
+  "titulo": "Picles rápido de rabanete: pronto em 2 horas, sem fogo",
+  "titulo_curto": "Picles rápido de rabanete",
+  "titulo_seo": "Picles rápido de rabanete no vinagre de maçã",
+  "descricao": "Picles de rabanete no vinagre de maçã, crocante e cor-de-rosa, pronto em 2 horas, e o que os estudos dizem sobre o vinagre e o açúcar no sangue.",
+  "imagem": "/receitas/img/picles-rapido-de-rabanete-no-vinagre-vivo/capa.jpg",
+  "imagem_alt": "Vidro com picles de rabanete cor-de-rosa em rodelas finas, folha de louro e sementes de mostarda",
+  "categoria": "temperos-e-conservas",
+  "ebook": "figado",
+  "origem": {
+    "numero": 41
+  },
+  "emoji": "🥬",
+  "tags": [
+    "picles de rabanete",
+    "picles rápido",
+    "picles caseiro",
+    "conserva de rabanete",
+    "vinagre de maçã",
+    "rabanete"
+  ],
+  "tempo_preparo_min": 15,
+  "tempo_cozimento_min": 0,
+  "rendimento": "1 vidro de 400 ml",
+  "dificuldade": "Fácil",
+  "introducao": [
+    "Rabanete é bonito na feira e esquecido na geladeira. Este picles resolve: **duas horas** depois, ele está crocante, azedinho e com um cor-de-rosa que alegra qualquer prato.",
+    "Não vai ao fogo e não precisa de panela. É só fatiar fininho, cobrir com vinagre e água e esperar.",
+    "Duas ou três rodelas levantam um feijão com arroz, um peixe, um sanduíche ou uma sopa."
+  ],
+  "secoes": [
+    {
+      "titulo": "O que a ciência diz",
+      "paragrafos": [
+        "O estudo mais conhecido por trás do vinagre é sobre o **açúcar no sangue**. Uma revisão de ensaios clínicos concluiu que o vinagre junto da refeição **diminuiu a subida da glicose e da insulina** depois de comer (Shishehbor e colaboradores, *Diabetes Research and Clinical Practice*, 2017).",
+        "Os testes usaram colheradas de vinagre, e não algumas rodelas de picles. Uma revisão mais recente, de 2022, também foi **mais cautelosa** sobre o tamanho do efeito. Pense no picles como tempero, não como controle do diabetes.",
+        "**E o rabanete para o fígado e a vesícula?** Essa fama é antiga. Uma revisão sobre a planta reuniu bastante coisa, mas boa parte com **extratos, em laboratório e em animais** (Manivannan e colaboradores, *Nutrients*, 2019). Em gente, comendo picles, falta estudo.",
+        "O que ele oferece com certeza: quase nenhuma caloria, um pouco de fibra e muito sabor com **pouco sal**.",
+        "**Quem deve ter cuidado:** quem tem **gastrite, úlcera ou refluxo** pode se sentir pior com vinagre. Quem usa remédio para diabetes não deve tomar vinagre puro por conta própria. E enxágue a boca com água depois, porque o ácido desgasta o esmalte dos dentes."
+      ]
+    },
+    {
+      "titulo": "Picles não é a mesma coisa que fermentado",
+      "paragrafos": [
+        "Existem dois jeitos de azedar um legume. No **fermentado**, como o [chucrute](/receitas/chucrute-caseiro-suave/), quem faz o ácido são as bactérias, com sal e dias de espera. No **picles rápido**, o ácido já vem pronto, no vinagre.",
+        "Por isso este aqui não é fonte de probióticos, mesmo com vinagre não filtrado. Em troca, fica pronto no mesmo dia e erra-se muito menos."
+      ]
+    },
+    {
+      "titulo": "Onde usar no dia a dia",
+      "paragrafos": [
+        "O picles ácido e crocante faz falta justamente nos pratos macios e gordurosos. Ponha duas ou três rodelas no **feijão com arroz**, no pão com carne desfiada, no ovo mexido, no peixe assado ou por cima de um creme de abóbora.",
+        "Ele também ajuda a **usar menos sal**: a acidez realça o sabor, e muita gente deixa de pegar o saleiro. Mas o picles tem um pouco de sal no líquido; quem segue dieta rigorosa pode fazer sem nenhum, porque aqui quem conserva é o vinagre com a geladeira.",
+        "Na feira, escolha rabanetes pequenos, duros e bem vermelhos. Se cederem ao aperto dos dedos, estão murchos e esponjosos. Retire as folhas ao chegar em casa, para a raiz não secar, e deixe de molho em água gelada por 15 minutos antes de fatiar. Eles recuperam a crocância.",
+        "Vinagre **vivo** é o nome popular do vinagre de maçã não filtrado e não pasteurizado, turvo e com um depósito no fundo. O sabor é mais frutado. Para a segurança da receita, porém, o que importa é a **acidez escrita no rótulo**, e o filtrado comum serve do mesmo jeito.",
+        "Se quiser presentear, avise a data e que deve ficar gelado."
+      ]
+    }
+  ],
+  "ingredientes": [
+    {
+      "grupo": "Picles",
+      "itens": [
+        "4 a 6 rabanetes médios (cerca de 150 g), em rodelas bem finas",
+        "1 folha de louro seca",
+        "1 colher (café) de sementes de mostarda ou de cominho"
+      ]
+    },
+    {
+      "grupo": "Líquido",
+      "itens": [
+        "3/4 de xícara (180 ml) de vinagre de maçã com acidez de 4% ou mais no rótulo",
+        "1/2 xícara (120 ml) de água filtrada morna",
+        "Meia colher (chá) de sal"
+      ]
+    }
+  ],
+  "modo_preparo": [
+    {
+      "titulo": "Prepare o vidro",
+      "texto": "Lave um vidro de uns 400 ml com tampa, ferva por **10 minutos** e deixe secar virado sobre um pano limpo."
+    },
+    {
+      "titulo": "Lave e fatie o rabanete",
+      "texto": "Escove os rabanetes em água corrente, retire as pontas e corte em rodelas de **2 milímetros**. Quanto mais finas, mais rápido pegam o sabor."
+    },
+    {
+      "titulo": "Monte o vidro",
+      "texto": "Ponha o louro e as sementes no fundo e encaixe as rodelas, sem esmagar."
+    },
+    {
+      "titulo": "Cubra com o líquido",
+      "texto": "Dissolva o sal na água morna, misture o vinagre e despeje até **cobrir tudo**. Aperte com uma colher para sair o ar."
+    },
+    {
+      "titulo": "Gele e espere",
+      "texto": "Tampe e leve direto à **geladeira por pelo menos 2 horas**. No dia seguinte está ainda melhor, e todo cor-de-rosa."
+    }
+  ],
+  "dicas": [
+    "Nunca ponha mais água do que vinagre. É a acidez que conserva.",
+    "Não use vinagre feito em casa, porque não dá para saber a acidez.",
+    "As folhas do rabanete são comestíveis: refogue com alho.",
+    "O cheiro forte ao abrir o vidro é normal, vem do enxofre natural do rabanete."
+  ],
+  "substituicoes": [
+    "**Rabanete:** cebola-roxa, cenoura em fitas ou pepino japonês.",
+    "**Vinagre de maçã:** vinagre de arroz ou de vinho branco, com a mesma acidez.",
+    "**Mostarda:** pimenta-do-reino em grãos ou sementes de coentro.",
+    "**Menos ácido na boca:** 1 colher (chá) de açúcar no líquido."
+  ],
+  "erros_comuns": [
+    "**Deixar rodelas para fora do líquido.** É ali que o mofo começa.",
+    "**Guardar fora da geladeira.** Este picles não é conserva de prateleira.",
+    "**Pegar com garfo usado.** Leva bactéria para dentro do vidro.",
+    "**Fatiar grosso.** Fica cru por dentro e demora dias."
+  ],
+  "conservacao": [
+    "Sempre na geladeira, dura até **2 semanas**. Jogue fora se o líquido ficar turvo e viscoso, ou se aparecer mofo.",
+    "Não reaproveite o líquido para um novo vidro, porque ele já perdeu acidez. Use em molho de salada no mesmo dia."
+  ],
+  "faq": [
+    {
+      "pergunta": "Quanto tempo o picles precisa curtir?",
+      "resposta": "Duas horas já dão sabor. Com um dia fica no ponto."
+    },
+    {
+      "pergunta": "Pode ficar fora da geladeira?",
+      "resposta": "Não. Ele não passou por processo de conserva e precisa de frio."
+    },
+    {
+      "pergunta": "Tem probióticos?",
+      "resposta": "Não. É feito com vinagre, sem fermentação. Quem quer fermentado deve fazer chucrute."
+    },
+    {
+      "pergunta": "Vinagre baixa a glicose?",
+      "resposta": "Alguns estudos viram uma subida menor depois da refeição, com colheradas de vinagre. Não troque o remédio por isso."
+    },
+    {
+      "pergunta": "Quem tem gastrite pode comer?",
+      "resposta": "Muitas pessoas se sentem mal com vinagre. Na dúvida, pergunte ao médico e prove só uma rodela."
+    },
+    {
+      "pergunta": "Por que o líquido ficou rosa?",
+      "resposta": "É a cor da casca do rabanete passando para o vinagre. É normal e não faz mal."
+    }
+  ],
+  "fontes": [
+    "Shishehbor F, Mansoori A, Shirani F. Vinegar consumption can attenuate postprandial glucose and insulin responses: a systematic review and meta-analysis of clinical trials. *Diabetes Research and Clinical Practice*, 2017.",
+    "Manivannan A, Kim JH, Kim DS, Lee ES, Lee HE. Deciphering the nutraceutical potential of *Raphanus sativus*: a comprehensive overview. *Nutrients*, 2019.",
+    "University of Minnesota Extension. Orientações de segurança para picles caseiros."
+  ],
+  "video": {}
+}

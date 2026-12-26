@@ -1,0 +1,156 @@
+{
+  "slug": "ovos-pochados-sobre-cama-de-espinafre",
+  "data": "2026-12-31",
+  "hora": "07:00",
+  "titulo": "Ovos pochados sobre espinafre no alho: café da manhã em 10 minutos",
+  "titulo_curto": "Ovos pochados com espinafre",
+  "titulo_seo": "Ovo pochê com espinafre no alho, passo a passo",
+  "descricao": "Ovo pochê sem segredo sobre espinafre refogado no alho, pronto em 10 minutos, e o que os estudos mostram sobre a luteína do ovo e do espinafre.",
+  "imagem": "/receitas/img/ovos-pochados-sobre-cama-de-espinafre/capa.jpg",
+  "imagem_alt": "Ovos pochados cortados ao meio sobre espinafre refogado no alho, em prato de cerâmica",
+  "categoria": "cafe-da-manha",
+  "ebook": "mente",
+  "origem": {
+    "numero": 17
+  },
+  "emoji": "🍳",
+  "tags": [
+    "ovo pochê",
+    "ovos pochados",
+    "ovo com espinafre",
+    "café da manhã salgado",
+    "como fazer ovo pochê",
+    "luteína"
+  ],
+  "tempo_preparo_min": 5,
+  "tempo_cozimento_min": 8,
+  "rendimento": "1 porção",
+  "dificuldade": "Fácil",
+  "introducao": [
+    "Ovo pochê parece coisa de hotel, mas é só ovo cozido **fora da casca**, em água quase parada. Com um pouco de vinagre e fogo baixo, sai certo já na primeira tentativa.",
+    "Aqui ele vai por cima de um espinafre murcho no alho, ainda quente. É um café da manhã que segura a fome até o almoço e também resolve o jantar de quem não quer cozinhar muito.",
+    "Não leva fritura nem farinha, e suja uma panela e uma frigideira."
+  ],
+  "secoes": [
+    {
+      "titulo": "O que a ciência diz",
+      "paragrafos": [
+        "O ovo e o espinafre têm em comum a **luteína**, um pigmento amarelo que se acumula na retina e também aparece no cérebro. O espinafre tem muito mais, mas a do ovo é mais bem aproveitada.",
+        "Num estudo com **dez homens**, a luteína no sangue subiu cerca de **três vezes mais** com ovos do que com a mesma quantidade vinda do espinafre ou de cápsulas (Chung e colaboradores, *Journal of Nutrition*, 2004). Eram ovos de galinhas com ração especial, mais ricos que os comuns.",
+        "**E a memória?** Os resultados não batem. Num ensaio com **62 idosos**, cápsulas com luteína e zeaxantina melhoraram alguns testes de atenção (Hammond e colaboradores, *Frontiers in Aging Neuroscience*, 2017). Já num estudo bem maior, com milhares de idosos acompanhados por cerca de cinco anos, a suplementação **não mudou** a memória nem o raciocínio (Chew e colaboradores, *JAMA*, 2015).",
+        "Conclusão honesta: ovo com espinafre é uma refeição nutritiva, com proteína e folha verde. Não dá para prometer raciocínio mais rápido.",
+        "**Quem deve ter cuidado:** gema mole pode carregar *Salmonella*. **Idosos, gestantes, crianças pequenas e pessoas com a imunidade baixa devem comer a gema firme.** Quem toma varfarina deve manter constante a quantidade de folhas verdes, por causa da vitamina K. Quem já teve pedra nos rins de oxalato deve perguntar ao médico sobre o espinafre."
+      ]
+    },
+    {
+      "titulo": "O que significa pochê",
+      "paragrafos": [
+        "O nome vem do francês *poché*, ligado à palavra bolsa: a clara se fecha em volta da gema e forma uma bolsinha. O vinagre ajuda a clara a firmar mais depressa.",
+        "No quintal da avó, o parente mais próximo é o ovo estrelado na água, feito quando o óleo acabava. A ideia é a mesma."
+      ]
+    },
+    {
+      "titulo": "Como virar uma refeição completa",
+      "paragrafos": [
+        "No café da manhã, sirva com uma fatia de pão integral tostado ou meia batata-doce cozida. No jantar, aumente o espinafre para um prato fundo e junte tomate picado e um pouco de queijo branco.",
+        "O espinafre diminui muito na panela: duas xícaras cheias viram poucas garfadas. Para duas pessoas, compre um maço inteiro. Folha boa é verde-escura, sem manchas amarelas nem pontas meladas.",
+        "Se for fazer para mais gente, cozinhe os ovos em duplas e deixe os prontos num prato aquecido. Tentar seis de uma vez é o que transforma a panela em sopa de clara."
+      ]
+    }
+  ],
+  "ingredientes": [
+    {
+      "grupo": "Ovos",
+      "itens": [
+        "2 ovos frescos",
+        "1 colher (sopa) de vinagre de maçã ou branco",
+        "Cerca de 1 litro de água"
+      ]
+    },
+    {
+      "grupo": "Espinafre",
+      "itens": [
+        "2 xícaras bem cheias de folhas de espinafre lavadas (cerca de 60 g)",
+        "1 dente de alho em lâminas ou amassado",
+        "1 colher (sopa) de azeite extravirgem",
+        "Sal e pimenta-do-reino a gosto"
+      ]
+    }
+  ],
+  "modo_preparo": [
+    {
+      "titulo": "Refogue o espinafre",
+      "texto": "Aqueça o azeite em fogo baixo e doure de leve o alho por **1 minuto**. Junte o espinafre e uma pitada de sal e mexa por **2 minutos**, até murchar. Escorra a água que sobrar e coloque no prato."
+    },
+    {
+      "titulo": "Prepare a água",
+      "texto": "Numa panela funda, ferva a água com o vinagre. Quando ferver, **baixe o fogo** até ficarem só bolhinhas pequenas no fundo."
+    },
+    {
+      "titulo": "Quebre o ovo na xícara",
+      "texto": "Quebre cada ovo numa xícara, nunca direto na panela. Assim você vê se está bom e a gema não se rompe."
+    },
+    {
+      "titulo": "Coloque na água",
+      "texto": "Encoste a borda da xícara na água e deixe o ovo escorregar. Faça um por vez, com espaço entre eles."
+    },
+    {
+      "titulo": "Marque o tempo",
+      "texto": "Cozinhe por **3 a 4 minutos** para gema mole ou **6 a 7 minutos** para **gema firme**, que é a mais segura para idosos, gestantes e crianças."
+    },
+    {
+      "titulo": "Escorra e sirva",
+      "texto": "Retire com escumadeira, encoste num pano limpo para secar e ponha sobre o espinafre quente. Finalize com pimenta."
+    }
+  ],
+  "dicas": [
+    "Ovo fresco é o que dá a bolsinha bonita. Teste no copo de água: o fresco fica deitado no fundo.",
+    "Passe o ovo por uma peneirinha antes. A parte aguada da clara cai e não sobram fiapos na panela.",
+    "Lave o espinafre em água corrente, folha por folha, porque ele junta terra.",
+    "Prefere o ovo mais cremoso? Experimente os [ovos caipiras mexidos na manteiga](/receitas/ovos-caipiras-mexidos-na-manteiga-com-curcuma/)."
+  ],
+  "substituicoes": [
+    "**Espinafre:** couve em tiras finas, taioba bem cozida ou acelga.",
+    "**Azeite:** uma colher (chá) de manteiga.",
+    "**Vinagre:** gotas de limão na água.",
+    "**Ovo pochê:** ovo cozido com casca, 10 minutos, se preferir não arriscar."
+  ],
+  "erros_comuns": [
+    "**Água fervendo forte.** As bolhas rasgam a clara.",
+    "**Pôr sal na água dos ovos.** Ele espalha a clara; salgue só no prato.",
+    "**Espinafre encharcado.** Escorra, ou o prato vira sopa.",
+    "**Queimar o alho.** Ele amarga tudo. Fogo baixo desde o começo."
+  ],
+  "conservacao": [
+    "O ideal é comer na hora.",
+    "Se quiser adiantar, cozinhe os ovos com gema firme, passe na água gelada e guarde na geladeira por até **1 dia**. O espinafre refogado aguenta 2 dias em pote fechado."
+  ],
+  "faq": [
+    {
+      "pergunta": "Quanto tempo leva o ovo pochê?",
+      "resposta": "De 3 a 4 minutos para gema mole e de 6 a 7 minutos para gema firme."
+    },
+    {
+      "pergunta": "Idoso pode comer gema mole?",
+      "resposta": "O mais seguro é a gema firme, porque a *Salmonella* costuma ser mais grave nessa idade."
+    },
+    {
+      "pergunta": "O ovo fica com gosto de vinagre?",
+      "resposta": "Não, com uma colher por litro de água. Se notar algum sabor, passe o ovo rapidamente em água morna limpa."
+    },
+    {
+      "pergunta": "Quantos ovos posso comer por dia?",
+      "resposta": "Para a maioria das pessoas saudáveis, um ovo por dia cabe na alimentação. Quem tem diabetes, colesterol alto ou doença do coração deve combinar com o médico."
+    },
+    {
+      "pergunta": "Dá para fazer sem vinagre?",
+      "resposta": "Dá, se o ovo estiver bem fresco e a água quase parada."
+    }
+  ],
+  "fontes": [
+    "Chung HY, Rasmussen HM, Johnson EJ. Lutein bioavailability is higher from lutein-enriched eggs than from supplements and spinach in men. *Journal of Nutrition*, 2004.",
+    "Hammond BR, Miller LS, Bello MO e colaboradores. Effects of lutein/zeaxanthin supplementation on the cognitive function of community dwelling older adults. *Frontiers in Aging Neuroscience*, 2017.",
+    "Chew EY, Clemons TE, Agrón E e colaboradores. Ensaio clínico AREDS2 sobre suplementação e função cognitiva. *JAMA*, 2015."
+  ],
+  "video": {}
+}

@@ -1,0 +1,155 @@
+{
+  "slug": "salada-morna-de-beterraba-assada-com-nozes",
+  "data": "2027-01-02",
+  "hora": "17:00",
+  "titulo": "Salada morna de beterraba assada com nozes e alecrim",
+  "titulo_curto": "Beterraba assada com nozes",
+  "titulo_seo": "Beterraba assada no forno com nozes e alecrim",
+  "descricao": "Beterraba assada na própria casca, doce e macia, com nozes e alecrim: o ponto certo no forno e o que os estudos dizem de beterraba, pressão e memória.",
+  "imagem": "/receitas/img/salada-morna-de-beterraba-assada-com-nozes/capa.jpg",
+  "imagem_alt": "Fatias de beterraba assada com nozes picadas e folhinhas de alecrim em travessa rústica",
+  "categoria": "acompanhamentos",
+  "ebook": "mente",
+  "origem": {
+    "numero": 27
+  },
+  "emoji": "🥗",
+  "tags": [
+    "beterraba assada",
+    "salada de beterraba",
+    "beterraba com nozes",
+    "salada morna",
+    "beterraba no forno",
+    "acompanhamento com beterraba"
+  ],
+  "tempo_preparo_min": 10,
+  "tempo_cozimento_min": 55,
+  "rendimento": "3 porções",
+  "dificuldade": "Fácil",
+  "introducao": [
+    "Quem só conhece beterraba cozida na água vai estranhar, no bom sentido. No forno, embrulhada e **com a casca**, ela não perde cor nem sabor: fica concentrada, doce e com um fundo de terra.",
+    "Depois de assada, a casca sai com um esfregão de papel. Aí é só fatiar, espalhar nozes e folhinhas de alecrim e servir ainda morna.",
+    "Dá pouco trabalho e muito forno. Aproveite para assar várias de uma vez e ter salada pronta para a semana."
+  ],
+  "secoes": [
+    {
+      "titulo": "O que a ciência diz",
+      "paragrafos": [
+        "A beterraba é rica em **nitrato**, que o corpo transforma em óxido nítrico, uma substância que relaxa os vasos. Uma revisão de 2022, só com pessoas de **pressão alta**, viu que o **suco** de beterraba baixou a pressão máxima, mas não a mínima (*Frontiers in Nutrition*, 2022).",
+        "Repare na palavra suco. Os estudos usaram doses diárias de nitrato, muitas vezes em suco concentrado. Um prato de beterraba assada tem nitrato também, só que a quantidade varia e ninguém mediu esse efeito com a salada.",
+        "**E as nozes para a memória?** Um dos maiores estudos sobre o assunto acompanhou por **dois anos** idosos saudáveis da Espanha e dos Estados Unidos. Um grupo comeu de 30 a 60 gramas de nozes por dia. Dos **636 que terminaram**, no geral **não houve diferença** na memória e no raciocínio (Sala-Vila e colaboradores, *American Journal of Clinical Nutrition*, 2020). Apareceu um possível ganho num subgrupo, que os próprios autores chamam de animador, mas não conclusivo.",
+        "Então fica assim: é uma salada nutritiva, com fibra e gordura boa. Não é tônico para o cérebro.",
+        "**Quem deve ter cuidado:** alergia a nozes exclui a receita. Quem já teve **pedra nos rins de oxalato** deve perguntar ao médico, porque a beterraba tem bastante. E não se assuste: a urina e as fezes podem ficar **rosadas** depois, sem que isso seja sangue."
+      ]
+    },
+    {
+      "titulo": "Antes, só as folhas",
+      "paragrafos": [
+        "A beterraba descende de uma planta do litoral do Mediterrâneo. Na Antiguidade, o que mais se comia eram as folhas; a raiz gorda e vermelha que conhecemos veio de séculos de seleção.",
+        "No Brasil ela se firmou na salada cozida com cebola e vinagre. Assar é um costume mais europeu, que vale adotar nos dias em que o forno já está ligado."
+      ]
+    },
+    {
+      "titulo": "Como organizar para a semana",
+      "paragrafos": [
+        "Já que o forno fica ligado por quase uma hora, asse **quatro ou cinco beterrabas** de uma vez e aproveite o espaço para uma assadeira de frango ou de legumes. É a melhor forma de fazer valer o gás.",
+        "Na segunda, sirva morna, com nozes. Na terça, fria, com laranja em gomos e cebola-roxa. Na quarta, amasse com iogurte natural, alho e limão, e use como pasta no pão.",
+        "Na feira, prefira as **médias e firmes**, com a pontinha da raiz inteira. As muito grandes podem ter miolo fibroso. Se vierem com folhas viçosas, melhor: é sinal de colheita recente. Separe as folhas logo ao chegar em casa, porque elas puxam a água da raiz.",
+        "As nozes já vêm com gordura própria e rançam depressa. Compre pouco, guarde na geladeira em pote fechado e prove uma antes de usar."
+      ]
+    }
+  ],
+  "ingredientes": [
+    {
+      "grupo": "Salada",
+      "itens": [
+        "2 beterrabas médias com casca (cerca de 300 g)",
+        "4 nozes inteiras, ou 8 metades, picadas",
+        "1 ramo pequeno de alecrim fresco",
+        "1 colher (sopa) de azeite de oliva",
+        "Sal a gosto"
+      ]
+    },
+    {
+      "grupo": "Para temperar (opcional)",
+      "itens": [
+        "1 colher (chá) de vinagre ou suco de limão"
+      ]
+    }
+  ],
+  "modo_preparo": [
+    {
+      "titulo": "Lave sem ferir a casca",
+      "texto": "Aqueça o forno a **190 °C**. Lave bem as beterrabas com escovinha e corte as folhas, deixando **dois dedos de talo**. Casca inteira segura a cor e o doce."
+    },
+    {
+      "titulo": "Embrulhe",
+      "texto": "Pincele com metade do azeite e embrulhe cada uma em papel-manteiga e, por fora, papel-alumínio, bem fechado."
+    },
+    {
+      "titulo": "Asse até ficar macia",
+      "texto": "Asse por **45 a 60 minutos**, conforme o tamanho. Está pronta quando a ponta da faca entra até o meio sem forçar."
+    },
+    {
+      "titulo": "Toste as nozes",
+      "texto": "Nos últimos **5 minutos**, ponha as nozes numa assadeira ao lado. Elas ficam mais crocantes e perfumadas. Fique de olho, porque queimam depressa."
+    },
+    {
+      "titulo": "Descasque e fatie",
+      "texto": "Espere 10 minutos, segure a beterraba com papel-toalha e esfregue: a casca sai inteira. Corte em fatias ou gomos."
+    },
+    {
+      "titulo": "Monte morna",
+      "texto": "Arrume na travessa, tempere com o resto do azeite, o sal e o vinagre e espalhe as nozes e **poucas** folhinhas de alecrim."
+    }
+  ],
+  "dicas": [
+    "Escolha beterrabas do mesmo tamanho, para assarem juntas.",
+    "Use luvas ou unte as mãos com óleo, para não manchar.",
+    "As folhas não vão para o lixo: veja a [sopa de beterraba com folhas](/receitas/sopa-de-beterraba-com-folhas/).",
+    "Um queijo branco esfarelado por cima transforma a salada em entrada de visita."
+  ],
+  "substituicoes": [
+    "**Nozes:** castanha-de-caju, amendoim sem sal ou semente de girassol.",
+    "**Alecrim fresco:** meia colher (chá) do seco ou folhas de tomilho.",
+    "**Forno:** airfryer a 180 °C, embrulhada, por 35 a 45 minutos.",
+    "**Azeite:** óleo de sua preferência, com um toque de limão."
+  ],
+  "erros_comuns": [
+    "**Descascar antes de assar.** Ela resseca e sangra na assadeira.",
+    "**Tirar cedo do forno.** Beterraba grande passa fácil de 40 minutos; confie na faca, não no relógio.",
+    "**Exagerar no alecrim.** Ele domina o prato e fica duro na boca.",
+    "**Misturar com folhas claras muito antes.** Tudo fica cor-de-rosa."
+  ],
+  "conservacao": [
+    "As beterrabas assadas, com casca ou sem, duram até **4 dias** na geladeira, em pote fechado.",
+    "Guarde as nozes separadas, para não amolecerem. A salada pronta deve ser comida no dia."
+  ],
+  "faq": [
+    {
+      "pergunta": "Quanto tempo a beterraba leva no forno?",
+      "resposta": "As médias, de 45 a 60 minutos a 190 °C. As grandes podem passar de 1 hora e 15."
+    },
+    {
+      "pergunta": "Beterraba baixa a pressão?",
+      "resposta": "O suco baixou a pressão máxima de hipertensos em alguns estudos. A salada não foi testada assim, e nada disso ocupa o lugar do remédio."
+    },
+    {
+      "pergunta": "Nozes melhoram a memória?",
+      "resposta": "O maior estudo, de dois anos, não viu diferença no geral. Mas são uma gordura boa e um ótimo petisco."
+    },
+    {
+      "pergunta": "Posso comer fria?",
+      "resposta": "Pode. Fica muito boa gelada, com limão."
+    },
+    {
+      "pergunta": "Dá para cozinhar na água?",
+      "resposta": "Dá: 35 a 45 minutos, com casca. Ela perde um pouco de cor e sabor para a água."
+    }
+  ],
+  "fontes": [
+    "Benjamim CJR e colaboradores. Nitrate derived from beetroot juice lowers blood pressure in patients with arterial hypertension: a systematic review and meta-analysis. *Frontiers in Nutrition*, 2022.",
+    "Sala-Vila A, Valls-Pedret C, Rajaram S e colaboradores. Effect of a 2-year diet intervention with walnuts on cognitive decline: the Walnuts And Healthy Aging (WAHA) study. *American Journal of Clinical Nutrition*, 2020."
+  ],
+  "video": {}
+}

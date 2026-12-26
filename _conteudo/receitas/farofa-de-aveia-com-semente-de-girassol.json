@@ -1,0 +1,152 @@
+{
+  "slug": "farofa-de-aveia-com-semente-de-girassol",
+  "data": "2026-12-31",
+  "hora": "17:00",
+  "titulo": "Farofa de aveia com semente de girassol, crocante e sem farinha de mandioca",
+  "titulo_curto": "Farofa de aveia com girassol",
+  "titulo_seo": "Farofa de aveia crocante com semente de girassol",
+  "descricao": "Farofa de aveia dourada com cebola, alho e semente de girassol, pronta em 15 minutos, e quanto de aveia os estudos ligam a um colesterol menor.",
+  "imagem": "/receitas/img/farofa-de-aveia-com-semente-de-girassol/capa.jpg",
+  "imagem_alt": "Tigela de barro com farofa dourada de aveia, cebola tostada e sementes de girassol",
+  "categoria": "acompanhamentos",
+  "ebook": "coracao",
+  "origem": {
+    "numero": 32
+  },
+  "emoji": "🥣",
+  "tags": [
+    "farofa de aveia",
+    "farofa sem farinha",
+    "farofa de aveia crocante",
+    "semente de girassol",
+    "farofa saudável",
+    "acompanhamento de ano novo"
+  ],
+  "tempo_preparo_min": 5,
+  "tempo_cozimento_min": 12,
+  "rendimento": "4 porções",
+  "dificuldade": "Fácil",
+  "introducao": [
+    "Mesa de fim de ano sem farofa fica pela metade. Esta troca a farinha de mandioca por **aveia em flocos grossos**, que torra na panela com cebola e alho até ficar crocante, com gostinho de castanha.",
+    "A semente de girassol entra para dar mordida. É barata, fácil de achar e dispensa bacon e linguiça, embora ninguém vá brigar se você puser um pouquinho.",
+    "Fica pronta em 15 minutos e combina com arroz, feijão, lentilha, assado e legumes."
+  ],
+  "secoes": [
+    {
+      "titulo": "O que a ciência diz",
+      "paragrafos": [
+        "A aveia tem uma fibra chamada **betaglucana**, que forma um gel no intestino e carrega parte do colesterol para fora. É um dos assuntos mais bem estudados da nutrição.",
+        "Uma análise que juntou **28 ensaios clínicos** concluiu que pelo menos **3 gramas de betaglucana por dia** baixam o LDL, o colesterol ruim, em cerca de **0,25 mmol/L, perto de 10 mg/dL** (Whitehead e colaboradores, *American Journal of Clinical Nutrition*, 2014). O efeito foi maior em quem já tinha o colesterol mais alto.",
+        "**Fazendo a conta da farofa:** uma porção daqui tem umas 2 colheres e meia de aveia, com perto de **1 grama** de betaglucana. É um terço da quantidade dos estudos. Ajuda a somar com a aveia do café da manhã, mas sozinha não faz o serviço.",
+        "A semente de girassol é uma das mais ricas em **fitosteróis**, com cerca de 270 a 290 mg em 100 g (Phillips e colaboradores, *Journal of Agricultural and Food Chemistry*, 2005). Só que a porção leva menos de uma colher, e isso dá muito pouco. Ela vale pela gordura boa, pela vitamina E e pela crocância.",
+        "**Quem deve ter cuidado:** celíacos só devem usar aveia com selo **sem glúten**, e com orientação médica. Quem não tem costume de comer fibra deve aumentar aos poucos e beber água. A farofa é calórica: 3 ou 4 colheres no prato bastam."
+      ]
+    },
+    {
+      "titulo": "Farofa é invenção nossa",
+      "paragrafos": [
+        "A farinha torrada já era base da comida indígena muito antes de o Brasil ter esse nome. Com a gordura e os temperos que chegaram depois, virou a farofa que cada família faz do seu jeito.",
+        "A aveia é novidade nessa história: veio com imigrantes europeus e se adaptou bem ao frio do Sul, onde é plantada até hoje. Na panela, ela se comporta quase como uma farinha grossa."
+      ]
+    },
+    {
+      "titulo": "Como comprar e usar a farofa",
+      "paragrafos": [
+        "No mercado, procure **aveia em flocos grossos**, também chamada de flocos integrais ou laminada. O pacote deve ter só um ingrediente: aveia. O farelo e a farinha são ótimos para mingau, mas não ficam crocantes.",
+        "A semente de girassol tem de ser a de **comer**, sem casca e sem sal, vendida em lojas de produtos naturais. Não use a de passarinho, que não é preparada para consumo humano. Cheire antes de comprar: se lembrar tinta ou óleo velho, está rançosa.",
+        "Além do assado de fim de ano, esta farofa vai bem sobre legumes no vapor, no feijão, na salada de folhas e por cima de sopa cremosa, no lugar da torradinha.",
+        "Uma porção de 3 a 4 colheres já basta. Se houver também arroz e batata na mesa, escolha um pouco de cada, porque são todos da mesma família de energia."
+      ]
+    }
+  ],
+  "ingredientes": [
+    {
+      "grupo": "Farofa",
+      "itens": [
+        "1 xícara de aveia em flocos grossos (cerca de 90 g)",
+        "3 colheres (sopa) de sementes de girassol cruas, sem casca e sem sal",
+        "1 cebola média bem picadinha",
+        "2 dentes de alho picados",
+        "2 colheres (sopa) de azeite, ou 1 de azeite e 1 de banha",
+        "Sal a gosto"
+      ]
+    },
+    {
+      "grupo": "Para finalizar",
+      "itens": [
+        "2 colheres (sopa) de salsinha ou cebolinha picada (opcional)"
+      ]
+    }
+  ],
+  "modo_preparo": [
+    {
+      "titulo": "Doure a cebola",
+      "texto": "Aqueça a gordura numa panela larga, em fogo médio. Refogue a cebola por **4 a 5 minutos**, até ficar bem dourada. É dela que vem o sabor."
+    },
+    {
+      "titulo": "Junte o alho",
+      "texto": "Acrescente o alho e mexa por **30 segundos**, só até perfumar."
+    },
+    {
+      "titulo": "Torre as sementes",
+      "texto": "Coloque as sementes de girassol e mexa por **1 minuto**, até começarem a estalar de leve."
+    },
+    {
+      "titulo": "Entre com a aveia",
+      "texto": "Baixe o fogo, junte a aveia e mexa **sem parar por 6 a 8 minutos**. Ela primeiro absorve a gordura e parece úmida; depois seca, doura e fica soltinha."
+    },
+    {
+      "titulo": "Tempere fora do fogo",
+      "texto": "Desligue, acerte o sal e passe logo para uma tigela, porque o calor da panela continua torrando. Misture o cheiro-verde na hora de servir."
+    }
+  ],
+  "dicas": [
+    "Panela larga e de fundo grosso doura por igual.",
+    "Ela fica mais crocante depois de esfriar uns 5 minutos.",
+    "Para uma farofa mais molhadinha, junte 1 ovo mexido ou meia cenoura ralada no fim.",
+    "Ainda sobrou aveia? Faça as [almôndegas com aveia ao molho de tomate](/receitas/almondegas-com-aveia-ao-molho-de-tomate/)."
+  ],
+  "substituicoes": [
+    "**Semente de girassol:** semente de abóbora, castanha picada ou gergelim.",
+    "**Aveia em flocos grossos:** os flocos finos servem, mas torram em 4 minutos e ficam menos crocantes.",
+    "**Metade tradicional:** misture meia xícara de aveia e meia de farinha de mandioca.",
+    "**Cebola:** alho-poró em fatias finas."
+  ],
+  "erros_comuns": [
+    "**Usar farelo ou farinha de aveia.** Vira uma pasta.",
+    "**Fogo alto.** Queima por fora e fica cru por dentro.",
+    "**Parar de mexer.** As sementes do fundo escurecem e amargam.",
+    "**Guardar quente no pote.** O vapor tira toda a crocância."
+  ],
+  "conservacao": [
+    "Fria e sem o cheiro-verde, dura até **5 dias** na geladeira, em pote bem fechado.",
+    "Para recuperar a crocância, volte à frigideira seca por 2 minutos em fogo baixo."
+  ],
+  "faq": [
+    {
+      "pergunta": "Farofa de aveia engorda?",
+      "resposta": "Ela é calórica, como toda farofa. Três ou quatro colheres dão sabor sem pesar."
+    },
+    {
+      "pergunta": "Aveia baixa o colesterol?",
+      "resposta": "Os estudos mostram uma queda modesta com 3 gramas de betaglucana por dia, o que pede umas 7 a 8 colheres de aveia. A porção de farofa dá parte disso."
+    },
+    {
+      "pergunta": "Preciso cozinhar a aveia antes?",
+      "resposta": "Não. Ela vai seca para a panela e torra na gordura."
+    },
+    {
+      "pergunta": "Quem é celíaco pode comer?",
+      "resposta": "Só com aveia certificada sem glúten e liberação do médico, porque algumas pessoas reagem mesmo assim."
+    },
+    {
+      "pergunta": "Posso fazer na véspera?",
+      "resposta": "Pode. Guarde sem o cheiro-verde e aqueça na frigideira antes de servir."
+    }
+  ],
+  "fontes": [
+    "Whitehead A, Beck EJ, Tosh S, Wolever TMS. Cholesterol-lowering effects of oat β-glucan: a meta-analysis of randomized controlled trials. *American Journal of Clinical Nutrition*, 2014.",
+    "Phillips KM, Ruggio DM, Ashraf-Khorassani M. Phytosterol composition of nuts and seeds commonly consumed in the United States. *Journal of Agricultural and Food Chemistry*, 2005."
+  ],
+  "video": {}
+}

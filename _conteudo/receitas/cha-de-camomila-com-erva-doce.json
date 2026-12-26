@@ -1,0 +1,155 @@
+{
+  "slug": "cha-de-camomila-com-erva-doce",
+  "data": "2027-01-03",
+  "hora": "17:00",
+  "titulo": "Chá de camomila com erva-doce: a ordem certa para não amargar",
+  "titulo_curto": "Chá de camomila com erva-doce",
+  "titulo_seo": "Chá de camomila com erva-doce: como fazer",
+  "descricao": "Chá de camomila com erva-doce feito na ordem certa, sem amargar, e o que os estudos mostram de verdade sobre sono, ansiedade e barriga estufada.",
+  "imagem": "/receitas/img/cha-de-camomila-com-erva-doce/capa.jpg",
+  "imagem_alt": "Xícara branca de chá dourado de camomila com flores secas no pires e na mesa",
+  "categoria": "chas-e-bebidas",
+  "ebook": "estomago",
+  "origem": {
+    "numero": 44
+  },
+  "emoji": "🍵",
+  "tags": [
+    "chá de camomila",
+    "chá de erva-doce",
+    "camomila com erva-doce",
+    "chá para depois do almoço",
+    "chá calmante",
+    "chá da vovó"
+  ],
+  "tempo_preparo_min": 2,
+  "tempo_cozimento_min": 10,
+  "rendimento": "1 xícara grande",
+  "dificuldade": "Fácil",
+  "introducao": [
+    "Toda casa de avó tinha um vidro de camomila e outro de erva-doce. Juntas, elas dão um chá dourado, cheiroso e naturalmente adocicado, daqueles que a gente toma devagar.",
+    "Só que elas pedem tempos diferentes. A **semente** é dura e precisa ferver um pouco; a **flor** é delicada e só deve ficar abafada. Ferver tudo junto é o que deixa o chá amargo.",
+    "Sirva depois do almoço ou no fim da tarde, sem açúcar."
+  ],
+  "secoes": [
+    {
+      "titulo": "O que a ciência diz",
+      "paragrafos": [
+        "**Camomila e sono.** Uma revisão de 2019 viu melhora na **qualidade do sono** com camomila, mas nenhum efeito claro na ansiedade do momento (Hieu e colaboradores, *Phytotherapy Research*). Outra, de 2024, também achou nota melhor no questionário de sono, com um porém: **não** aumentou as horas dormidas, e os resultados variavam muito de um estudo para outro (*Complementary Therapies in Medicine*).",
+        "Boa parte desses estudos usou **extrato em cápsula**, mais concentrado que o chá da xícara.",
+        "**Erva-doce e barriga estufada.** A Agência Europeia de Medicamentos reconhece o uso **tradicional** do funcho doce para cólicas leves, estufamento e gases. Tradicional quer dizer baseado em mais de 30 anos de uso; a própria agência diz que os estudos clínicos são poucos.",
+        "O e-book fala em refluxo. **Não encontramos estudo** mostrando que este chá segure o refluxo. Se a queimação aparece toda semana, é caso de médico, não de chá.",
+        "**Quem deve ter cuidado:** quem tem alergia a **margarida, crisântemo ou losna** pode reagir à camomila. Quem usa **varfarina** ou calmantes deve falar com o médico. A agência europeia não recomenda produtos de funcho doce para **grávidas, mulheres que amamentam e crianças menores de 4 anos**, por falta de estudos de segurança."
+      ]
+    },
+    {
+      "titulo": "Qual erva-doce é a sua?",
+      "paragrafos": [
+        "No Brasil, o nome erva-doce serve para duas plantas parecidas: o **anis** (*Pimpinella anisum*), de semente miúda, e o **funcho** (*Foeniculum vulgare*), de semente maior e esverdeada. As duas dão chá perfumado, com gosto semelhante.",
+        "A camomila veio da Europa e se deu bem no Sul do país, onde o Paraná é um grande produtor. Seu nome, em grego, lembra maçã do chão, por causa do cheirinho doce."
+      ]
+    },
+    {
+      "titulo": "Um ritual simples para o fim do dia",
+      "paragrafos": [
+        "Parte do bem que o chá faz está no **jeito de tomar**. Apagar a televisão, sentar, segurar a xícara quente e respirar o cheiro por alguns minutos já ajuda o corpo a entender que o dia está acabando.",
+        "Para o sono, vale mais o conjunto: jantar leve, luz baixa, celular longe da cama e horário parecido todos os dias. Evite café, chá-preto e chá-mate depois do meio da tarde, porque eles têm cafeína. A camomila e a erva-doce não têm.",
+        "**Quando procurar ajuda?** Se faz mais de três meses que você dorme mal várias noites por semana, ou se ronca alto e acorda cansado, converse com o médico. O mesmo vale para barriga estufada que não passa, perda de peso sem motivo, dificuldade para engolir ou sangue nas fezes. Nada disso deve ser resolvido só com chá."
+      ]
+    }
+  ],
+  "ingredientes": [
+    {
+      "grupo": "Chá",
+      "itens": [
+        "1 colher (sobremesa) de flores secas de camomila",
+        "1 colher (café) de sementes de erva-doce",
+        "350 ml de água filtrada"
+      ]
+    }
+  ],
+  "modo_preparo": [
+    {
+      "titulo": "Amasse as sementes",
+      "texto": "Aperte as sementes com as costas da colher, só para quebrar. Elas soltam mais perfume."
+    },
+    {
+      "titulo": "Ferva a erva-doce",
+      "texto": "Ponha a água e as sementes numa panelinha. Quando ferver, conte **2 minutos** em fogo baixo, com tampa."
+    },
+    {
+      "titulo": "Desligue e junte a camomila",
+      "texto": "**Apague o fogo** e só então ponha as flores. Mexa uma vez e tampe logo, para o aroma não fugir."
+    },
+    {
+      "titulo": "Espere abafado",
+      "texto": "Deixe **5 a 6 minutos**. Passou disso, começa a amargar."
+    },
+    {
+      "titulo": "Coe e beba morno",
+      "texto": "Coe numa peneira fina. Espere amornar: bebida muito quente machuca a boca e a garganta."
+    }
+  ],
+  "dicas": [
+    "Camomila boa tem flor inteira, amarelinha e com cheiro. Pó marrom no saquinho é sinal de erva velha.",
+    "Prove antes de adoçar. A erva-doce já dá a impressão de doce.",
+    "Quem acorda à noite para ir ao banheiro deve tomar mais cedo, umas 2 horas antes de deitar.",
+    "Para variar, experimente o [chá de gengibre com casca de maçã](/receitas/cha-de-gengibre-com-casca-de-maca/)."
+  ],
+  "substituicoes": [
+    "**Flores secas:** 2 sachês de camomila pura.",
+    "**Erva-doce:** 1 rodela fina do bulbo de funcho ou uma folha de capim-limão.",
+    "**Versão gelada:** faça com metade da água e complete com gelo.",
+    "**Para adoçar:** um pedacinho de maçã na fervura das sementes."
+  ],
+  "erros_comuns": [
+    "**Ferver a camomila.** É a causa número um do chá amargo.",
+    "**Deixar destampado.** O aroma vai embora com o vapor.",
+    "**Colocar flor demais.** Não fica mais forte, fica ruim.",
+    "**Tomar litros por dia.** Uma ou duas xícaras bastam."
+  ],
+  "conservacao": [
+    "Beba no dia. Coado, na geladeira, dura até **24 horas**.",
+    "Guarde as ervas secas em vidro fechado, longe da luz e do fogão, por até 6 meses."
+  ],
+  "faq": [
+    {
+      "pergunta": "Chá de camomila dá sono?",
+      "resposta": "Alguns estudos mostram sono de melhor qualidade, mas não mais horas de sono. O hábito de desacelerar também conta."
+    },
+    {
+      "pergunta": "Pode tomar todo dia?",
+      "resposta": "Para a maioria dos adultos saudáveis, uma ou duas xícaras por dia não costumam ser problema. Se você toma remédio de uso contínuo, pergunte ao médico."
+    },
+    {
+      "pergunta": "Grávida pode tomar?",
+      "resposta": "Só com liberação do médico, porque faltam estudos de segurança."
+    },
+    {
+      "pergunta": "Pode dar para o bebê?",
+      "resposta": "Não por conta própria. Bebês menores de 6 meses devem receber só leite, e a orientação é sempre do pediatra."
+    },
+    {
+      "pergunta": "Serve para refluxo?",
+      "resposta": "Não há estudo que mostre isso. Azia frequente precisa de consulta."
+    },
+    {
+      "pergunta": "Chá de camomila tem cafeína?",
+      "resposta": "Não. Nem a camomila nem a erva-doce têm cafeína."
+    },
+    {
+      "pergunta": "Posso usar sachê?",
+      "resposta": "Pode. Escolha os que trazem só camomila na lista de ingredientes e deixe abafar pelo mesmo tempo, com a xícara tampada."
+    },
+    {
+      "pergunta": "Quanto tempo antes de dormir devo tomar?",
+      "resposta": "De uma a duas horas antes, para dar tempo de ir ao banheiro e não acordar por causa disso."
+    }
+  ],
+  "fontes": [
+    "Hieu TH, Dibas M, Surya Dila KA e colaboradores. Therapeutic efficacy and safety of chamomile for state anxiety, generalized anxiety disorder, insomnia, and sleep quality. *Phytotherapy Research*, 2019.",
+    "Effects of chamomile (*Matricaria chamomilla* L.) on sleep: a systematic review and meta-analysis of clinical trials. *Complementary Therapies in Medicine*, 2024.",
+    "Agência Europeia de Medicamentos (EMA). Informações sobre o fruto do funcho doce, *Foeniculi dulcis fructus*."
+  ],
+  "video": {}
+}

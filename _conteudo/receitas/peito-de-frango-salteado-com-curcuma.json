@@ -1,0 +1,158 @@
+{
+  "slug": "peito-de-frango-salteado-com-curcuma",
+  "data": "2027-01-04",
+  "hora": "07:00",
+  "titulo": "Peito de frango salteado com cúrcuma e gengibre, macio e dourado",
+  "titulo_curto": "Frango salteado com cúrcuma",
+  "titulo_seo": "Frango com cúrcuma e gengibre, macio e rápido",
+  "descricao": "Iscas de peito de frango com cúrcuma e gengibre, prontas em 20 minutos e sem ressecar, e a diferença entre o tempero e a cápsula de cúrcuma.",
+  "imagem": "/receitas/img/peito-de-frango-salteado-com-curcuma/capa.jpg",
+  "imagem_alt": "Prato de iscas de peito de frango com molho amarelo de cúrcuma e cebolinha picada",
+  "categoria": "pratos-principais",
+  "ebook": "figado",
+  "origem": {
+    "numero": 19
+  },
+  "emoji": "🍗",
+  "tags": [
+    "frango com cúrcuma",
+    "frango com açafrão-da-terra",
+    "iscas de frango",
+    "frango com gengibre",
+    "peito de frango macio",
+    "jantar rápido"
+  ],
+  "tempo_preparo_min": 10,
+  "tempo_cozimento_min": 10,
+  "rendimento": "3 porções",
+  "dificuldade": "Fácil",
+  "introducao": [
+    "Peito de frango seco e sem gosto já estragou muito almoço. Aqui ele sai **dourado por fora e úmido por dentro**, em dez minutos de frigideira.",
+    "São três cuidados: cortar em iscas iguais, não encher a frigideira e, no fim, pingar um pouquinho de água. Ela solta o tempero do fundo e forma um molhinho amarelo que envolve a carne.",
+    "A cúrcuma, que muita gente chama de açafrão-da-terra, dá cor e um sabor terroso. O gengibre entra com o perfume."
+  ],
+  "secoes": [
+    {
+      "titulo": "O que a ciência diz",
+      "paragrafos": [
+        "A **curcumina** é a parte amarela da cúrcuma. Num ensaio da Tailândia, 206 pessoas com **má digestão** tomaram cápsulas de curcumina, omeprazol ou os dois. Depois de um mês, os três grupos tinham melhorado de forma **parecida** (Kongkam e colaboradores, *BMJ Evidence-Based Medicine*, 2023).",
+        "É um resultado interessante, com dois poréns: só **151 pessoas** foram até o fim, e eram **cápsulas todos os dias**. Uma colher de tempero dividida em três pratos não é a mesma coisa. Também não troque o seu remédio por cúrcuma.",
+        "**E o fígado?** Aqui o alerta é o contrário do que se lê por aí. Uma rede de hospitais dos Estados Unidos descreveu **dez casos de lesão no fígado** ligados a **suplementos** de cúrcuma; cinco pessoas foram internadas e uma morreu (Halegoua-DeMarzio e colaboradores, *American Journal of Medicine*, 2023). Três dos sete produtos analisados tinham também **pimenta-preta**, que aumenta a absorção.",
+        "Esses casos são raros e de suplementos, **não do tempero na comida**. Na panela, a cúrcuma é usada há séculos.",
+        "**Quem deve ter cuidado:** quem tem **pedra na vesícula**, doença do fígado ou toma anticoagulante deve falar com o médico antes de usar cúrcuma em cápsulas ou em grande quantidade."
+      ]
+    },
+    {
+      "titulo": "O amarelo de Goiás e de Minas",
+      "paragrafos": [
+        "A cúrcuma veio do sul da Ásia e se espalhou pelo Brasil com o nome de **açafrão-da-terra**. Em Goiás e em Minas ela é presença certa na galinhada, no arroz e no frango.",
+        "Não confunda com o açafrão verdadeiro, feito dos fios de uma flor e vendido em gramas, a preço de joia. São plantas sem parentesco."
+      ]
+    },
+    {
+      "titulo": "Três jeitos de servir",
+      "paragrafos": [
+        "**No almoço de todo dia:** com arroz, feijão e couve refogada. O molhinho amarelo se mistura ao arroz e dispensa outro tempero.",
+        "**No jantar leve:** sobre um purê de abóbora ou com legumes no vapor. Uma porção de 130 gramas de carne crua por pessoa é suficiente.",
+        "**Na marmita:** deixe esfriar um pouco antes de fechar, leve à geladeira e aqueça só na hora de comer. Junte um legume mais úmido, como abobrinha, para a carne não ressecar.",
+        "Na compra, o peito inteiro costuma sair mais barato que o já cortado, e você controla o tamanho das iscas. Leve ao congelador por 20 minutos antes de fatiar: a carne firma e a faca desliza. Lembre de lavar com água e sabão a faca, a tábua e as mãos antes de mexer em outros alimentos."
+      ]
+    }
+  ],
+  "ingredientes": [
+    {
+      "grupo": "Frango",
+      "itens": [
+        "400 g de peito de frango em iscas de um dedo de largura",
+        "1 colher (chá) cheia de cúrcuma em pó",
+        "1 colher (chá) de gengibre fresco ralado",
+        "1 dente de alho picado",
+        "1 colher (sopa) de azeite extravirgem",
+        "Sal a gosto e 1 pitada de pimenta-do-reino",
+        "2 a 3 colheres (sopa) de água"
+      ]
+    },
+    {
+      "grupo": "Para servir (opcional)",
+      "itens": [
+        "Gotas de limão",
+        "Cheiro-verde picado"
+      ]
+    }
+  ],
+  "modo_preparo": [
+    {
+      "titulo": "Corte e seque",
+      "texto": "Corte o peito **atravessando as fibras**, em iscas do mesmo tamanho. Seque com papel-toalha, para dourar em vez de cozinhar."
+    },
+    {
+      "titulo": "Tempere",
+      "texto": "Misture a carne com a cúrcuma, o gengibre, o alho, o sal e a pimenta. Deixe **10 minutos** na geladeira."
+    },
+    {
+      "titulo": "Aqueça bem a frigideira",
+      "texto": "Leve a frigideira ao fogo médio-alto por 2 minutos e só então ponha o azeite."
+    },
+    {
+      "titulo": "Doure em duas levas",
+      "texto": "Espalhe metade das iscas **sem amontoar**. Deixe 2 minutos quietas, vire e dê mais **2 a 3 minutos**. Repita com o resto."
+    },
+    {
+      "titulo": "Faça o molhinho",
+      "texto": "Volte todo o frango, pingue a água e raspe o fundo por **1 minuto**, até formar um molho amarelo."
+    },
+    {
+      "titulo": "Confira e sirva",
+      "texto": "Corte a isca mais grossa: a carne deve estar branca por inteiro, sem rosado. Finalize com limão e cheiro-verde."
+    }
+  ],
+  "dicas": [
+    "Cúrcuma mancha pano, tábua e unha. Use uma colher para misturar.",
+    "Escolha cúrcuma de cor viva e cheiro forte. Pó pálido já perdeu o sabor.",
+    "Dá para pôr legumes: cenoura e vagem em tirinhas entram antes do frango.",
+    "Sobrou cúrcuma? Ela também vai bem nos [ovos mexidos na manteiga](/receitas/ovos-caipiras-mexidos-na-manteiga-com-curcuma/)."
+  ],
+  "substituicoes": [
+    "**Peito:** sobrecoxa sem osso, ainda mais suculenta, com 3 minutos a mais.",
+    "**Gengibre fresco:** meia colher (café) do seco.",
+    "**Cúrcuma:** colorau, que muda o sabor e mantém a cor.",
+    "**Sem carne:** tofu firme ou grão-de-bico cozido, bem secos."
+  ],
+  "erros_comuns": [
+    "**Frigideira fria ou cheia.** A carne solta água e fica cinzenta.",
+    "**Mexer o tempo todo.** Não dá tempo de dourar.",
+    "**Cozinhar demais.** São poucos minutos; iscas finas passam do ponto num instante.",
+    "**Exagerar na cúrcuma.** Fica com gosto de terra e amarga."
+  ],
+  "conservacao": [
+    "Na geladeira, em pote fechado, dura até **3 dias**. Reaqueça com um pingo de água e tampa.",
+    "Também pode ser congelado por 2 meses. A sobra fria vira recheio de sanduíche ou de salada."
+  ],
+  "faq": [
+    {
+      "pergunta": "Cúrcuma e açafrão são a mesma coisa?",
+      "resposta": "Não. Cúrcuma é o açafrão-da-terra, uma raiz. O açafrão verdadeiro vem de uma flor e é muito mais caro."
+    },
+    {
+      "pergunta": "Preciso pôr pimenta-do-reino?",
+      "resposta": "Só pelo sabor. Ela aumenta a absorção da curcumina, mas em comida a quantidade é pequena."
+    },
+    {
+      "pergunta": "Cúrcuma faz mal ao fígado?",
+      "resposta": "Como tempero, não há motivo para preocupação na maioria das pessoas. Os casos descritos envolveram suplementos."
+    },
+    {
+      "pergunta": "Como deixar o peito de frango macio?",
+      "resposta": "Corte contra as fibras, use fogo alto por pouco tempo e termine com um pouco de água."
+    },
+    {
+      "pergunta": "Posso deixar temperado de um dia para o outro?",
+      "resposta": "Pode, na geladeira e em pote fechado. Só ponha limão na hora de servir."
+    }
+  ],
+  "fontes": [
+    "Kongkam P, Khongkha W, Lopimpisuth C e colaboradores. Curcumin and proton pump inhibitors for functional dyspepsia: a randomised, double blind controlled trial. *BMJ Evidence-Based Medicine*, 2023.",
+    "Halegoua-DeMarzio D, Navarro V, Ahmad J e colaboradores. Liver injury associated with turmeric, a growing problem: ten cases from the Drug-Induced Liver Injury Network. *American Journal of Medicine*, 2023."
+  ],
+  "video": {}
+}

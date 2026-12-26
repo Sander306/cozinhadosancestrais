@@ -48,4 +48,4 @@ Nos textos vale `**negrito**`, `*itálico*` e `[texto](/link-interno/)`.
 - Campo extra obrigatório: `"origem": {"numero": 43}` (número da receita no e-book) e `ebook` com a chave do livro.
 - O site mostra no topo "📖 Receita nº 43 do e-book …" e, no fim, o gancho "Esta é a receita nº 43 … Lá estão outras 49".
 - Seção obrigatória em `secoes`: **"O que a ciência diz"**, com estudos reais citados em `fontes` (mínimo 2).
-- 1 receita por dia, às 7h. A pauta (`pauta.json`) tem as 75 liberadas, 15 por e-book.
+- 2 receitas por dia, às 7h e às 17h (desde 30/12/2026). A pauta (`pauta.json`) tem as 75 liberadas, 15 por e-book.

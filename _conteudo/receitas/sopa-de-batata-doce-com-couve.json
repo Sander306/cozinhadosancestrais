@@ -1,0 +1,150 @@
+{
+  "slug": "sopa-de-batata-doce-com-couve",
+  "data": "2027-01-02",
+  "hora": "07:00",
+  "titulo": "Sopa de batata-doce com couve, cremosa e sem creme de leite",
+  "titulo_curto": "Sopa de batata-doce com couve",
+  "titulo_seo": "Sopa de batata-doce com couve, bem cremosa",
+  "descricao": "Sopa cremosa de batata-doce com couve em tirinhas, sem creme de leite, pronta em 35 minutos, e a diferença entre a batata-doce branca e a laranja.",
+  "imagem": "/receitas/img/sopa-de-batata-doce-com-couve/capa.jpg",
+  "imagem_alt": "Tigela de sopa cremosa alaranjada de batata-doce com tirinhas de couve por cima",
+  "categoria": "sopas-e-caldos",
+  "ebook": "estomago",
+  "origem": {
+    "numero": 6
+  },
+  "emoji": "🍠",
+  "tags": [
+    "sopa de batata-doce",
+    "sopa de batata-doce com couve",
+    "sopa cremosa sem leite",
+    "batata-doce laranja",
+    "sopa leve",
+    "receita com batata-doce"
+  ],
+  "tempo_preparo_min": 10,
+  "tempo_cozimento_min": 25,
+  "rendimento": "3 porções",
+  "dificuldade": "Fácil",
+  "introducao": [
+    "Esta sopa engrossa sozinha. A batata-doce cozida no caldo com alho desmancha no garfo e deixa tudo **cremoso, sem creme de leite, sem farinha e sem liquidificador**.",
+    "A couve entra no último instante, só no calor da panela. Fica verde, macia e com um leve amargor que equilibra o doce da raiz.",
+    "É jantar de dia frio ou de dia cansado, com cinco ingredientes e menos de 40 minutos."
+  ],
+  "secoes": [
+    {
+      "titulo": "O que a ciência diz",
+      "paragrafos": [
+        "Existem batatas-doces de várias cores, e a cor diz muito. A de polpa **laranja** é rica em **betacaroteno**, que o corpo transforma em vitamina A. A de polpa **branca ou creme**, a mais comum nas feiras brasileiras, tem muito pouco.",
+        "Um estudo na África do Sul mostrou isso na prática. Crianças de 5 a 10 anos comeram, por 53 dias de aula, **125 gramas** de batata-doce cozida e amassada. O grupo da laranja melhorou as reservas de vitamina A mais do que o grupo da branca (van Jaarsveld e colaboradores, *American Journal of Clinical Nutrition*, 2005). Foi com crianças, numa região onde essa vitamina costuma faltar.",
+        "**Amassar e pôr azeite também conta.** Num estudo com cenoura, o betacaroteno do legume cozido e amassado, com óleo, foi mais bem absorvido que o do cru: cerca de 65% contra 41% (Livny e colaboradores, *European Journal of Nutrition*, 2003).",
+        "Já a ideia de que esta sopa acalma o estômago ou resolve o intestino **não foi testada em estudos**, até onde achamos. Ela é macia, tem fibra e pouca gordura, e muita gente se sente bem com isso.",
+        "**Quem deve ter cuidado:** quem toma varfarina deve comer couve em quantidade parecida toda semana, por causa da vitamina K. Quem tem diabetes deve contar a batata-doce como carboidrato. Quem tem gases com couve pode começar com meia folha."
+      ]
+    },
+    {
+      "titulo": "Batata-doce, raiz de quintal",
+      "paragrafos": [
+        "A batata-doce é originária das Américas e já alimentava povos indígenas antes da colonização. Resiste bem à seca e cresce em quase qualquer canto, por isso nunca saiu dos quintais do interior.",
+        "Assada na brasa da fogueira junina, cozida no café da manhã nordestino ou em doce de colher, ela aparece no Brasil inteiro. A sopa é o jeito mais simples de usar aquela que sobrou da feira."
+      ]
+    },
+    {
+      "titulo": "Como escolher e variar",
+      "paragrafos": [
+        "Escolha batatas-doces firmes, sem furos nem brotos, de tamanho médio. Se houver uma parte com cheiro forte ou gosto amargo, descarte a batata inteira, porque é sinal de ataque de praga. Guarde fora da geladeira, em lugar fresco e escuro: no frio, o miolo endurece.",
+        "A couve-manteiga nova, de folha pequena, é mais macia e menos amarga. Para cortar fininho, empilhe as folhas, enrole como um charuto e fatie. Assim ela se mistura à sopa e fica fácil de mastigar.",
+        "Como prato único, esta sopa pede uma **proteína**, já que é quase toda de legumes. Uma concha de frango desfiado, feijão-branco cozido ou um ovo picado resolve. Com isso, uma tigela de uns 300 ml sustenta bem o jantar.",
+        "Dá para mudar o sabor sem mudar o trabalho: uma lasca de gengibre na fervura, um pouco de noz-moscada no fim ou cebolinha por cima. Só não ponha tudo junto, para a batata-doce continuar aparecendo."
+      ]
+    }
+  ],
+  "ingredientes": [
+    {
+      "grupo": "Sopa",
+      "itens": [
+        "2 batatas-doces médias (cerca de 400 g), descascadas e em rodelas finas",
+        "3 folhas de couve, sem o talo grosso, em tirinhas",
+        "2 dentes de alho amassados",
+        "700 ml de água",
+        "1 colher (sopa) de azeite extravirgem",
+        "Sal a gosto"
+      ]
+    }
+  ],
+  "modo_preparo": [
+    {
+      "titulo": "Cozinhe a batata-doce",
+      "texto": "Ponha na panela as rodelas, o alho, a água e uma pitada de sal. Ferva, baixe o fogo e cozinhe com a tampa entreaberta por **15 a 20 minutos**, até desmanchar no garfo."
+    },
+    {
+      "titulo": "Amasse no próprio caldo",
+      "texto": "Desligue e amasse com um garfo grosso ou amassador, **dentro da panela**. Deixe alguns pedacinhos, se gostar de textura."
+    },
+    {
+      "titulo": "Acerte a cremosidade",
+      "texto": "Volte ao fogo baixo. Se estiver grossa, junte água quente aos poucos; se estiver rala, cozinhe destampada por mais 3 minutos."
+    },
+    {
+      "titulo": "Junte a couve",
+      "texto": "Acrescente a couve em tirinhas, mexa por **2 minutos** e desligue. O calor da sopa termina de amaciar."
+    },
+    {
+      "titulo": "Finalize com azeite",
+      "texto": "Prove o sal, distribua nas tigelas e regue cada uma com um fio de **azeite cru**."
+    }
+  ],
+  "dicas": [
+    "Rodelas finas cozinham quase na metade do tempo dos cubos grandes.",
+    "Descasque a batata-doce dentro da água ou use logo, porque ela escurece em contato com o ar.",
+    "Para virar refeição completa, junte frango desfiado ou um ovo cozido picado.",
+    "Para outra sopa de raiz, veja a [sopa de inhame com gengibre](/receitas/sopa-de-inhame-com-gengibre/)."
+  ],
+  "substituicoes": [
+    "**Batata-doce:** abóbora, mandioquinha ou inhame.",
+    "**Couve:** espinafre, folhas de beterraba ou agrião.",
+    "**Água:** caldo caseiro de legumes ou de frango, coado.",
+    "**Azeite:** manteiga, meia colher por tigela."
+  ],
+  "erros_comuns": [
+    "**Ferver a couve junto desde o início.** Ela escurece e fica com cheiro forte.",
+    "**Pôr água demais.** Comece com 700 ml e complete depois.",
+    "**Bater por muito tempo no liquidificador.** O amido deixa a sopa puxenta.",
+    "**Esquecer o sal.** A batata-doce é doce e precisa dele para equilibrar."
+  ],
+  "conservacao": [
+    "Dura até **3 dias** na geladeira. Ela engrossa quando esfria; acrescente água ao aquecer.",
+    "Congela bem por 2 meses, de preferência **sem a couve**, que entra fresca na hora."
+  ],
+  "faq": [
+    {
+      "pergunta": "Qual batata-doce usar na sopa?",
+      "resposta": "Qualquer uma. A de polpa laranja dá mais cor e tem muito mais betacaroteno; a branca fica mais neutra."
+    },
+    {
+      "pergunta": "Batata-doce branca tem vitamina A?",
+      "resposta": "Quase nada. Quem fornece é a laranja, também chamada de biofortificada em algumas feiras."
+    },
+    {
+      "pergunta": "Posso usar panela de pressão?",
+      "resposta": "Pode: 5 minutos depois de pegar pressão, com menos água, cerca de 500 ml."
+    },
+    {
+      "pergunta": "A sopa serve para quem tem azia?",
+      "resposta": "Ela tem pouca gordura e não leva tomate nem pimenta, que incomodam algumas pessoas. Se a azia for frequente, procure o médico."
+    },
+    {
+      "pergunta": "Preciso tirar a casca?",
+      "resposta": "Não é obrigatório. Bem lavada, a casca pode ir, mas a sopa fica menos lisa."
+    },
+    {
+      "pergunta": "Posso fazer com batata-doce roxa?",
+      "resposta": "Pode. A cor fica bem diferente, entre o lilás e o azulado, e o sabor é parecido."
+    }
+  ],
+  "fontes": [
+    "van Jaarsveld PJ, Faber M, Tanumihardjo SA e colaboradores. β-Carotene–rich orange-fleshed sweet potato improves the vitamin A status of primary school children. *American Journal of Clinical Nutrition*, 2005.",
+    "Livny O, Reifen R, Levy I e colaboradores. Beta-carotene bioavailability from differently processed carrot meals in human ileostomy volunteers. *European Journal of Nutrition*, 2003."
+  ],
+  "video": {}
+}

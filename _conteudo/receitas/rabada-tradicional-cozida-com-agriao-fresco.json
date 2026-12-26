@@ -1,0 +1,161 @@
+{
+  "slug": "rabada-tradicional-cozida-com-agriao-fresco",
+  "data": "2027-01-03",
+  "hora": "07:00",
+  "titulo": "Rabada com agrião na panela de pressão, macia e sem excesso de gordura",
+  "titulo_curto": "Rabada com agrião",
+  "titulo_seo": "Rabada com agrião na pressão, macia e menos gordurosa",
+  "descricao": "Rabada com agrião na panela de pressão, soltando do osso, com o truque para tirar a gordura, e o que os estudos dizem sobre colágeno e juntas.",
+  "imagem": "/receitas/img/rabada-tradicional-cozida-com-agriao-fresco/capa.jpg",
+  "imagem_alt": "Rabada em molho escuro e brilhante com folhas de agrião fresco em panela de barro",
+  "categoria": "pratos-principais",
+  "ebook": "vitalidade",
+  "origem": {
+    "numero": 11
+  },
+  "emoji": "🍲",
+  "tags": [
+    "rabada com agrião",
+    "rabada na panela de pressão",
+    "rabada macia",
+    "comida de domingo",
+    "como tirar gordura da rabada",
+    "colágeno"
+  ],
+  "tempo_preparo_min": 20,
+  "tempo_cozimento_min": 75,
+  "rendimento": "4 porções",
+  "dificuldade": "Média",
+  "introducao": [
+    "Rabada é almoço de domingo que começa na véspera. Carne que solta do osso, molho escuro e brilhante, e o **agrião** entrando no fim, só para murchar no vapor.",
+    "A fama de pesada vem da gordura. Aqui você resolve com um truque antigo: cozinhar um dia antes, gelar e **tirar a camada branca com a colher**. O sabor fica, o excesso vai embora.",
+    "Se preferir fazer tudo no dia, também dá certo. Explicamos os dois jeitos."
+  ],
+  "secoes": [
+    {
+      "titulo": "O que a ciência diz",
+      "paragrafos": [
+        "O rabo do boi tem muita cartilagem e tendão, ricos em **colágeno**. No cozimento longo, ele vira **gelatina**, e é por isso que o molho gruda nos lábios.",
+        "**Isso ajuda as juntas?** Aqui é preciso separar as coisas. Uma análise de **quatro ensaios clínicos, com 507 pessoas**, viu menos dor no joelho com artrose em quem tomou **peptídeos de colágeno** (*Journal of Orthopaedic Surgery and Research*, 2023). Mas é suplemento em pó, em dose certa, e os autores avisam que todos os estudos tinham **alto risco de erro**.",
+        "Com caldo de osso é diferente. Pesquisadores mediram caldos variados e concluíram que eles **não garantem** quantidade confiável desses aminoácidos: muda demais de uma receita para outra (Alcock e colaboradores, *International Journal of Sport Nutrition and Exercise Metabolism*, 2019). E não achamos nenhum estudo com rabada.",
+        "Coma porque é gostosa e tem proteína e ferro, não como tratamento para dor.",
+        "**Quem deve ter cuidado:** a rabada tem bastante **gordura saturada**. O Fundo Mundial de Pesquisa em Câncer sugere no máximo **350 a 500 gramas de carne vermelha cozida por semana**, somando tudo. Quem tem **gota** ou ácido úrico alto deve evitar o caldo, que concentra purinas. Quem toma varfarina deve manter estável a quantidade de folhas verdes."
+      ]
+    },
+    {
+      "titulo": "De carne barata a prato de festa",
+      "paragrafos": [
+        "O rabo sempre foi um corte barato, daqueles que pedem tempo e lenha. Cozinhas do mundo todo têm sua versão, da *coda alla vaccinara* de Roma ao *rabo de toro* da Espanha.",
+        "No Brasil, ele encontrou o agrião, a polenta e a batata, e virou prato de domingo em bares e casas de família, principalmente no Rio de Janeiro e em São Paulo. O picante da folha corta a sensação de gordura na boca."
+      ]
+    },
+    {
+      "titulo": "Planejando o almoço de domingo",
+      "paragrafos": [
+        "No **sábado à tarde**, limpe, doure e cozinhe a carne. Passe para potes rasos e leve à geladeira. No **domingo**, retire a gordura endurecida, aqueça o molho em fogo baixo e junte o agrião só quando todos estiverem à mesa.",
+        "Conte com bastante osso: de um quilo de rabada sai menos da metade em carne. Para quatro pessoas é uma boa medida, desde que haja polenta, arroz ou batata para aproveitar o molho.",
+        "O que sobrar pode ser desfiado e virar recheio de escondidinho, molho de macarrão ou caldo para dia frio."
+      ]
+    }
+  ],
+  "ingredientes": [
+    {
+      "grupo": "Rabada",
+      "itens": [
+        "800 g a 1 kg de rabada em pedaços, com a gordura aparente retirada",
+        "1 cebola grande picada",
+        "4 dentes de alho amassados",
+        "2 colheres (sopa) de vinagre de maçã",
+        "1 folha de louro (opcional)",
+        "Cerca de 1 litro de água quente",
+        "Sal e pimenta-do-reino a gosto"
+      ]
+    },
+    {
+      "grupo": "Para finalizar",
+      "itens": [
+        "1 maço de agrião fresco, bem lavado e higienizado"
+      ]
+    }
+  ],
+  "modo_preparo": [
+    {
+      "titulo": "Limpe a carne",
+      "texto": "Corte com a faca toda a gordura branca que estiver por fora. Seque os pedaços com papel-toalha e tempere com sal, pimenta e o vinagre."
+    },
+    {
+      "titulo": "Doure sem óleo",
+      "texto": "Aqueça a panela de pressão e doure a rabada por **8 a 10 minutos**, em duas levas. Ela solta a própria gordura; escorra o excesso."
+    },
+    {
+      "titulo": "Refogue os temperos",
+      "texto": "Junte a cebola e o alho e mexa por 3 minutos, raspando o fundo da panela."
+    },
+    {
+      "titulo": "Cozinhe na pressão",
+      "texto": "Cubra com água quente, sem passar de **dois terços** da panela, junte o louro e feche. Conte **50 minutos** depois de pegar pressão. Espere a pressão **sair sozinha** antes de abrir. Se a carne não soltar do osso, dê mais 10 a 15 minutos."
+    },
+    {
+      "titulo": "Tire a gordura",
+      "texto": "No dia: deixe descansar 10 minutos e retire com uma concha a gordura que sobe. Na véspera: leve à geladeira por uma noite e tire com a colher a **camada branca endurecida**."
+    },
+    {
+      "titulo": "Apure o molho",
+      "texto": "Ferva destampado por 10 minutos, até engrossar. Acerte o sal."
+    },
+    {
+      "titulo": "Junte o agrião",
+      "texto": "Desligue o fogo, cubra com o agrião, tampe e espere **3 minutos**. Sirva em seguida."
+    }
+  ],
+  "dicas": [
+    "Peça no açougue pedaços do meio do rabo, que têm mais carne.",
+    "Higienize o agrião em água com hipoclorito próprio para alimentos, por 15 minutos, e enxágue. Não use agrião colhido na beira de córregos.",
+    "Mantenha a válvula da panela limpa e nunca force a tampa.",
+    "Gosta de panelada? Veja o [caldo de mocotó com cúrcuma](/receitas/caldo-tradicional-de-mocoto-com-curcuma/)."
+  ],
+  "substituicoes": [
+    "**Agrião:** rúcula, folhas de mostarda ou couve em tiras.",
+    "**Vinagre:** meio copo de vinho tinto seco.",
+    "**Rabada:** músculo com osso, com menos gordura e 40 minutos de pressão.",
+    "**Panela comum:** funciona, com 3 horas de fogo baixo e água quente reposta."
+  ],
+  "erros_comuns": [
+    "**Pular a etapa de dourar.** O molho fica pálido e sem graça.",
+    "**Ferver o agrião.** Ele escurece e perde o picante.",
+    "**Abrir a panela com pressão.** É perigoso; tenha paciência.",
+    "**Servir sem tirar a gordura.** É o que deixa o prato pesado."
+  ],
+  "conservacao": [
+    "Dura **3 dias** na geladeira, sem o agrião. No dia seguinte costuma estar ainda melhor.",
+    "Congele por até 3 meses, com o molho. Não deixe a panela esfriando fora da geladeira por mais de 2 horas; divida em potes rasos."
+  ],
+  "faq": [
+    {
+      "pergunta": "Quanto tempo a rabada fica na pressão?",
+      "resposta": "Cerca de 50 minutos depois de pegar pressão. Pedaços grandes podem pedir mais 15."
+    },
+    {
+      "pergunta": "Como tirar a gordura da rabada?",
+      "resposta": "Limpe por fora antes, e depois de cozida leve à geladeira. A gordura endurece por cima e sai com a colher."
+    },
+    {
+      "pergunta": "Rabada é boa para as juntas?",
+      "resposta": "Não há estudo que mostre isso. Os resultados com colágeno são de suplementos, e ainda são fracos."
+    },
+    {
+      "pergunta": "Quem tem gota pode comer?",
+      "resposta": "É melhor evitar, principalmente o caldo. Converse com o médico."
+    },
+    {
+      "pergunta": "O que servir junto?",
+      "resposta": "Polenta mole, arroz branco ou batata cozida, e uma salada bem ácida."
+    }
+  ],
+  "fontes": [
+    "Alcock RD, Shaw GC, Burke LM. Bone broth unlikely to provide reliable concentrations of collagen precursors compared with supplemental sources of collagen used in collagen research. *International Journal of Sport Nutrition and Exercise Metabolism*, 2019.",
+    "Analgesic efficacy of collagen peptide in knee osteoarthritis: a meta-analysis of randomized controlled trials. *Journal of Orthopaedic Surgery and Research*, 2023.",
+    "World Cancer Research Fund e American Institute for Cancer Research. Recomendações sobre carne vermelha e processada, 2018."
+  ],
+  "video": {}
+}

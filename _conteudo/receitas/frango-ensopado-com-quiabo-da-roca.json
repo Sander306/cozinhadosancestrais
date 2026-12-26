@@ -1,0 +1,158 @@
+{
+  "slug": "frango-ensopado-com-quiabo-da-roca",
+  "data": "2026-12-30",
+  "hora": "07:00",
+  "titulo": "Frango ensopado com quiabo sem baba, do jeito da roça",
+  "titulo_curto": "Frango ensopado com quiabo",
+  "titulo_seo": "Frango com quiabo sem baba: receita da roça",
+  "descricao": "Frango com quiabo sem baba, ensopado na panela com alho e cebola, pronto em 1 hora, e o que os estudos já mostraram sobre o quiabo e o colesterol.",
+  "imagem": "/receitas/img/frango-ensopado-com-quiabo-da-roca/capa.jpg",
+  "imagem_alt": "Panela de barro com frango ensopado e quiabos verdes inteiros em caldo dourado",
+  "categoria": "pratos-principais",
+  "ebook": "coracao",
+  "origem": {
+    "numero": 13
+  },
+  "emoji": "🍗",
+  "tags": [
+    "frango com quiabo",
+    "quiabo sem baba",
+    "frango ensopado",
+    "comida mineira",
+    "frango com quiabo da roça",
+    "receita com quiabo"
+  ],
+  "tempo_preparo_min": 15,
+  "tempo_cozimento_min": 45,
+  "rendimento": "4 porções",
+  "dificuldade": "Fácil",
+  "introducao": [
+    "Frango com quiabo é comida de domingo na roça: panela no fogo desde cedo, caldo grosso e um angu esperando ao lado. O medo de muita gente é a **baba**, e é ela que faz tanta família desistir do quiabo.",
+    "O segredo é simples. O quiabo vai **inteiro e bem seco** para uma frigideira separada, com um pouco de vinagre, e só encontra o frango no fim. Assim fica verde, firme e sem melar o caldo.",
+    "A receita usa frango com osso, que dá mais sabor, e coisas que todo mundo tem em casa. Em cerca de uma hora está na mesa."
+  ],
+  "secoes": [
+    {
+      "titulo": "O que a ciência diz",
+      "paragrafos": [
+        "O quiabo tem bastante **fibra viscosa**, a mesma que forma a baba. No intestino, esse tipo de fibra vira um gel e pode dificultar a absorção de parte da gordura e do açúcar da refeição.",
+        "Uma revisão publicada em 2024 juntou **nove ensaios clínicos** com adultos. Quem consumiu quiabo teve, em média, queda de cerca de **14 mg/dL no colesterol total** e também redução da glicose em jejum (Bahari e colaboradores, *Frontiers in Nutrition*, 2024). Outra revisão, de 2025, chegou a conclusões parecidas (Jafari e colaboradores, *Nutrition Research Reviews*).",
+        "**Agora, o limite.** Os estudos eram pequenos, diferentes entre si, e muitos usaram **quiabo em pó ou em cápsulas**, todos os dias, por semanas. Ninguém testou um prato de frango com quiabo no domingo. E os próprios autores dizem que ainda não se sabe a melhor quantidade.",
+        "O que dá para dizer com tranquilidade é que o quiabo é um legume rico em fibras e que ele entra muito bem numa alimentação variada. Ele não ocupa o lugar do remédio do colesterol nem do diabetes.",
+        "**Quem deve ter cuidado:** quem usa remédio para diabetes e quer comer quiabo todo dia, em grande quantidade, deve avisar o médico, porque a glicose pode baixar mais. Quem toma varfarina deve manter parecida a quantidade de verduras da semana."
+      ]
+    },
+    {
+      "titulo": "Do outro lado do oceano para a panela mineira",
+      "paragrafos": [
+        "A procedência mais aceita do quiabo é a **África**, e ele chegou ao Brasil no período colonial, com os africanos escravizados. Aqui entrou no caruru da Bahia e no frango com quiabo de Minas Gerais, dois pratos que atravessaram gerações.",
+        "Em Minas, o par mais comum é o **angu**, feito só de fubá e água, sem sal, para segurar o caldo temperado. Quem não tem fubá serve com arroz branco."
+      ]
+    },
+    {
+      "titulo": "Como montar o almoço",
+      "paragrafos": [
+        "Para quatro pessoas, conte um a dois pedaços de frango por prato, uma concha de caldo e uns seis quiabos. O **angu** é fácil: dissolva 1 xícara de fubá em 1 litro de água fria, leve ao fogo e mexa por 20 a 30 minutos, até soltar do fundo.",
+        "Uma salada de folhas ou um tomate com cebola completa a refeição. Quem cuida da pressão pode deixar o angu sem sal, como manda a tradição, porque o caldo já tempera tudo."
+      ]
+    }
+  ],
+  "ingredientes": [
+    {
+      "grupo": "Frango",
+      "itens": [
+        "600 g de frango com osso em pedaços (coxa e sobrecoxa ficam mais macias)",
+        "4 dentes de alho picados",
+        "1 cebola média picada",
+        "1 colher (sopa) de óleo ou azeite",
+        "Cerca de 600 ml de água quente",
+        "Sal e pimenta-do-reino a gosto",
+        "Cheiro-verde picado para finalizar (opcional)"
+      ]
+    },
+    {
+      "grupo": "Quiabo",
+      "itens": [
+        "300 g de quiabos pequenos e firmes",
+        "1 colher (sopa) de vinagre de maçã",
+        "1 colher (chá) de óleo ou azeite"
+      ]
+    }
+  ],
+  "modo_preparo": [
+    {
+      "titulo": "Lave e seque o quiabo",
+      "texto": "Lave os quiabos **inteiros**, antes de cortar qualquer ponta, e seque um por um com um pano limpo. Água é o que solta a baba. Apare só a pontinha do cabo, sem abrir o quiabo."
+    },
+    {
+      "titulo": "Doure o frango",
+      "texto": "Tempere o frango com sal e pimenta. Aqueça o óleo numa panela larga e doure os pedaços por uns **8 minutos**, virando. Não tenha pressa: o fundo dourado é que dá cor ao caldo."
+    },
+    {
+      "titulo": "Refogue e cubra",
+      "texto": "Junte a cebola e o alho e mexa por 2 minutos, raspando o fundo. Cubra com a **água quente**, tampe e cozinhe em fogo baixo por **25 a 30 minutos**, até a carne ficar macia."
+    },
+    {
+      "titulo": "Prepare o quiabo à parte",
+      "texto": "Enquanto isso, aqueça uma frigideira com o óleo. Coloque os quiabos inteiros e o vinagre e refogue em fogo médio por **6 a 8 minutos**, mexendo pouco, até a baba secar e eles ficarem com manchinhas douradas."
+    },
+    {
+      "titulo": "Junte no final",
+      "texto": "Passe os quiabos para a panela do frango e cozinhe destampado por mais **8 minutos**. O frango está pronto quando solta do osso e não há nenhuma parte rosada."
+    },
+    {
+      "titulo": "Descanse e sirva",
+      "texto": "Desligue, acerte o sal, espalhe o cheiro-verde e espere 5 minutos. Sirva com angu ou arroz."
+    }
+  ],
+  "dicas": [
+    "Escolha quiabos pequenos. Quebre a pontinha: se estalar, está novo; se dobrar, está fibroso.",
+    "Não lave o frango cru na pia. A água espalha bactérias, e o cozimento já dá conta delas.",
+    "Quer o caldo mais grosso? Deixe a panela destampada nos últimos 10 minutos.",
+    "Gosta de panela com caldo? Veja também a [canja dourada de galinha caipira](/receitas/canja-dourada-de-galinha-caipira-com-alho/)."
+  ],
+  "substituicoes": [
+    "**Vinagre de maçã:** use vinagre branco ou suco de limão.",
+    "**Frango com osso:** peito em cubos funciona, mas cozinha em 15 minutos e o caldo fica mais leve.",
+    "**Frango caipira:** precisa de mais tempo, de 1 hora a 1 hora e meia, com mais água.",
+    "**Quiabo congelado:** vá direto do congelador para a frigideira bem quente, sem descongelar."
+  ],
+  "erros_comuns": [
+    "**Cortar o quiabo e depois lavar.** É o caminho mais curto para a baba.",
+    "**Encher demais a frigideira.** O quiabo cozinha no vapor e mela. Faça em duas vezes.",
+    "**Pôr o quiabo cedo.** Ele desmancha e escurece o caldo.",
+    "**Usar água fria.** Ela endurece a carne e atrasa o cozimento."
+  ],
+  "conservacao": [
+    "Na geladeira, em pote fechado, dura até **3 dias**. Reaqueça só o que for comer, até ferver.",
+    "O frango com o caldo pode ser congelado por até 2 meses. O quiabo amolece no congelador, então é melhor fazer na hora."
+  ],
+  "faq": [
+    {
+      "pergunta": "Como tirar a baba do quiabo?",
+      "resposta": "Lave inteiro, seque bem e refogue em frigideira quente com um pouco de vinagre, sem tampar e sem mexer demais."
+    },
+    {
+      "pergunta": "Quiabo baixa o colesterol?",
+      "resposta": "Alguns estudos pequenos viram uma queda modesta, muitos deles com quiabo em pó, todos os dias. É um bom legume, mas não ocupa o lugar do tratamento."
+    },
+    {
+      "pergunta": "Posso fazer na panela de pressão?",
+      "resposta": "Só o frango: 10 minutos depois de pegar pressão. O quiabo entra depois, com a panela aberta."
+    },
+    {
+      "pergunta": "A baba faz mal?",
+      "resposta": "Não. Ela é fibra. Tirar ou deixar é questão de gosto."
+    },
+    {
+      "pergunta": "O que servir com frango com quiabo?",
+      "resposta": "Angu, arroz branco e uma couve refogada fazem o almoço mineiro completo."
+    }
+  ],
+  "fontes": [
+    "Bahari e colaboradores. Revisão sistemática e meta-análise de ensaios clínicos sobre o consumo de quiabo, lipídios e glicemia. *Frontiers in Nutrition*, 2024.",
+    "Jafari e colaboradores. Revisão sistemática e meta-análise dose-resposta sobre quiabo e fatores cardiometabólicos. *Nutrition Research Reviews*, 2025.",
+    "Embrapa Hortaliças. Publicações sobre a cultura do quiabo."
+  ],
+  "video": {}
+}

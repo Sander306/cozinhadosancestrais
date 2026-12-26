@@ -1,0 +1,157 @@
+{
+  "slug": "pescada-cozida-no-vapor-com-legumes-rusticos",
+  "data": "2027-01-01",
+  "hora": "17:00",
+  "titulo": "Pescada no vapor com cenoura e abobrinha: jantar leve numa panela só",
+  "titulo_curto": "Pescada no vapor com legumes",
+  "titulo_seo": "Pescada no vapor com legumes: jantar leve",
+  "descricao": "Pescada no vapor com cenoura e abobrinha, feita numa panela só em 25 minutos, e por que as entidades do coração recomendam peixe sem fritura.",
+  "imagem": "/receitas/img/pescada-cozida-no-vapor-com-legumes-rusticos/capa.jpg",
+  "imagem_alt": "Travessa com postas de pescada branca no vapor sobre rodelas de cenoura e abobrinha",
+  "categoria": "pratos-principais",
+  "ebook": "figado",
+  "origem": {
+    "numero": 21
+  },
+  "emoji": "🐟",
+  "tags": [
+    "pescada no vapor",
+    "peixe com legumes",
+    "jantar leve",
+    "peixe sem fritura",
+    "legumes no vapor",
+    "receita com pescada"
+  ],
+  "tempo_preparo_min": 10,
+  "tempo_cozimento_min": 18,
+  "rendimento": "2 porções",
+  "dificuldade": "Fácil",
+  "introducao": [
+    "Depois das festas, o corpo pede uma comida mais quieta. Este jantar vai todo **na mesma panela**: legumes embaixo, peixe em cima, vapor fazendo o serviço e só um fio de azeite no fim.",
+    "A pescada é um peixe branco, de sabor suave e poucas espinhas. Cozinha em minutos e solta em lascas grandes.",
+    "O único cuidado é a ordem: a cenoura entra primeiro, porque demora mais. Quem põe tudo junto acaba com peixe seco ou cenoura dura."
+  ],
+  "secoes": [
+    {
+      "titulo": "O que a ciência diz",
+      "paragrafos": [
+        "A Associação Americana do Coração recomenda comer peixe **uma a duas vezes por semana**, de preferência **sem fritura**, no lugar de alimentos com mais gordura saturada (Rimm e colaboradores, *Circulation*, 2018). O benefício é maior com peixes gordos, como a sardinha. A pescada tem menos ômega-3, mas é uma proteína magra e boa.",
+        "**E os legumes?** Pesquisadores italianos compararam cozinhar na água, no vapor e fritar cenoura, abobrinha e brócolis. O vapor deixou os legumes **mais firmes** que a água, e a **fritura** foi a que mais perdeu compostos antioxidantes (Miglio e colaboradores, *Journal of Agricultural and Food Chemistry*, 2008).",
+        "No mesmo estudo, cozinhar na água guardou bem os carotenoides da cenoura. Então não existe um jeito único certo. O vapor ganha na textura e na praticidade, e aqui também dispensa gordura no fogo.",
+        "O e-book chama esta receita de leve para o fígado. É mesmo um prato com pouca gordura, mas **não achamos estudo** dizendo que peixe no vapor faça algo especial por esse órgão. O que conta é o conjunto da alimentação, o peso e o álcool.",
+        "**Quem deve ter cuidado:** alergia a peixe exclui a receita. Confira as espinhas com os dedos antes de servir a crianças e idosos."
+      ]
+    },
+    {
+      "titulo": "Pescada, peixe de feira",
+      "paragrafos": [
+        "Pescada é nome de vários peixes da costa brasileira, como a branca, a amarela e a foguete. São comuns nas feiras do Norte ao Sul e costumam custar menos que robalo e badejo.",
+        "Cozinhar no vapor é técnica muito antiga na Ásia. Por aqui, a avó improvisava com o escorredor de macarrão sobre a panela, e isso funciona até hoje."
+      ]
+    },
+    {
+      "titulo": "Como escolher a pescada na feira",
+      "paragrafos": [
+        "Peixe fresco tem **cheiro de mar**, e não de amônia. Se estiver inteiro, veja os olhos brilhantes e saltados, as guelras vermelhas e a carne que volta quando você aperta. Em postas, a carne deve ser firme e úmida, sem bordas ressecadas.",
+        "Leve uma bolsa térmica ou deixe o peixe por último nas compras. Em casa, vai direto para a parte mais fria da geladeira e deve ser feito **no mesmo dia ou no seguinte**.",
+        "Para o prato ficar completo, some uma colher de arroz ou uma batata cozida, que pode ir na mesma cesta, em rodelas finas, junto com a cenoura. Quem gosta de molho pode misturar azeite, limão, salsinha e uma pitada de sal e regar no fim.",
+        "Para mais pessoas, use uma panela larga e arrume tudo em **uma camada só**. Peixe empilhado cozinha por fora e fica cru onde encosta. Se precisar, faça em duas levas e mantenha a primeira coberta com um prato."
+      ]
+    }
+  ],
+  "ingredientes": [
+    {
+      "grupo": "Peixe",
+      "itens": [
+        "2 postas ou filés altos de pescada branca, limpos (cerca de 150 g cada)",
+        "Suco de meio limão",
+        "1 dente de alho amassado (opcional)",
+        "Sal e pimenta-do-reino a gosto"
+      ]
+    },
+    {
+      "grupo": "Legumes",
+      "itens": [
+        "1 cenoura média em rodelas diagonais de meio centímetro",
+        "1 abobrinha média em meias-luas grossas",
+        "1 colher (sopa) de azeite extravirgem, para o final",
+        "Salsinha picada para servir (opcional)"
+      ]
+    }
+  ],
+  "modo_preparo": [
+    {
+      "titulo": "Tempere o peixe",
+      "texto": "Seque a pescada com papel-toalha e tempere com sal, pimenta, alho e gotas de limão. Deixe na geladeira enquanto cuida dos legumes, por no máximo **15 minutos**."
+    },
+    {
+      "titulo": "Prepare o vapor",
+      "texto": "Coloque dois dedos de água numa panela e ferva. Encaixe a cesta de vapor ou um escorredor de metal, **sem que a água encoste** no fundo dele."
+    },
+    {
+      "titulo": "Comece pela cenoura",
+      "texto": "Ponha a cenoura com uma pitada de sal, tampe e cozinhe por **5 minutos**."
+    },
+    {
+      "titulo": "Junte abobrinha e peixe",
+      "texto": "Espalhe a abobrinha e acomode a pescada por cima. Tampe e cozinhe por **10 a 12 minutos**, sem abrir toda hora."
+    },
+    {
+      "titulo": "Confira o ponto",
+      "texto": "O peixe deve estar opaco até o centro e soltar lascas com o garfo. Se ainda estiver transparente no meio, dê mais 2 minutos."
+    },
+    {
+      "titulo": "Regue e sirva",
+      "texto": "Passe para uma travessa, regue com o **azeite cru** e a salsinha e leve à mesa."
+    }
+  ],
+  "dicas": [
+    "Perfume a água do vapor com louro, talos de salsinha ou uma rodela de limão.",
+    "Forre a cesta com uma folha de couve para o peixe não grudar.",
+    "Descongele o peixe na geladeira, de um dia para o outro, e nunca em cima da pia.",
+    "Gosta do estilo? Veja o [peixe branco no vapor com alho-poró](/receitas/peixe-branco-no-vapor-com-alho-poro/)."
+  ],
+  "substituicoes": [
+    "**Pescada:** tilápia, merluza, linguado ou badejo.",
+    "**Abobrinha:** chuchu, vagem ou brócolis em buquês.",
+    "**Cenoura:** batata em rodelas finas, que também pede 5 minutos a mais.",
+    "**Azeite:** manteiga derretida com limão, para um sabor mais forte."
+  ],
+  "erros_comuns": [
+    "**Colocar tudo ao mesmo tempo.** Cada um tem seu tempo.",
+    "**Cortar a cenoura grossa demais.** Meio centímetro é a medida.",
+    "**Deixar o limão agir por horas.** O ácido cozinha a superfície e resseca o peixe.",
+    "**Deixar a água secar.** Olhe na metade do tempo e complete com água quente."
+  ],
+  "conservacao": [
+    "Na geladeira, em pote fechado, dura até **2 dias**.",
+    "A sobra fica ótima desfiada em salada fria. Se for reaquecer, use fogo baixo com um pingo de água e a panela tampada."
+  ],
+  "faq": [
+    {
+      "pergunta": "Quanto tempo leva a pescada no vapor?",
+      "resposta": "De 10 a 12 minutos para postas de dois dedos de altura. Filé fino fica pronto em 6 a 8."
+    },
+    {
+      "pergunta": "Preciso de panela especial?",
+      "resposta": "Não. Um escorredor de metal sobre a panela, bem tampado, resolve."
+    },
+    {
+      "pergunta": "Pescada tem muita espinha?",
+      "resposta": "Tem poucas, e o filé quase nenhuma. Mesmo assim, passe os dedos antes de temperar."
+    },
+    {
+      "pergunta": "Posso usar peixe congelado?",
+      "resposta": "Pode, desde que descongele na geladeira e seque bem."
+    },
+    {
+      "pergunta": "É uma boa opção para o jantar?",
+      "resposta": "É. Tem proteína, legumes e pouca gordura. Se a fome for maior, acompanhe com arroz ou batata."
+    }
+  ],
+  "fontes": [
+    "Rimm EB, Appel LJ, Chiuve SE e colaboradores. Seafood long-chain n-3 polyunsaturated fatty acids and cardiovascular disease: a science advisory from the American Heart Association. *Circulation*, 2018.",
+    "Miglio C, Chiavaro E, Visconti A, Fogliano V, Pellegrini N. Effects of different cooking methods on nutritional and physicochemical characteristics of selected vegetables. *Journal of Agricultural and Food Chemistry*, 2008."
+  ],
+  "video": {}
+}

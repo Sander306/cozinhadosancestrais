@@ -497,7 +497,7 @@ def paginas_lista(receitas, base, titulo, descricao, intro, cat=None):
         if n == 1 and not cat:
             extra += json_ld(schema_site()) + ANCORAS_ANTIGAS
         robots = "noindex, follow" if not fatia else "index, follow, max-image-preview:large"
-        h = [head("Cozinha dos Ancestrais | Receitas tradicionais, uma por dia" if url == "/" else tit + " | Cozinha dos Ancestrais", descricao, url, extra=extra, robots=robots)]
+        h = [head("Cozinha dos Ancestrais | Receitas tradicionais, novas todo dia" if url == "/" else tit + " | Cozinha dos Ancestrais", descricao, url, extra=extra, robots=robots)]
         h.append('<div class="conteudo-largo">')
         h.append(f'<div class="cabeca-lista"><h1>{escape(titulo)}</h1><p>{fmt(intro)}</p></div>')
         h.append(menu_categorias(cat))
@@ -623,7 +623,7 @@ def main():
         entradas.append((url_receita(r), r.get("atualizado", r["data"]), imagem_receita(r)))
     for u in paginas_lista(receitas, "/", "Receitas da Cozinha dos Ancestrais",
                            "Receitas tradicionais brasileiras com a história de cada prato, passo a passo, dicas e vídeo.",
-                           "Uma receita nova por dia: pratos de família, ingredientes de feira e a história por trás de cada um."):
+                           "Receitas novas todo dia: pratos de família, ingredientes de feira e a história por trás de cada um."):
         entradas.append((u, None))
     for c, nome in CFG["categorias"].items():
         da_cat = [r for r in receitas if r["categoria"] == c]

@@ -1,0 +1,146 @@
+{
+  "slug": "suco-de-roma-com-manjericao",
+  "data": "2027-01-01",
+  "hora": "07:00",
+  "titulo": "Suco de romã com manjericão: como fazer sem amargar",
+  "titulo_curto": "Suco de romã com manjericão",
+  "titulo_seo": "Suco de romã com manjericão, sem amargar",
+  "descricao": "Suco de romã fresca com manjericão e limão, sem açúcar, com o truque para não amargar, e o que os estudos viram sobre romã e pressão arterial.",
+  "imagem": "/receitas/img/suco-de-roma-com-manjericao/capa.jpg",
+  "imagem_alt": "Copo de suco de romã vermelho com folhas de manjericão e sementes de romã na mesa",
+  "categoria": "chas-e-bebidas",
+  "ebook": "coracao",
+  "origem": {
+    "numero": 50
+  },
+  "emoji": "🍹",
+  "tags": [
+    "suco de romã",
+    "romã com manjericão",
+    "como fazer suco de romã",
+    "romã no ano novo",
+    "bebida sem açúcar",
+    "romã e pressão"
+  ],
+  "tempo_preparo_min": 10,
+  "tempo_cozimento_min": 0,
+  "rendimento": "1 copo",
+  "dificuldade": "Fácil",
+  "introducao": [
+    "Quem nunca guardou sementinhas de romã na carteira para chamar fartura no ano novo? Neste primeiro dia do ano, a sugestão é aproveitar o **resto da fruta** num suco fresco, bem vermelho.",
+    "O segredo está no tempo de liquidificador: só uns pulsos. A parte dura da semente, quando moída, solta amargor. Batendo pouco e coando, o suco sai doce, com aquele azedinho bom.",
+    "O manjericão perfuma e o limão acorda o sabor. Não precisa de açúcar."
+  ],
+  "secoes": [
+    {
+      "titulo": "O que a ciência diz",
+      "paragrafos": [
+        "A romã é rica em **polifenóis**, compostos que dão a cor e o travo da fruta. O efeito mais estudado em pessoas é sobre a pressão.",
+        "Uma análise de **oito ensaios clínicos** viu queda média de cerca de **5 pontos na pressão máxima** e 2 na mínima com o suco de romã (Sahebkar e colaboradores, *Pharmacological Research*, 2017). Outra, de 2023, com **14 ensaios e 573 pessoas**, achou número parecido, mas notou que o efeito **sumia depois de dois meses** (Ghaemi e colaboradores, *Phytotherapy Research*).",
+        "São estudos pequenos, com suco tomado **todos os dias**. Um copo de vez em quando é uma bebida gostosa, e não um remédio para a pressão. Também não há prova, em pessoas, de que o suco limpe as artérias.",
+        "Um detalhe prático: coar tira quase toda a **fibra**. Quem quiser aproveitar melhor a fruta pode comer as sementes inteiras, às colheradas.",
+        "**Quem deve ter cuidado:** há relatos de pessoas em que o suco de romã **mexeu com o efeito da varfarina**, para mais e para menos (Komperda, *Pharmacotherapy*, 2009, entre outros). Quem usa esse remédio deve falar com o médico antes. Quem tem doença renal com potássio alto também, porque a romã tem bastante potássio. E quem tem diabetes deve lembrar que é suco de fruta, com açúcar natural e sem fibra."
+      ]
+    },
+    {
+      "titulo": "Fruta de sorte e de fartura",
+      "paragrafos": [
+        "A romã vem da região entre o Irã e o norte da Índia e é cultivada há milhares de anos. Por ter tantas sementes, virou símbolo de abundância para vários povos.",
+        "No Brasil, a tradição aparece na virada do ano e no **Dia de Reis, 6 de janeiro**: comem-se algumas sementes fazendo pedidos, e outras são guardadas na carteira até o ano seguinte. É simpatia, claro, mas das mais gostosas."
+      ]
+    },
+    {
+      "titulo": "Aproveitando a romã inteira",
+      "paragrafos": [
+        "Uma romã grande dá cerca de uma xícara de sementes, que rende um copo de suco. Se comprar mais de uma, guarde inteiras na gaveta da geladeira, onde duram semanas. A casca seca por fora não é problema; o que importa é ela continuar pesada e sem partes moles.",
+        "As sementes também ficam lindas sobre salada de folhas, arroz, iogurte natural ou peixe assado. São um jeito de usar a fruta **com toda a fibra**, que no suco fica na peneira.",
+        "Para servir a visitas, faça a base na hora: triplique a receita, coe para uma jarra e complete com água com gás bem gelada. Ponha algumas sementes no fundo dos copos e uma folha de manjericão. É um brinde sem álcool que ninguém recusa.",
+        "O manjericão roxo deixa o perfume mais forte; o verde miúdo é mais suave. Amasse a folha entre os dedos e cheire antes de escolher a quantidade. Comece com quatro, porque ele toma conta do copo com facilidade."
+      ]
+    }
+  ],
+  "ingredientes": [
+    {
+      "grupo": "Suco",
+      "itens": [
+        "Sementes de 1 romã grande e madura (cerca de 1 xícara)",
+        "200 ml de água filtrada bem fria",
+        "4 folhas frescas de manjericão",
+        "Gotas de limão a gosto"
+      ]
+    }
+  ],
+  "modo_preparo": [
+    {
+      "titulo": "Abra a romã sem sujeira",
+      "texto": "Corte uma tampa no topo e risque a casca nas divisões, sem ir fundo. Abra os gomos com as mãos **dentro de uma tigela com água**: as sementes afundam e a pele branca boia."
+    },
+    {
+      "titulo": "Separe bem a pele branca",
+      "texto": "Retire toda a pele branca, porque ela também amarga. Escorra as sementes."
+    },
+    {
+      "titulo": "Bata só em pulsos",
+      "texto": "Ponha no liquidificador as sementes, a água e o manjericão. Dê **5 ou 6 pulsos curtos, uns 15 segundos ao todo**. A polpa solta o suco e o caroço fica quase inteiro."
+    },
+    {
+      "titulo": "Coe",
+      "texto": "Passe por uma peneira, apertando de leve com as costas da colher. Não esprema com força."
+    },
+    {
+      "titulo": "Finalize e beba",
+      "texto": "Pingue o limão, prove e sirva na hora, com gelo se quiser."
+    }
+  ],
+  "dicas": [
+    "Romã boa é **pesada** para o tamanho, com casca firme e um pouco angulosa.",
+    "Use avental: a romã mancha roupa e tábua.",
+    "Se a fruta estiver muito azeda, junte meia laranja em vez de açúcar.",
+    "Para outro suco de cor bonita, veja o [suco de beterraba com laranja e gengibre](/receitas/suco-de-beterraba-com-laranja-e-gengibre/)."
+  ],
+  "substituicoes": [
+    "**Manjericão:** hortelã, que deixa o suco mais refrescante.",
+    "**Romã fresca:** suco de romã integral, sem açúcar, misturado com água meio a meio.",
+    "**Água:** água com gás gelada, posta depois de coar.",
+    "**Limão:** raspas de laranja."
+  ],
+  "erros_comuns": [
+    "**Bater por muito tempo.** Mói o caroço e amarga.",
+    "**Deixar a pele branca.** Um pedacinho já aparece no sabor.",
+    "**Adoçar antes de provar.** A romã madura costuma dispensar.",
+    "**Usar fruta com casca mole ou rachada e escura.** Pode estar passada por dentro."
+  ],
+  "conservacao": [
+    "Beba na hora, que é quando está melhor. Na geladeira, em vidro fechado, aguenta até **24 horas**; agite antes de servir.",
+    "As sementes soltas duram 4 dias na geladeira e até 3 meses no congelador."
+  ],
+  "faq": [
+    {
+      "pergunta": "Por que meu suco de romã ficou amargo?",
+      "resposta": "Bateu demais ou ficou pele branca. Use pulsos curtos e limpe bem as sementes."
+    },
+    {
+      "pergunta": "Suco de romã baixa a pressão?",
+      "resposta": "Estudos pequenos viram queda de uns 5 pontos na máxima com uso diário, e o efeito não se manteve por muito tempo. Não troque nem pare o remédio."
+    },
+    {
+      "pergunta": "Quem toma varfarina pode beber?",
+      "resposta": "Só depois de falar com o médico, porque há relatos de alteração no exame de coagulação."
+    },
+    {
+      "pergunta": "Posso comer o caroço da romã?",
+      "resposta": "Pode. A semente inteira é comestível e tem fibra. Mastigue bem, e evite oferecer a quem tem dificuldade para engolir."
+    },
+    {
+      "pergunta": "Qual é a época da romã?",
+      "resposta": "No Brasil ela aparece mais no fim e no começo do ano, justamente perto das festas."
+    }
+  ],
+  "fontes": [
+    "Sahebkar A, Ferri C, Giorgini P e colaboradores. Effects of pomegranate juice on blood pressure: a systematic review and meta-analysis of randomized controlled trials. *Pharmacological Research*, 2017.",
+    "Ghaemi e colaboradores. Revisão sistemática e meta-análise sobre suco de romã e pressão arterial. *Phytotherapy Research*, 2023.",
+    "Komperda KE. Potential interaction between pomegranate juice and warfarin. *Pharmacotherapy*, 2009.",
+    "National Kidney Foundation. Orientações sobre romã e doença renal."
+  ],
+  "video": {}
+}
