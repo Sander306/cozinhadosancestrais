@@ -143,17 +143,11 @@ figcaption { font-size: .78rem; color: var(--texto-suave); padding: .4rem .2rem 
 .rodape li { margin-bottom: .35rem; }
 .rodape small { display: block; color: var(--creme-300); }
 
-/* Aviso de cookies */
-.cookies { position: fixed; left: 1rem; right: 1rem; bottom: 1rem; max-width: 640px; margin: 0 auto; background: var(--oliva-900); color: var(--creme-100); padding: 1rem 1.2rem; border-radius: 14px; box-shadow: 0 10px 40px rgba(0,0,0,.35); font-size: .82rem; z-index: 60; display: none; }
-.cookies a { color: var(--dourado); }
-.cookies .acoes { margin: .6rem 0 0; }
-.cookies button { font-size: .82rem; padding: .55rem 1rem; }
-
 /* Anúncios */
 .anuncio { margin: 2rem 0; min-height: 100px; }
 
 @media print {
-  .topo, .rodape, .chamada-livro, .acoes, .relacionadas, .anuncio, .cookies, .video, .trilha { display: none !important; }
+  .topo, .rodape, .chamada-livro, .acoes, .relacionadas, .anuncio, .video, .trilha { display: none !important; }
   .cartao-receita { border: 0; box-shadow: none; }
   html { font-size: 14px; }
 }

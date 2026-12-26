@@ -10,7 +10,7 @@ Entrada:
   _conteudo/paginas/<slug>.html          páginas institucionais; 1ª linha: <!-- titulo: ... | descricao: ... -->
 
 Saída (versionada no Git e servida pelo GitHub Pages):
-  receitas/index.html, receitas/pagina/N/, receitas/categoria/<cat>/, receitas/<slug>/index.html
+  index.html (lista de receitas; receitas/index.html é a mesma), receitas/pagina/N/, receitas/categoria/<cat>/, receitas/<slug>/index.html
   <pagina>/index.html, sitemap.xml, robots.txt
 
 Receita com "data" no futuro não é publicada (fica agendada até o dia).
@@ -129,10 +129,10 @@ def head(titulo, descricao, url, imagem=None, tipo="website", extra="", loja=Fal
       <span><span class="marca-nome">Cozinha dos Ancestrais</span><span class="marca-sub">Saúde real &amp; sabedoria antiga</span></span>
     </a>
     <nav class="menu" aria-label="Menu principal">
-      {MENU_LOJA if loja else f'''<a href="/receitas/"{' aria-current="page"' if url.startswith('/receitas') else ''}>Receitas</a>
+      {MENU_LOJA if loja else f'''<a href="/"{' aria-current="page"' if url == '/' or url.startswith('/receitas') else ''}>Receitas</a>
       <a href="/sobre/"{' aria-current="page"' if url == '/sobre/' else ''}>Sobre</a>
       <a href="/contato/"{' aria-current="page"' if url == '/contato/' else ''}>Contato</a>
-      <a class="botao-livros" href="/#catalogo">📚 Nossos livros</a>'''}
+      <a class="botao-livros" href="/livros/">📚 Nossos livros</a>'''}
     </nav>
   </div>
 </header>
@@ -140,22 +140,12 @@ def head(titulo, descricao, url, imagem=None, tipo="website", extra="", loja=Fal
 """
 
 
-MENU_LOJA = '<a class="botao-livros" href="/#catalogo">📚 Ver os livros</a>'
+MENU_LOJA = '<a class="botao-livros" href="/livros/">📚 Ver os livros</a>'
 
 
 def rodape(loja=False):
     cats = "".join(f'<li><a href="/receitas/categoria/{c}/">{escape(n)}</a></li>'
                    for c, n in CFG["categorias"].items())
-    cookies = ""
-    if CFG.get("adsense_client"):
-        cookies = """<div class="cookies" id="cookies" role="dialog" aria-label="Aviso de cookies">
-  Usamos cookies para mostrar anúncios e medir as visitas, conforme a nossa <a href="/politica-de-privacidade/">Política de Privacidade</a>.
-  <div class="acoes"><button class="botao" id="cookies-ok">Entendi</button></div>
-</div>
-<script>
-(function(){var c=document.getElementById('cookies');if(!localStorage.getItem('cookies-ok')){c.style.display='block';}
-document.getElementById('cookies-ok').onclick=function(){localStorage.setItem('cookies-ok','1');c.style.display='none';};})();
-</script>"""
     if loja:
         return f"""</main>
 <footer class="rodape">
@@ -166,7 +156,7 @@ document.getElementById('cookies-ok').onclick=function(){localStorage.setItem('c
     </div>
     <div>
       <ul>
-        <li><a href="/#catalogo">Nossos e-books</a></li>
+        <li><a href="/livros/">Nossos e-books</a></li>
         <li><a href="/politica-de-privacidade/">Política de Privacidade</a></li>
         <li><a href="/termos-de-uso/">Termos de Uso e aviso de saúde</a></li>
       </ul>
@@ -196,13 +186,12 @@ document.getElementById('cookies-ok').onclick=function(){localStorage.setItem('c
         <li><a href="/contato/">Contato</a></li>
         <li><a href="/politica-de-privacidade/">Política de Privacidade</a></li>
         <li><a href="/termos-de-uso/">Termos de Uso e aviso de saúde</a></li>
-        <li><a href="/#catalogo">Nossos e-books</a></li>
+        <li><a href="/livros/">Nossos e-books</a></li>
       </ul>
       <small>© {HOJE.year} Cozinha dos Ancestrais. As receitas e textos têm caráter informativo e não substituem orientação médica ou de nutricionista.</small>
     </div>
   </div>
 </footer>
-{cookies}
 </body>
 </html>
 """
@@ -315,7 +304,7 @@ def schema_site():
          "logo": SITE + "/assets/og-padrao.jpg", "email": CFG["email"]},
         {"@type": "WebSite", "@id": SITE + "/#site", "name": CFG["nome"], "url": SITE + "/",
          "inLanguage": "pt-BR", "publisher": {"@id": SITE + "/#org"}},
-        {"@type": "Blog", "name": "Receitas da Cozinha dos Ancestrais", "url": SITE + "/receitas/",
+        {"@type": "Blog", "name": "Receitas da Cozinha dos Ancestrais", "url": SITE + "/",
          "inLanguage": "pt-BR", "publisher": {"@id": SITE + "/#org"}}]}
 
 
@@ -346,7 +335,7 @@ def bloco_ebook(chave, origem=None):
   {gancho}
   {preco}
   <a class="botao" href="{e['url']}" rel="nofollow sponsored">Quero este livro</a>
-  <a class="botao botao-claro" href="/#catalogo">Ver todos os livros</a>
+  <a class="botao botao-claro" href="/livros/">Ver todos os livros</a>
 </aside>"""
 
 
@@ -362,12 +351,12 @@ def pagina_receita(r, todas):
     url = url_receita(r)
     cat_nome = CFG["categorias"][r["categoria"]]
     titulo_pagina = r.get("titulo_seo", r["titulo"]) + " | Cozinha dos Ancestrais"
-    trilha = [("Início", "/"), ("Receitas", "/receitas/"),
+    trilha = [("Receitas", "/"),
               (cat_nome, f"/receitas/categoria/{r['categoria']}/"), (r["titulo"], url)]
     extra = json_ld(schema_receita(r)) + json_ld(schema_trilha(trilha))
     corpo = [head(titulo_pagina, r["descricao"], url, imagem_receita(r), "article", extra, publicado=r["data"])]
     corpo.append('<article class="conteudo">')
-    corpo.append(f'<nav class="trilha" aria-label="Você está em"><a href="/">Início</a> › <a href="/receitas/">Receitas</a> › '
+    corpo.append(f'<nav class="trilha" aria-label="Você está em"><a href="/">Receitas</a> › '
                  f'<a href="/receitas/categoria/{r["categoria"]}/">{escape(cat_nome)}</a></nav>')
     corpo.append(f"<h1>{escape(r['titulo'])}</h1>")
     corpo.append(f'<p class="lead">{fmt(r["descricao"])}</p>')
@@ -481,29 +470,34 @@ def pagina_receita(r, todas):
 
 
 def menu_categorias(atual=None):
-    links = [f'<a href="/receitas/"{" aria-current=\"page\"" if atual is None else ""}>Todas</a>']
+    links = [f'<a href="/"{" aria-current=\"page\"" if atual is None else ""}>Todas</a>']
     for c, nome in CFG["categorias"].items():
         links.append(f'<a href="/receitas/categoria/{c}/"{" aria-current=\"page\"" if atual == c else ""}>{escape(nome)}</a>')
     return '<nav class="categorias" aria-label="Categorias">' + "".join(links) + "</nav>"
 
 
+# a página de vendas morou na inicial até 26/12/2026: links antigos para o catálogo vão para /livros/
+ANCORAS_ANTIGAS = """<script>if(/^#(catalogo|combo)$/.test(location.hash))location.replace("/livros/"+location.search+location.hash);</script>"""
+
+
 def paginas_lista(receitas, base, titulo, descricao, intro, cat=None):
-    """Gera base, base/pagina/2/, ... e devolve as URLs geradas."""
+    """Gera base, base/pagina/2/, ... e devolve as URLs geradas. A lista geral é a página inicial (base "/")."""
+    paginas = "/receitas/" if base == "/" else base
     pp = CFG.get("por_pagina", 24)
     total = max(1, -(-len(receitas) // pp))
     urls = []
     for n in range(1, total + 1):
-        url = base if n == 1 else f"{base}pagina/{n}/"
+        url = base if n == 1 else f"{paginas}pagina/{n}/"
         fatia = receitas[(n - 1) * pp:n * pp]
         tit = titulo if n == 1 else f"{titulo} — página {n}"
-        trilha = [("Início", "/"), ("Receitas", "/receitas/")]
+        trilha = [("Receitas", "/")]
         if cat:
             trilha.append((CFG["categorias"][cat], base))
         extra = json_ld(schema_trilha(trilha))
         if n == 1 and not cat:
-            extra += json_ld(schema_site())
+            extra += json_ld(schema_site()) + ANCORAS_ANTIGAS
         robots = "noindex, follow" if not fatia else "index, follow, max-image-preview:large"
-        h = [head(tit + " | Cozinha dos Ancestrais", descricao, url, extra=extra, robots=robots)]
+        h = [head("Cozinha dos Ancestrais | Receitas tradicionais, uma por dia" if url == "/" else tit + " | Cozinha dos Ancestrais", descricao, url, extra=extra, robots=robots)]
         h.append('<div class="conteudo-largo">')
         h.append(f'<div class="cabeca-lista"><h1>{escape(titulo)}</h1><p>{fmt(intro)}</p></div>')
         h.append(menu_categorias(cat))
@@ -514,7 +508,7 @@ def paginas_lista(receitas, base, titulo, descricao, intro, cat=None):
         if total > 1:
             nav = []
             for k in range(1, total + 1):
-                u = base if k == 1 else f"{base}pagina/{k}/"
+                u = base if k == 1 else f"{paginas}pagina/{k}/"
                 nav.append(f"<span>{k}</span>" if k == n else f'<a href="{u}">{k}</a>')
             h.append('<nav class="paginacao" aria-label="Páginas">' + "".join(nav) + "</nav>")
         h.append(anuncio())
@@ -522,6 +516,8 @@ def paginas_lista(receitas, base, titulo, descricao, intro, cat=None):
         h.append("</div>")
         h.append(rodape())
         gravar(url, "\n".join(x for x in h if x))
+        if url == "/":   # o endereço antigo da lista continua valendo (canonical aponta para a inicial)
+            gravar("/receitas/", "\n".join(x for x in h if x))
         urls.append(url)
     return urls
 
@@ -604,7 +600,7 @@ def pagina_404(receitas):
                  robots="noindex, follow")
             + '<div class="conteudo-largo"><div class="cabeca-lista"><h1>Ops, esta página não foi encontrada</h1>'
             + '<p>O endereço pode ter mudado. Que tal uma destas receitas?</p>'
-            + '<div class="acoes" style="justify-content:center"><a class="botao" href="/receitas/">Ver todas as receitas</a></div></div>'
+            + '<div class="acoes" style="justify-content:center"><a class="botao" href="/">Ver todas as receitas</a></div></div>'
             + '<div class="grade">' + "".join(card(r, "h2") for r in receitas[:6]) + "</div></div>"
             + rodape())
     (RAIZ / "404.html").write_text(html, encoding="utf-8")
@@ -621,11 +617,11 @@ def main():
             if item.name != "img":
                 shutil.rmtree(item) if item.is_dir() else item.unlink()
 
-    entradas = [("/", None)]
+    entradas = [("/livros/", None)]
     for r in receitas:
         gravar(url_receita(r), pagina_receita(r, receitas))
         entradas.append((url_receita(r), r.get("atualizado", r["data"]), imagem_receita(r)))
-    for u in paginas_lista(receitas, "/receitas/", "Receitas da Cozinha dos Ancestrais",
+    for u in paginas_lista(receitas, "/", "Receitas da Cozinha dos Ancestrais",
                            "Receitas tradicionais brasileiras com a história de cada prato, passo a passo, dicas e vídeo.",
                            "Uma receita nova por dia: pratos de família, ingredientes de feira e a história por trás de cada um."):
         entradas.append((u, None))

@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://cozinhadosancestrais.com.br/</loc></url>
+  <url><loc>https://cozinhadosancestrais.com.br/livros/</loc></url>
+  <url><loc>https://cozinhadosancestrais.com.br/receitas/file-de-peixe-com-crosta-de-nozes/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://cozinhadosancestrais.com.br/receitas/img/file-de-peixe-com-crosta-de-nozes/capa.jpg</image:loc></image:image></url>
+  <url><loc>https://cozinhadosancestrais.com.br/receitas/sopa-de-feijao-branco-com-espinafre/</loc><lastmod>2026-12-25</lastmod><image:image><image:loc>https://cozinhadosancestrais.com.br/receitas/img/sopa-de-feijao-branco-com-espinafre/capa.jpg</image:loc></image:image></url>
   <url><loc>https://cozinhadosancestrais.com.br/receitas/sopa-verde-de-chicoria-com-limao-caipira/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://cozinhadosancestrais.com.br/receitas/img/sopa-verde-de-chicoria-com-limao-caipira/capa.jpg</image:loc></image:image></url>
   <url><loc>https://cozinhadosancestrais.com.br/receitas/caldo-tradicional-de-mocoto-com-curcuma/</loc><lastmod>2026-12-21</lastmod><image:image><image:loc>https://cozinhadosancestrais.com.br/receitas/img/caldo-tradicional-de-mocoto-com-curcuma/capa.jpg</image:loc></image:image></url>
   <url><loc>https://cozinhadosancestrais.com.br/receitas/canja-reconfortante-com-arroz-integral-e-cenoura/</loc><lastmod>2026-12-20</lastmod><image:image><image:loc>https://cozinhadosancestrais.com.br/receitas/img/canja-reconfortante-com-arroz-integral-e-cenoura/capa.jpg</image:loc></image:image></url>
@@ -19,7 +21,7 @@
   <url><loc>https://cozinhadosancestrais.com.br/receitas/caldo-de-feijao-com-couve/</loc><lastmod>2026-12-07</lastmod><image:image><image:loc>https://cozinhadosancestrais.com.br/receitas/img/caldo-de-feijao-com-couve/capa.jpg</image:loc></image:image></url>
   <url><loc>https://cozinhadosancestrais.com.br/receitas/cuscuz-nordestino-de-milho/</loc><lastmod>2026-12-07</lastmod><image:image><image:loc>https://cozinhadosancestrais.com.br/receitas/img/cuscuz-nordestino-de-milho/capa.jpg</image:loc></image:image></url>
   <url><loc>https://cozinhadosancestrais.com.br/receitas/sopa-de-inhame-com-gengibre/</loc><lastmod>2026-12-06</lastmod><image:image><image:loc>https://cozinhadosancestrais.com.br/receitas/img/sopa-de-inhame-com-gengibre/capa.jpg</image:loc></image:image></url>
-  <url><loc>https://cozinhadosancestrais.com.br/receitas/</loc></url>
+  <url><loc>https://cozinhadosancestrais.com.br/</loc></url>
   <url><loc>https://cozinhadosancestrais.com.br/receitas/categoria/sopas-e-caldos/</loc></url>
   <url><loc>https://cozinhadosancestrais.com.br/receitas/categoria/pratos-principais/</loc></url>
   <url><loc>https://cozinhadosancestrais.com.br/receitas/categoria/cafe-da-manha/</loc></url>

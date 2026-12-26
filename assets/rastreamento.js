@@ -24,8 +24,8 @@
   "use strict";
   var C = window.RASTREIO || {};
   var w = window, d = document;
-  var BLOG = /^\/receitas\//.test(location.pathname);
-  var PAGINA = BLOG ? "blog" : (location.pathname === "/" ? "vendas" : "vendas_" + location.pathname.replace(/\W+/g, "_").replace(/^_|_$/g, ""));
+  var BLOG = location.pathname === "/" || /^\/receitas\//.test(location.pathname);   // a inicial é a lista de receitas
+  var PAGINA = BLOG ? "blog" : (location.pathname === "/livros/" ? "vendas" : "vendas_" + location.pathname.replace(/\W+/g, "_").replace(/^_|_$/g, ""));
 
   // ---------- catálogo (código do produto na Hotmart) ----------
   var LIVROS = {
@@ -193,7 +193,7 @@
     var o = lerOrigens(), u = o.ultima || {}, p = o.primeira || {};
     var src = BLOG ? "blog" : (u.utm_source ? limpa(u.utm_source) : (o.blog ? "blog" : "direto"));
     var sck = [
-      BLOG ? "blog-" + limpa(location.pathname.split("/")[2]) : PAGINA,
+      BLOG ? "blog-" + limpa(location.pathname.split("/")[2] || "inicio") : PAGINA,
       limpa(u.utm_medium), limpa(u.utm_campaign), limpa(u.utm_content),
       p.utm_source && p.utm_source !== u.utm_source ? "1a-" + limpa(p.utm_source) : ""
     ].filter(Boolean).join("_");
@@ -302,7 +302,7 @@
     box.setAttribute("aria-label", "Aviso de cookies");
     box.style.cssText = "position:fixed;left:12px;right:12px;bottom:12px;max-width:560px;margin:0 auto;background:#17271C;color:#FBF7F0;" +
       "padding:14px 16px;border-radius:14px;box-shadow:0 10px 40px rgba(0,0,0,.35);font:14px/1.5 'Plus Jakarta Sans',system-ui,sans-serif;z-index:9999";
-    box.innerHTML = 'Usamos cookies para medir as visitas e melhorar a página. Veja a nossa <a href="/politica-de-privacidade/" style="color:#D4A346">Política de Privacidade</a>.' +
+    box.innerHTML = 'Usamos cookies para medir as visitas e mostrar anúncios. Veja a nossa <a href="/politica-de-privacidade/" style="color:#D4A346">Política de Privacidade</a>.' +
       '<div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap">' +
       '<button data-c="concedido" style="background:#C03E1B;color:#fff;border:0;border-radius:10px;padding:8px 16px;font-weight:700;cursor:pointer">' + (neg ? "Aceitar" : "Ok, entendi") + '</button>' +
       '<button data-c="negado" style="background:transparent;color:#FBF7F0;border:1px solid #EBDCCE;border-radius:10px;padding:8px 16px;cursor:pointer">Recusar</button></div>';

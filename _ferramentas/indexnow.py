@@ -31,7 +31,7 @@ def main():
             if de < quando <= ate:
                 urls.append(f"https://{HOST}/receitas/{r.get('slug', arq.stem)}/")
         if urls:
-            urls += [f"https://{HOST}/receitas/", f"https://{HOST}/sitemap.xml"]
+            urls += [f"https://{HOST}/", f"https://{HOST}/livros/", f"https://{HOST}/sitemap.xml"]
         else:
             print("Nenhuma receita nova nas últimas 12 horas.")
             return 0
