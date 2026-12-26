@@ -320,9 +320,10 @@ def bloco_ebook(chave, origem=None):
     e = CFG["ebooks"][chave]
     if origem and e.get("total"):
         outras = e["total"] - 1
-        gancho = (f'<p><strong>Esta é a receita nº {origem["numero"]} do e-book {escape(e["titulo"])}.</strong> '
+        gancho = (f'<p><strong>Esta é a receita nº {origem["numero"]} do e-book {escape(e["titulo"])}, que tem {e["total"]} receitas.</strong> '
                   f'Gostou? Lá estão outras {outras} receitas como esta, organizadas por objetivo, '
-                  'com ingredientes de feira e letras grandes para ler no celular ou imprimir.</p>')
+                  'com ingredientes de feira e letras grandes para ler no celular ou imprimir. '
+                  'Na coleção completa são mais de 250 receitas.</p>')
         selo = "Receita do nosso e-book"
     else:
         gancho = f"<p>{escape(e['texto'])}</p>"
