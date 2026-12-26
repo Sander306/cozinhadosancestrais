@@ -7,7 +7,7 @@ window.RASTREIO = {
   gtm: "",
 
   // Google Analytics 4 direto, sem GTM (G-XXXXXXXXXX).
-  ga4: "",
+  ga4: "G-050C3F0GF7",
 
   // Google Ads (AW-XXXXXXXXXX) e o rótulo da conversão "início de checkout" (ex.: "AbCdEfGh123").
   google_ads: "",
