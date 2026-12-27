@@ -6,7 +6,16 @@
   <atom:link href="https://cozinhadosancestrais.com.br/receitas/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Receitas tradicionais brasileiras, com a história de cada prato.</description>
   <language>pt-BR</language>
-  <lastBuildDate>Sat, 26 Dec 2026 20:16:10 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 13:18:43 +0000</lastBuildDate>
+  <item>
+    <title>Creme de abóbora com erva-doce: aveludado, leve e sem creme de leite</title>
+    <link>https://cozinhadosancestrais.com.br/receitas/creme-aveludado-de-abobora-com-erva-doce/</link>
+    <guid isPermaLink="true">https://cozinhadosancestrais.com.br/receitas/creme-aveludado-de-abobora-com-erva-doce/</guid>
+    <pubDate>Sun, 27 Dec 2026 07:00:00 -0300</pubDate>
+    <category>Sopas e caldos</category>
+    <description>Creme de abóbora com sementes de erva-doce tostadas, sem creme de leite e pronto em 30 minutos, e o que os estudos dizem sobre erva-doce e barriga estufada.</description>
+    <enclosure url="https://cozinhadosancestrais.com.br/receitas/img/creme-aveludado-de-abobora-com-erva-doce/capa.jpg" type="image/jpeg" length="0"/>
+  </item>
   <item>
     <title>Filé de peixe com crosta de nozes e castanha-do-pará, no forno ou na frigideira</title>
     <link>https://cozinhadosancestrais.com.br/receitas/file-de-peixe-com-crosta-de-nozes/</link>
