@@ -1,0 +1,165 @@
+{
+  "slug": "canjica-branca-com-amendoim",
+  "data": "2027-01-10",
+  "hora": "17:00",
+  "titulo": "Canjica branca com amendoim: cremosa e sem leite condensado",
+  "titulo_curto": "Canjica branca com amendoim",
+  "titulo_seo": "Canjica branca com amendoim, cremosa e fácil",
+  "descricao": "Canjica branca cremosa com leite de coco e amendoim, sem leite condensado, com o tempo certo de panela e como escolher um amendoim seguro.",
+  "imagem": "/receitas/img/canjica-branca-com-amendoim/capa.jpg",
+  "imagem_alt": "Tigela de canjica branca cremosa com amendoim picado e canela por cima",
+  "categoria": "doces-da-roca",
+  "ebook": "colecao",
+  "emoji": "🌽",
+  "tags": [
+    "canjica branca",
+    "canjica com amendoim",
+    "mungunzá doce",
+    "canjica cremosa",
+    "canjica sem leite condensado",
+    "doce de festa junina"
+  ],
+  "tempo_preparo_min": 15,
+  "tempo_cozimento_min": 65,
+  "rendimento": "8 porções",
+  "dificuldade": "Fácil",
+  "introducao": [
+    "No Sudeste é canjica; em boa parte do Nordeste, **mungunzá**. O nome muda, a alegria é igual: milho branco macio, leite cremoso, canela e amendoim.",
+    "Ninguém precisa esperar junho. Ela é boa o ano inteiro, morna num fim de tarde de chuva ou gelada, direto da geladeira.",
+    "Esta versão não leva leite condensado. Quem engrossa é **o próprio milho**, com uma concha de grãos amassados no final."
+  ],
+  "secoes": [
+    {
+      "titulo": "O que a ciência diz",
+      "paragrafos": [
+        "O **amendoim** foi estudado de perto. Uma análise que juntou vários testes viu que comer amendoim baixou um pouco os **triglicerídeos**. Nas pessoas com risco maior para o coração, porém, o **peso subiu** (Parilli-Moser e colaboradores, *Frontiers in Nutrition*, 2022).",
+        "O recado é simples: amendoim é bom alimento, mas **calórico**. Duas colheres de sopa por cima da tigela dão sabor e crocância. O efeito dos estudos veio do amendoim puro, todos os dias, e não de um doce.",
+        "Há um cuidado importante na compra. Amendoim mal guardado cria mofo e pode ter **aflatoxina**, uma substância tóxica para o fígado que **não sai com a torra**. A Anvisa limita a 20 microgramas por quilo. Compre de marca conhecida, na validade, e jogue fora os grãos murchos, escuros ou com gosto amargo.",
+        "**Quem deve ter cuidado:** quem tem **alergia a amendoim** não pode nem chegar perto. Quem tem diabetes deve contar milho, leite e açúcar na porção. E quem engasga com facilidade deve comer o amendoim **moído**, nunca inteiro."
+      ]
+    },
+    {
+      "titulo": "Do milho pilado à festa junina",
+      "paragrafos": [
+        "O milho branco debulhado e sem a pele era pilado pelos indígenas e cozido em água, às vezes com cinzas. Os africanos trouxeram seus próprios mingaus de grãos, e o nome **mungunzá** vem de uma língua da África central.",
+        "O leite, o açúcar e a canela entraram com os portugueses. No fim, o prato ficou brasileiro: servido em copinho nas quermesses, em panelão nas festas de santo e, no Nordeste, também em versão salgada, com carne."
+      ]
+    },
+    {
+      "titulo": "O segredo está na véspera",
+      "paragrafos": [
+        "O milho de canjica é duro. Sem molho, pode passar uma hora na pressão e continuar firme. Deixe **de 8 a 12 horas em bastante água**, na geladeira se estiver calor. Ele dobra de tamanho.",
+        "O segundo segredo é a ordem. **Açúcar e leite só entram depois que o grão amaciou.** O açúcar, quando entra cedo, segura o grão duro, e o leite queima no fundo da panela de pressão.",
+        "Por fim, paciência nos vinte minutos finais. É mexendo, em fogo baixo, que o amido sai do milho e o caldo fica cremoso."
+      ]
+    },
+    {
+      "titulo": "Para fazer com antecedência",
+      "paragrafos": [
+        "Canjica combina com casa cheia, e dá para dividir o trabalho em dois dias. **Na véspera**, cozinhe o milho na pressão e guarde na geladeira, com um pouco da água. **No dia**, junte leite, açúcar e coco e deixe só os vinte minutos finais.",
+        "Para uma festa, calcule uma concha por pessoa. Mantenha a panela em fogo bem baixo ou em banho-maria e mexa de vez em quando. Não deixe a travessa de doce com leite sobre a mesa por **mais de duas horas**, principalmente no calor.",
+        "Ponha os acompanhamentos em potinhos separados: amendoim moído, coco ralado, canela. Cada um monta a sua, e **quem tem alergia fica protegido**. Use uma colher para cada pote e avise os convidados.",
+        "Na caneca, com um pouco mais de leite, ela vira bebida quente para noites de frio. Gelada, em taça, com canela por cima, passa por sobremesa de restaurante.",
+        "Se alguém em casa precisa reduzir o açúcar, adoce a panela com pouco e ofereça **banana madura em rodelas** por cima. Ela acrescenta doçura e fibra. A fruta também tem açúcar, mas o paladar se satisfaz com menos do doce."
+      ]
+    }
+  ],
+  "ingredientes": [
+    {
+      "grupo": "Canjica",
+      "itens": [
+        "250 g de milho branco para canjica (1 xícara e um quarto)",
+        "1 litro e meio de água para cozinhar",
+        "1 pau de canela",
+        "3 cravos-da-índia",
+        "1 litro de leite",
+        "200 ml de leite de coco",
+        "Meia xícara (chá) de açúcar (90 g)",
+        "1 pitada de sal"
+      ]
+    },
+    {
+      "grupo": "Para servir",
+      "itens": [
+        "1 xícara (chá) de amendoim torrado, sem pele e sem sal, picado ou moído (130 g)",
+        "Canela em pó"
+      ]
+    }
+  ],
+  "modo_preparo": [
+    {
+      "titulo": "Deixe de molho",
+      "texto": "Na véspera, lave o milho, cubra com bastante água e deixe **de 8 a 12 horas**. Escorra e descarte essa água."
+    },
+    {
+      "titulo": "Cozinhe na pressão",
+      "texto": "Ponha o milho, a água limpa, a canela e o cravo. Não passe da metade da panela. Conte **40 minutos** depois que pegar pressão."
+    },
+    {
+      "titulo": "Confira o grão",
+      "texto": "Espere a pressão sair sozinha. Amasse um grão entre os dedos: deve ceder fácil. Se ainda estiver duro, volte por 10 minutos."
+    },
+    {
+      "titulo": "Junte o leite",
+      "texto": "Escorra a água que passar da altura do milho. Acrescente o leite, o açúcar e o sal. Cozinhe em fogo baixo por **20 minutos**, mexendo."
+    },
+    {
+      "titulo": "Engrosse",
+      "texto": "Amasse **uma concha de grãos** contra a parede da panela e misture. Junte o leite de coco e aqueça por 5 minutos, sem ferver forte."
+    },
+    {
+      "titulo": "Sirva",
+      "texto": "Tire a canela e os cravos. Ponha em tigelas e cubra com o amendoim e a canela em pó na hora."
+    }
+  ],
+  "dicas": [
+    "Se o amendoim for cru, torre no forno a 160 °C por 15 a 20 minutos, mexendo. Depois esfregue num pano para soltar a pele.",
+    "Engrossa muito na geladeira. Solte com leite ao aquecer.",
+    "Em panela comum, o milho leva cerca de 2 horas, sempre coberto de água.",
+    "Gosta desse tipo de doce? Veja o [arroz-doce de panela](/receitas/arroz-doce-de-panela/)."
+  ],
+  "substituicoes": [
+    "**Amendoim:** castanha de caju, coco ralado ou nada, para quem tem alergia.",
+    "**Leite:** sem lactose, ou só leite de coco diluído em água.",
+    "**Açúcar:** rapadura ralada, que dá cor de caramelo.",
+    "**Menos doce:** um terço de xícara. A canela ajuda a dar sensação de doçura."
+  ],
+  "erros_comuns": [
+    "**Pular o molho.** O grão fica duro por dentro.",
+    "**Pôr o açúcar na pressão.** O milho não amacia.",
+    "**Encher demais a panela.** O milho espuma e pode entupir a válvula. Metade é o limite.",
+    "**Misturar o amendoim na panela.** Ele amolece. Ponha só no prato."
+  ],
+  "conservacao": [
+    "Na geladeira, em pote fechado, dura até **4 dias**. Guarde o amendoim à parte, em vidro seco.",
+    "Congele só o milho cozido, sem leite, por até 2 meses. O resto se faz em 20 minutos."
+  ],
+  "faq": [
+    {
+      "pergunta": "Canjica e mungunzá são a mesma coisa?",
+      "resposta": "Em geral, sim: é o milho branco cozido com leite. Mas, em partes do Nordeste, canjica é o nome do creme de milho-verde, o curau do Sudeste."
+    },
+    {
+      "pergunta": "Precisa de panela de pressão?",
+      "resposta": "Não, mas ela poupa tempo. Na comum, são cerca de 2 horas, com água sempre cobrindo o milho."
+    },
+    {
+      "pergunta": "Por que a minha ficou rala?",
+      "resposta": "Faltou amassar grãos ou cozinhar destampado. Volte ao fogo baixo e mexa."
+    },
+    {
+      "pergunta": "Quem tem diabetes pode comer?",
+      "resposta": "Em porção pequena e com orientação. Milho, leite e açúcar somam carboidrato."
+    },
+    {
+      "pergunta": "Posso fazer sem leite de coco?",
+      "resposta": "Pode. Use a mesma medida de leite comum. Ela fica mais suave."
+    }
+  ],
+  "fontes": [
+    "Parilli-Moser I, Hurtado-Barroso S, Guasch-Ferré M, Lamuela-Raventós RM. Effect of peanut consumption on cardiovascular risk factors: a randomized clinical trial and meta-analysis. *Frontiers in Nutrition*, 2022.",
+    "Agência Nacional de Vigilância Sanitária (Anvisa). Limites máximos tolerados de contaminantes em alimentos: Instrução Normativa nº 160, de 2022.",
+    "Luís da Câmara Cascudo, *História da Alimentação no Brasil*, 1967."
+  ],
+  "video": {}
+}

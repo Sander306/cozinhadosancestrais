@@ -1,0 +1,155 @@
+{
+  "slug": "sopa-leve-de-agriao-com-mandioca-amassada",
+  "data": "2027-01-06",
+  "hora": "07:00",
+  "titulo": "Sopa de agrião com mandioca: cremosa sem creme de leite",
+  "titulo_curto": "Sopa de agrião com mandioca",
+  "titulo_seo": "Sopa de agrião com mandioca cremosa e leve",
+  "descricao": "Sopa de agrião com mandioca, cremosa sem creme de leite e pronta em 20 minutos, e o que um estudo com 60 adultos viu ao testar o agrião todo dia.",
+  "imagem": "/receitas/img/sopa-leve-de-agriao-com-mandioca-amassada/capa.jpg",
+  "imagem_alt": "Tigela de barro com sopa clara de mandioca e folhas de agrião picadas por cima",
+  "categoria": "sopas-e-caldos",
+  "ebook": "figado",
+  "origem": {
+    "numero": 8
+  },
+  "emoji": "🥣",
+  "tags": [
+    "sopa de agrião",
+    "sopa de mandioca",
+    "sopa de agrião com mandioca",
+    "sopa leve para o jantar",
+    "sopa cremosa sem creme de leite",
+    "caldo de mandioca"
+  ],
+  "tempo_preparo_min": 15,
+  "tempo_cozimento_min": 20,
+  "rendimento": "4 porções",
+  "dificuldade": "Fácil",
+  "introducao": [
+    "O agrião é ardidinho, a mandioca é doce e macia. Juntos, dão uma sopa de **cor bonita e gosto equilibrado**, daquelas que aquecem sem pesar.",
+    "Quem engrossa o caldo é a própria mandioca amassada. Não entra creme de leite, farinha nem amido. Com a raiz já cozida, tudo fica pronto em **20 minutos**.",
+    "É também um bom destino para aquele pedaço de mandioca que sobrou do almoço e para o maço de agrião que precisa ser usado logo."
+  ],
+  "secoes": [
+    {
+      "titulo": "O que a ciência diz",
+      "paragrafos": [
+        "O agrião foi testado num estudo com **60 adultos saudáveis**, com idade média de 33 anos. Eles comeram **85 gramas de agrião cru por dia, durante oito semanas**, além da comida de costume. Nesse período, as células de defesa do sangue mostraram **menos danos no DNA**, cerca de 17%, e os níveis de luteína e betacaroteno subiram (Gill e colaboradores, *American Journal of Clinical Nutrition*, 2007).",
+        "É um resultado interessante, mas com **limites**. O estudo mediu sinais no sangue, não doença. O efeito foi maior em fumantes, e produtores de agrião ajudaram a pagar a pesquisa.",
+        "O nosso e-book diz que o agrião ajuda o fígado a neutralizar poluentes. **Não encontramos estudo em pessoas que mostre isso** com uma sopa. O que dá para dizer é que ele é uma verdura nutritiva e com pouquíssimas calorias.",
+        "**Quem deve ter cuidado:** o agrião tem bastante vitamina K, que interfere na **varfarina**. Quem usa esse remédio não precisa fugir das folhas, mas deve manter a quantidade parecida toda semana e avisar o médico."
+      ]
+    },
+    {
+      "titulo": "Por que mudamos dois passos do livro",
+      "paragrafos": [
+        "**A água da mandioca vai para o ralo.** A receita original usa a água do cozimento como caldo. Preferimos trocar por água limpa. A mandioca crua tem substâncias que formam cianeto, e parte delas passa para a água da panela. Na mandioca mansa, a de mesa, descascar e cozinhar bem resolve; não há motivo para beber essa água.",
+        "**O agrião ferve por dois minutos.** No livro, ele só murcha no calor. O agrião cresce na água e pode carregar um verme do fígado, a fascíola, quando a água é contaminada. O CDC, órgão de saúde dos Estados Unidos, orienta não comer agrião cru de origem duvidosa e cozinhar bem. Dois minutos de fervura mantêm a cor e dão mais segurança."
+      ]
+    },
+    {
+      "titulo": "Como escolher o agrião e a mandioca",
+      "paragrafos": [
+        "Prefira o agrião de **folhas firmes e verde-escuras**, sem partes amarelas nem cheiro forte. Compre de quem você conhece ou com origem na embalagem, e evite o colhido em brejo ou beira de córrego.",
+        "Na mandioca, a polpa deve ser **branca ou creme, sem riscos escuros**. Peça para o feirante quebrar a ponta: se ela estala, está fresca. A que já vem descascada e congelada funciona muito bem."
+      ]
+    },
+    {
+      "titulo": "Para render a semana",
+      "paragrafos": [
+        "A parte demorada é a mandioca. Cozinhe **um quilo de uma vez**, escorra, tire o fio e amasse ainda quente. Divida em porções de 200 gramas e congele. No dia, a sopa fica pronta em pouco mais de dez minutos.",
+        "Com essa base guardada, dá para variar a folha sem mudar o resto: agrião numa semana, espinafre na outra, couve na seguinte. Assim ninguém enjoa, e a verdura entra no prato sem esforço.",
+        "Para quem tem **dificuldade de engolir**, bata tudo no liquidificador depois de pôr o agrião e passe na peneira, para tirar os fiapos do talo. A sopa deve cair da colher devagar, sem pedaços.",
+        "Quer um almoço mais reforçado? Sirva com ovo cozido picado, lascas de peixe ou uma fatia de queijo branco. A mandioca já faz o papel do pão e do arroz, então não precisa dos três no mesmo prato.",
+        "Se for servir para visitas, guarde algumas folhas de agrião fervidas à parte e ponha por cima só na hora, com um fio de azeite. O contraste do verde com o creme claro abre o apetite."
+      ]
+    }
+  ],
+  "ingredientes": [
+    {
+      "grupo": "Sopa",
+      "itens": [
+        "200 g de mandioca descascada (1 pedaço do tamanho da mão)",
+        "1 maço de agrião lavado (cerca de 150 g)",
+        "1 cebola média picadinha",
+        "1 colher (sopa) de azeite de oliva",
+        "900 ml de água limpa e quente (4 copos e meio)",
+        "1 dente de alho picado (opcional)",
+        "Sal a gosto, com mão leve"
+      ]
+    }
+  ],
+  "modo_preparo": [
+    {
+      "titulo": "Cozinhe a mandioca",
+      "texto": "Corte em pedaços, cubra com bastante água e cozinhe até **desmanchar no garfo**: uns 20 minutos na pressão ou 40 na panela comum. **Jogue fora essa água** e tire o fio do meio."
+    },
+    {
+      "titulo": "Amasse",
+      "texto": "Ainda quente, amasse a mandioca com o garfo. Junte um pouco da água limpa e quente e mexa até virar um creme liso."
+    },
+    {
+      "titulo": "Doure a cebola",
+      "texto": "Aqueça o azeite em fogo médio e doure a cebola por **5 minutos**. Se usar alho, ponha no último minuto."
+    },
+    {
+      "titulo": "Junte tudo",
+      "texto": "Acrescente a mandioca amassada e o resto da água quente. Mexa bem e deixe ferver por **4 minutos**, em fogo baixo."
+    },
+    {
+      "titulo": "Ponha o agrião",
+      "texto": "Rasgue as folhas e os talos finos, junte à panela e ferva por **2 minutos**. Desligue, prove o sal e sirva logo."
+    }
+  ],
+  "dicas": [
+    "Lave o agrião folha por folha em água corrente e deixe 15 minutos numa bacia com água sanitária própria para alimentos, na medida do rótulo. Enxágue.",
+    "Gosta bem lisinho? Bata a mandioca com a água no liquidificador, com a tampa entreaberta para sair o vapor.",
+    "Um ovo cozido ou frango desfiado por cima transforma a sopa em jantar completo.",
+    "Sobrou agrião? Ele brilha na [rabada com agrião](/receitas/rabada-tradicional-cozida-com-agriao-fresco/)."
+  ],
+  "substituicoes": [
+    "**Mandioca:** batata, inhame ou batata-doce.",
+    "**Agrião:** espinafre, couve bem fininha ou rúcula.",
+    "**Cebola:** alho-poró, para um gosto mais suave.",
+    "**Azeite:** qualquer óleo que você já use."
+  ],
+  "erros_comuns": [
+    "**Usar mandioca mal cozida.** Fica empelotada e não é segura. Ela precisa desmanchar.",
+    "**Ferver o agrião por muito tempo.** Ele escurece e amarga.",
+    "**Pôr água fria.** A mandioca forma grumos. Use água quente.",
+    "**Salgar no começo.** O caldo reduz e o sal aparece mais. Acerte no fim."
+  ],
+  "conservacao": [
+    "Na geladeira, em pote fechado, dura até **3 dias**. Ela engrossa bastante: acrescente água quente ao aquecer.",
+    "Para congelar, guarde só o creme de mandioca, por até 2 meses. O agrião entra fresco, na hora de servir."
+  ],
+  "faq": [
+    {
+      "pergunta": "Posso usar mandioca congelada?",
+      "resposta": "Pode, e é prática. Cozinhe direto do congelador até desmanchar e descarte a água."
+    },
+    {
+      "pergunta": "Por que não usar a água da mandioca?",
+      "resposta": "Porque parte das substâncias que formam cianeto passa para ela. Com água limpa, a sopa fica igualmente cremosa e mais segura."
+    },
+    {
+      "pergunta": "Sopa de agrião faz bem para o fígado?",
+      "resposta": "Não há estudo em pessoas que mostre isso. É uma sopa leve e nutritiva, que cabe bem numa alimentação equilibrada."
+    },
+    {
+      "pergunta": "Quem toma varfarina pode comer agrião?",
+      "resposta": "Em geral sim, desde que a quantidade de folhas seja parecida toda semana. Combine com o seu médico."
+    },
+    {
+      "pergunta": "O talo do agrião vai na sopa?",
+      "resposta": "Os finos, sim. Os grossos ficam fibrosos; pique bem miúdo ou guarde para um caldo."
+    }
+  ],
+  "fontes": [
+    "Gill CIR, Haldar S, Boyd LA e colaboradores. Watercress supplementation in diet reduces lymphocyte DNA damage and alters blood antioxidant status in healthy adults. *American Journal of Clinical Nutrition*, 2007.",
+    "Centros de Controle e Prevenção de Doenças dos Estados Unidos (CDC). Orientações sobre a fascíola hepática.",
+    "FAO. Publicações técnicas sobre o processamento da mandioca e a redução do cianeto."
+  ],
+  "video": {}
+}

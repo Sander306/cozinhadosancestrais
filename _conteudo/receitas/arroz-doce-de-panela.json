@@ -1,0 +1,163 @@
+{
+  "slug": "arroz-doce-de-panela",
+  "data": "2027-01-07",
+  "hora": "17:00",
+  "titulo": "Arroz-doce cremoso de panela com canela, igual ao de vó",
+  "titulo_curto": "Arroz-doce de panela",
+  "titulo_seo": "Arroz-doce cremoso de panela com canela",
+  "descricao": "Arroz-doce cremoso feito na panela, com canela e casca de limão, sem leite condensado, e o que um estudo com 7 mil idosos viu sobre leite e fraturas.",
+  "imagem": "/receitas/img/arroz-doce-de-panela/capa.jpg",
+  "imagem_alt": "Tigela de arroz-doce cremoso com canela em pó e canela em pau",
+  "categoria": "doces-da-roca",
+  "ebook": "colecao",
+  "emoji": "🍚",
+  "tags": [
+    "arroz-doce",
+    "arroz-doce cremoso",
+    "arroz-doce de panela",
+    "arroz-doce sem leite condensado",
+    "arroz-doce de vó",
+    "sobremesa com leite"
+  ],
+  "tempo_preparo_min": 5,
+  "tempo_cozimento_min": 45,
+  "rendimento": "6 porções",
+  "dificuldade": "Fácil",
+  "introducao": [
+    "Arroz, leite, açúcar e canela. Com quatro coisas que quase toda casa tem, sai uma sobremesa que **atravessou séculos sem precisar de retoque**.",
+    "Este é o de panela, feito sem pressa e **sem leite condensado**. Quem dá o creme é o amido do próprio arroz, que se solta aos poucos enquanto a gente mexe.",
+    "Serve morno, numa noite fria, ou gelado, depois do almoço. E é macio de comer, o que agrada quem tem dificuldade para mastigar."
+  ],
+  "secoes": [
+    {
+      "titulo": "O que a ciência diz",
+      "paragrafos": [
+        "O melhor ingrediente daqui, para quem já passou dos 60, é o **leite**. Um estudo australiano acompanhou **7.195 moradores de 60 casas de repouso** por dois anos. Metade das casas passou a servir mais leite, iogurte e queijo. Nelas, houve **33% menos fraturas e 11% menos quedas** (Iuliano e colaboradores, *BMJ*, 2021).",
+        "Dois avisos: eram idosos que consumiam pouco cálcio e pouca proteína, e comeram laticínios **todos os dias**. Uma tigela de arroz-doce de vez em quando não faz o mesmo. O número de mortes também não mudou.",
+        "E a **canela**? Ela tem fama de baixar o açúcar do sangue. Uma revisão Cochrane juntou 10 testes, com 577 pessoas com diabetes, e concluiu que **faltam provas** para recomendar a canela com esse fim (Leach e Kumar, 2012). Use pelo perfume, que já é motivo de sobra.",
+        "**Quem deve ter cuidado:** arroz branco com açúcar sobe a glicose depressa. Quem tem diabetes deve tratar como sobremesa, em porção pequena, combinada com o nutricionista. Quem não se dá bem com lactose pode usar leite sem lactose."
+      ]
+    },
+    {
+      "titulo": "Uma sobremesa de muitos povos",
+      "paragrafos": [
+        "O arroz veio da Ásia, e com ele a ideia de cozinhar o grão no leite. Os árabes levaram o costume para a Península Ibérica, e Portugal adotou o doce para valer: lá, ele é servido em travessas, com **desenhos de canela** feitos com a ponta dos dedos.",
+        "No Brasil, chegou com os portugueses e ganhou sotaque. Tem casa que põe coco, cravo, gema de ovo ou rapadura. Em muitas cidades do interior, é prato certo de festa junina, de batizado e de domingo na casa da avó."
+      ]
+    },
+    {
+      "titulo": "Qual arroz dá o creme melhor",
+      "paragrafos": [
+        "O **arroz branco comum**, o agulhinha do dia a dia, funciona bem. O de grão curto, como o arbóreo ou o de culinária japonesa, solta mais amido e deixa tudo ainda mais cremoso.",
+        "O **parboilizado não serve**: ele foi feito para ficar soltinho. O integral dá certo, mas precisa do dobro do tempo na água, antes do leite, e fica com textura mais firme.",
+        "E **não lave o arroz**, ou lave só rapidamente. A água que sai branquinha leva embora o amido que engrossa o doce."
+      ]
+    },
+    {
+      "titulo": "Para servir em dia de festa",
+      "paragrafos": [
+        "Ponha o arroz-doce ainda morno numa **travessa rasa** e alise com as costas da colher. Espere formar uma película fina. Então pegue a canela entre o polegar e o indicador e solte aos poucos, fazendo riscos cruzados, corações ou as iniciais do aniversariante. É assim em muitas casas portuguesas.",
+        "Em copinhos, a receita rende de dez a doze porções pequenas. Essa medida ajuda quem quer **provar sem exagerar**, e cada um se serve sozinho.",
+        "Gosta de contraste? Uma colher de fruta azedinha por cima, como morango picado, manga ou ameixa cozida, corta o doce e deixa a sobremesa mais leve.",
+        "Para quem perdeu peso e precisa comer melhor, vale enriquecer: misture duas colheres de **leite em pó** ao leite quente antes de juntar. Aumenta a proteína e o cálcio, e o creme fica ainda mais encorpado. Combine isso com quem acompanha a saúde da pessoa.",
+        "Faça com calma e com alguém por perto para revezar na colher. São vinte e poucos minutos de conversa ao pé do fogão, e isso também faz parte da receita."
+      ]
+    }
+  ],
+  "ingredientes": [
+    {
+      "grupo": "Arroz-doce",
+      "itens": [
+        "1 xícara (chá) de arroz branco (180 g)",
+        "2 xícaras (chá) de água (480 ml)",
+        "1 litro de leite",
+        "Meia xícara (chá) de açúcar (90 g)",
+        "1 pau de canela",
+        "1 tira de casca de limão, só a parte verde",
+        "1 pitada de sal"
+      ]
+    },
+    {
+      "grupo": "Para servir",
+      "itens": [
+        "Canela em pó a gosto"
+      ]
+    }
+  ],
+  "modo_preparo": [
+    {
+      "titulo": "Cozinhe na água",
+      "texto": "Ponha o arroz, a água, o sal, a canela em pau e a casca de limão numa panela funda. Cozinhe em fogo baixo por **10 minutos**, até quase secar."
+    },
+    {
+      "titulo": "Aqueça o leite",
+      "texto": "Enquanto isso, aqueça o leite em outra panela, sem ferver. Leite quente não interrompe o cozimento."
+    },
+    {
+      "titulo": "Junte aos poucos",
+      "texto": "Acrescente o leite quente em **três ou quatro vezes**, mexendo. Espere engrossar um pouco antes de pôr mais."
+    },
+    {
+      "titulo": "Cozinhe devagar",
+      "texto": "Mantenha o fogo baixo por **25 a 30 minutos**. Mexa sempre, raspando o fundo, até o grão ficar bem macio."
+    },
+    {
+      "titulo": "Adoce no fim",
+      "texto": "Junte o açúcar e mexa por mais **5 minutos**. Desligue quando ainda estiver **um pouco mole**: ele engrossa ao esfriar."
+    },
+    {
+      "titulo": "Sirva",
+      "texto": "Tire a canela em pau e a casca do limão. Ponha em tigelinhas e polvilhe canela."
+    }
+  ],
+  "dicas": [
+    "Panela de fundo grosso é meio caminho andado para não queimar.",
+    "Se engrossar demais depois de frio, junte leite e mexa.",
+    "A casca do limão não pode ter a parte branca, que amarga.",
+    "Para outro doce de panela, experimente a [geleia de maçã sem açúcar](/receitas/geleia-de-maca-com-canela-sem-acucar/)."
+  ],
+  "substituicoes": [
+    "**Leite comum:** leite sem lactose ou metade leite, metade leite de coco.",
+    "**Açúcar branco:** mascavo ou rapadura ralada. Fica moreninho e com gosto de melado, mas continua sendo açúcar.",
+    "**Casca de limão:** casca de laranja ou 2 cravos.",
+    "**Menos doce:** um terço de xícara de açúcar e um punhado de uvas-passas."
+  ],
+  "erros_comuns": [
+    "**Pôr o açúcar no começo.** O grão demora muito mais para amaciar.",
+    "**Fogo alto.** O leite queima no fundo e o gosto passa para tudo.",
+    "**Cozinhar até ficar seco.** Na geladeira, vira um bloco.",
+    "**Usar arroz parboilizado.** Não solta amido e não dá creme."
+  ],
+  "conservacao": [
+    "Não deixe fora da geladeira por mais de **2 horas**: arroz cozido com leite estraga depressa. Guarde em pote raso e tampado por até **4 dias**.",
+    "Não congele. O leite talha e o grão fica esfarelado."
+  ],
+  "faq": [
+    {
+      "pergunta": "Dá para fazer com arroz que sobrou?",
+      "resposta": "Dá, se não tiver alho nem muito sal e estiver bem guardado na geladeira. Pule a etapa da água e vá direto para o leite."
+    },
+    {
+      "pergunta": "Por que o meu ficou duro depois de frio?",
+      "resposta": "Cozinhou demais. Desligue quando ainda parecer mole e acerte com leite na hora de servir."
+    },
+    {
+      "pergunta": "Precisa de leite condensado?",
+      "resposta": "Não. O amido do arroz dá o creme. O leite condensado só deixa mais doce."
+    },
+    {
+      "pergunta": "Quem tem diabetes pode comer?",
+      "resposta": "Com cuidado e em porção pequena. Arroz e açúcar juntos sobem a glicose. Converse com o nutricionista."
+    },
+    {
+      "pergunta": "Serve quente ou frio?",
+      "resposta": "Dos dois jeitos. Morno é mais cremoso; gelado fica mais firme."
+    }
+  ],
+  "fontes": [
+    "Iuliano S, Poon S, Robbins J e colaboradores. Effect of dietary sources of calcium and protein on hip fractures and falls in older adults in residential care: cluster randomised controlled trial. *BMJ*, 2021.",
+    "Leach MJ, Kumar S. Cinnamon for diabetes mellitus. *Cochrane Database of Systematic Reviews*, 2012.",
+    "Luís da Câmara Cascudo, *História da Alimentação no Brasil*, 1967."
+  ],
+  "video": {}
+}

@@ -1,0 +1,156 @@
+{
+  "slug": "pao-de-queijo-mineiro",
+  "data": "2027-01-08",
+  "hora": "17:00",
+  "titulo": "Pão de queijo mineiro com polvilho azedo, do jeito escaldado",
+  "titulo_curto": "Pão de queijo mineiro",
+  "titulo_seo": "Pão de queijo mineiro com polvilho azedo escaldado",
+  "descricao": "Pão de queijo mineiro com polvilho azedo escaldado, crocante por fora e puxa-puxa por dentro, com dica para congelar e o que se sabe sobre queijo.",
+  "imagem": "/receitas/img/pao-de-queijo-mineiro/capa.jpg",
+  "imagem_alt": "Cesta com pães de queijo dourados e um deles partido, mostrando o miolo elástico",
+  "categoria": "paes-e-bolos",
+  "ebook": "colecao",
+  "emoji": "🧀",
+  "tags": [
+    "pão de queijo mineiro",
+    "pão de queijo caseiro",
+    "pão de queijo com polvilho azedo",
+    "pão de queijo escaldado",
+    "pão sem trigo",
+    "receita mineira"
+  ],
+  "tempo_preparo_min": 30,
+  "tempo_cozimento_min": 25,
+  "rendimento": "cerca de 40 unidades pequenas",
+  "dificuldade": "Média",
+  "introducao": [
+    "Casquinha fina, miolo que estica e aquele cheiro de queijo quente que chama a casa inteira para a cozinha. Pão de queijo feito em casa **não se parece com o de pacote**.",
+    "Esta é a receita **escaldada**: o leite e o óleo fervem e caem sobre o polvilho. É o passo que os mineiros não pulam, e o que dá a textura puxa-puxa.",
+    "A receita rende bastante de propósito. Asse o que vai comer hoje e **congele o resto em bolinhas**. Num dia de visita, é só ir do congelador ao forno."
+  ],
+  "secoes": [
+    {
+      "titulo": "O que a ciência diz",
+      "paragrafos": [
+        "Muita gente cortou o queijo por medo do colesterol. Uma revisão juntou testes que compararam **queijo duro com manteiga**, com gordura parecida. O colesterol ruim ficou **cerca de 6,5% mais baixo** com o queijo do que com a manteiga (de Goede e colaboradores, *Nutrition Reviews*, 2015).",
+        "Isso quer dizer que o queijo abaixa o colesterol? **Não.** Quer dizer que ele é melhor que a manteiga. Quando os mesmos pesquisadores olharam a comparação com tofu ou com queijo de gordura modificada, o queijo comum saiu perdendo.",
+        "O queijo também traz **cálcio e proteína**, que fazem falta na mesa de muitos idosos. Traz ainda sal e gordura saturada. Por isso vale a medida: dois ou três pãezinhos, e não a assadeira.",
+        "**Quem deve ter cuidado:** quem tem pressão alta deve escolher queijo menos salgado e reduzir o sal da massa. Quem tem diabetes deve contar a porção, porque o **polvilho é amido puro** e vira glicose depressa.",
+        "O polvilho vem da mandioca e **não tem glúten**. Para quem tem doença celíaca, todos os pacotes precisam trazer \"não contém glúten\", e a cozinha deve estar livre de farinha de trigo."
+      ]
+    },
+    {
+      "titulo": "O pão que nasceu sem trigo",
+      "paragrafos": [
+        "Ninguém sabe a data certa. Conta-se que ele surgiu nas **fazendas de Minas**, entre os séculos 18 e 19, onde faltava trigo e sobravam mandioca, leite e queijo endurecido.",
+        "O polvilho já era feito pelos povos indígenas muito antes disso. Com ele e com as sobras de queijo curado, raladas, as cozinheiras chegaram a um pão que não precisa de fermento. A fama nacional só veio em meados do século 20, quando ele saiu das casas para as lanchonetes."
+      ]
+    },
+    {
+      "titulo": "Azedo ou doce?",
+      "paragrafos": [
+        "Os dois vêm da mesma mandioca. O **polvilho azedo** fermenta antes de secar; por isso cresce mais e deixa o pão leve e aerado. O **doce** não fermenta e dá uma massa mais compacta e macia.",
+        "Só com azedo, o pão fica bem oco. Se preferir mais miolo, use **metade de cada um**. Não troque por goma de tapioca, que já vem úmida e desanda a massa."
+      ]
+    },
+    {
+      "titulo": "Um lanche mais completo",
+      "paragrafos": [
+        "Pão de queijo tem amido, gordura e um pouco de proteína. Faltam **fibra e frescor**. Por isso ele combina com fruta: uma fatia de mamão, uma laranja, uma maçã. O café pode ir junto, sem açúcar ou com pouco.",
+        "Aberto ao meio, vira sanduíche. Recheie com frango desfiado, ovo mexido, tomate com orégano ou uma folha de couve refogada. Com isso, dois pãezinhos já são um café da manhã de respeito.",
+        "Na massa também cabe variação. Duas colheres de **chia ou linhaça**, um punhado de ervas picadas ou uma cenoura cozida e amassada mudam a cor e acrescentam fibra. Se usar cenoura, comece com um ovo a menos, porque ela traz água.",
+        "Para chamar as crianças, faça as bolinhas em mutirão. Elas adoram enrolar, e a massa não tem perigo de faca nem de fogo nessa hora. Só lave bem as mãos depois, porque leva ovo cru, e não deixe provar antes de assar.",
+        "Quem mora sozinho ganha muito com o congelador: asse **três ou quatro por vez**, no forninho elétrico, e tenha sempre pão fresco sem desperdício."
+      ]
+    }
+  ],
+  "ingredientes": [
+    {
+      "grupo": "Massa",
+      "itens": [
+        "500 g de polvilho azedo (cerca de 4 xícaras)",
+        "1 xícara (chá) de leite (240 ml)",
+        "Meia xícara (chá) de óleo (120 ml)",
+        "1 colher (chá) rasa de sal",
+        "2 a 3 ovos",
+        "250 g de queijo meio curado ralado grosso (cerca de 2 xícaras e meia)"
+      ]
+    }
+  ],
+  "modo_preparo": [
+    {
+      "titulo": "Ferva os líquidos",
+      "texto": "Numa panela, leve o leite, o óleo e o sal ao fogo. Desligue assim que **levantar fervura**."
+    },
+    {
+      "titulo": "Escalde o polvilho",
+      "texto": "Ponha o polvilho numa tigela grande e despeje o líquido fervente aos poucos, mexendo com **colher de pau**. Ele fica granulado e esquisito. É assim mesmo."
+    },
+    {
+      "titulo": "Espere amornar",
+      "texto": "Deixe descansar por **15 minutos**. Se a massa estiver quente, ela cozinha os ovos."
+    },
+    {
+      "titulo": "Junte os ovos",
+      "texto": "Amasse com as mãos, desmanchando as bolinhas. Ponha **um ovo de cada vez**. A massa deve ficar lisa, macia e um pouco grudenta. Talvez o terceiro ovo não seja preciso."
+    },
+    {
+      "titulo": "Ponha o queijo",
+      "texto": "Misture o queijo ralado até espalhar por igual. Unte as mãos com óleo e faça bolinhas do tamanho de uma noz grande."
+    },
+    {
+      "titulo": "Asse",
+      "texto": "Ponha na assadeira com espaço entre elas e asse em forno já quente, a **200 °C, por 20 a 25 minutos**, até dourar. Sirva na hora."
+    }
+  ],
+  "dicas": [
+    "Queijo Minas **meio curado** é o clássico. Misturar um pouco de parmesão reforça o gosto.",
+    "Para congelar, leve as bolinhas cruas ao congelador na assadeira. Quando endurecerem, passe para um saco.",
+    "Asse as congeladas **sem descongelar**, com 5 a 8 minutos a mais.",
+    "Não precisa untar a assadeira: a massa já tem gordura."
+  ],
+  "substituicoes": [
+    "**Queijo meio curado:** canastra, parmesão ou metade muçarela, metade parmesão.",
+    "**Leite:** água, para quem evita lactose. O queijo curado tem pouca, mas confira se você tolera.",
+    "**Óleo:** manteiga derretida, na mesma medida. Fica mais saboroso e com mais gordura saturada.",
+    "**Polvilho azedo:** metade azedo, metade doce, para um pão mais denso."
+  ],
+  "erros_comuns": [
+    "**Não deixar ferver o leite.** Sem escaldar, o miolo não estica.",
+    "**Pôr os ovos todos de uma vez.** A massa pode virar creme. Vá testando.",
+    "**Usar queijo fresco demais.** Ele solta água e o pão achata.",
+    "**Abrir o forno cedo.** Ele murcha. Espere pelo menos 15 minutos."
+  ],
+  "conservacao": [
+    "Assado, é bom no dia. No seguinte, aqueça 5 minutos no forno; no micro-ondas ele fica borrachudo.",
+    "Cru e congelado em bolinhas, dura até **3 meses**."
+  ],
+  "faq": [
+    {
+      "pergunta": "Por que o meu pão de queijo não cresceu?",
+      "resposta": "Forno frio, massa muito mole ou polvilho velho. Aqueça bem o forno e confira a validade."
+    },
+    {
+      "pergunta": "Posso usar só polvilho doce?",
+      "resposta": "Pode. Ele fica mais denso, macio e cresce menos."
+    },
+    {
+      "pergunta": "Pão de queijo tem glúten?",
+      "resposta": "Os ingredientes não têm. Quem tem doença celíaca precisa conferir os rótulos e evitar contato com trigo."
+    },
+    {
+      "pergunta": "Dá para fazer na fritadeira elétrica?",
+      "resposta": "Dá. Use 180 °C por 12 a 15 minutos, com espaço entre as bolinhas."
+    },
+    {
+      "pergunta": "Quantos posso comer?",
+      "resposta": "Depende da sua alimentação. Dois ou três pequenos, com uma fruta, já formam um bom lanche."
+    }
+  ],
+  "fontes": [
+    "de Goede J, Geleijnse JM, Ding EL, Soedamah-Muthu SS. Effect of cheese consumption on blood lipids: a systematic review and meta-analysis of randomized controlled trials. *Nutrition Reviews*, 2015.",
+    "National Geographic Brasil. Qual é a origem do pão de queijo?, 2024.",
+    "Tabela Brasileira de Composição de Alimentos (TACO), 4ª edição, NEPA/UNICAMP, 2011."
+  ],
+  "video": {}
+}

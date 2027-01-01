@@ -1,6 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url><loc>https://cozinhadosancestrais.com.br/livros/</loc></url>
+  <url><loc>https://cozinhadosancestrais.com.br/receitas/suco-de-roma-com-manjericao/</loc><lastmod>2027-01-01</lastmod><image:image><image:loc>https://cozinhadosancestrais.com.br/receitas/img/suco-de-roma-com-manjericao/capa.jpg</image:loc></image:image></url>
+  <url><loc>https://cozinhadosancestrais.com.br/receitas/farofa-de-aveia-com-semente-de-girassol/</loc><lastmod>2026-12-31</lastmod><image:image><image:loc>https://cozinhadosancestrais.com.br/receitas/img/farofa-de-aveia-com-semente-de-girassol/capa.jpg</image:loc></image:image></url>
+  <url><loc>https://cozinhadosancestrais.com.br/receitas/ovos-pochados-sobre-cama-de-espinafre/</loc><lastmod>2026-12-31</lastmod><image:image><image:loc>https://cozinhadosancestrais.com.br/receitas/img/ovos-pochados-sobre-cama-de-espinafre/capa.jpg</image:loc></image:image></url>
+  <url><loc>https://cozinhadosancestrais.com.br/receitas/abobora-amassada-no-garfo-com-canela/</loc><lastmod>2026-12-30</lastmod><image:image><image:loc>https://cozinhadosancestrais.com.br/receitas/img/abobora-amassada-no-garfo-com-canela/capa.jpg</image:loc></image:image></url>
+  <url><loc>https://cozinhadosancestrais.com.br/receitas/frango-ensopado-com-quiabo-da-roca/</loc><lastmod>2026-12-30</lastmod><image:image><image:loc>https://cozinhadosancestrais.com.br/receitas/img/frango-ensopado-com-quiabo-da-roca/capa.jpg</image:loc></image:image></url>
+  <url><loc>https://cozinhadosancestrais.com.br/receitas/creme-leve-de-couve-flor-com-salsa/</loc><lastmod>2026-12-29</lastmod><image:image><image:loc>https://cozinhadosancestrais.com.br/receitas/img/creme-leve-de-couve-flor-com-salsa/capa.jpg</image:loc></image:image></url>
+  <url><loc>https://cozinhadosancestrais.com.br/receitas/canja-dourada-de-galinha-caipira-com-alho/</loc><lastmod>2026-12-28</lastmod><image:image><image:loc>https://cozinhadosancestrais.com.br/receitas/img/canja-dourada-de-galinha-caipira-com-alho/capa.jpg</image:loc></image:image></url>
   <url><loc>https://cozinhadosancestrais.com.br/receitas/creme-aveludado-de-abobora-com-erva-doce/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://cozinhadosancestrais.com.br/receitas/img/creme-aveludado-de-abobora-com-erva-doce/capa.jpg</image:loc></image:image></url>
   <url><loc>https://cozinhadosancestrais.com.br/receitas/file-de-peixe-com-crosta-de-nozes/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://cozinhadosancestrais.com.br/receitas/img/file-de-peixe-com-crosta-de-nozes/capa.jpg</image:loc></image:image></url>
   <url><loc>https://cozinhadosancestrais.com.br/receitas/sopa-de-feijao-branco-com-espinafre/</loc><lastmod>2026-12-25</lastmod><image:image><image:loc>https://cozinhadosancestrais.com.br/receitas/img/sopa-de-feijao-branco-com-espinafre/capa.jpg</image:loc></image:image></url>
@@ -23,9 +30,11 @@
   <url><loc>https://cozinhadosancestrais.com.br/receitas/cuscuz-nordestino-de-milho/</loc><lastmod>2026-12-07</lastmod><image:image><image:loc>https://cozinhadosancestrais.com.br/receitas/img/cuscuz-nordestino-de-milho/capa.jpg</image:loc></image:image></url>
   <url><loc>https://cozinhadosancestrais.com.br/receitas/sopa-de-inhame-com-gengibre/</loc><lastmod>2026-12-06</lastmod><image:image><image:loc>https://cozinhadosancestrais.com.br/receitas/img/sopa-de-inhame-com-gengibre/capa.jpg</image:loc></image:image></url>
   <url><loc>https://cozinhadosancestrais.com.br/</loc></url>
+  <url><loc>https://cozinhadosancestrais.com.br/receitas/pagina/2/</loc></url>
   <url><loc>https://cozinhadosancestrais.com.br/receitas/categoria/sopas-e-caldos/</loc></url>
   <url><loc>https://cozinhadosancestrais.com.br/receitas/categoria/pratos-principais/</loc></url>
   <url><loc>https://cozinhadosancestrais.com.br/receitas/categoria/cafe-da-manha/</loc></url>
+  <url><loc>https://cozinhadosancestrais.com.br/receitas/categoria/acompanhamentos/</loc></url>
   <url><loc>https://cozinhadosancestrais.com.br/receitas/categoria/chas-e-bebidas/</loc></url>
   <url><loc>https://cozinhadosancestrais.com.br/receitas/categoria/temperos-e-conservas/</loc></url>
   <url><loc>https://cozinhadosancestrais.com.br/contato/</loc></url>

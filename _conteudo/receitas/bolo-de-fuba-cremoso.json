@@ -1,0 +1,165 @@
+{
+  "slug": "bolo-de-fuba-cremoso",
+  "data": "2027-01-06",
+  "hora": "17:00",
+  "titulo": "Bolo de fubá cremoso de liquidificador, com camada de queijo",
+  "titulo_curto": "Bolo de fubá cremoso",
+  "titulo_seo": "Bolo de fubá cremoso de liquidificador fácil",
+  "descricao": "Bolo de fubá cremoso feito no liquidificador, com uma camada macia de queijo no meio, o segredo da massa líquida e o que há de ferro no fubá de hoje.",
+  "imagem": "/receitas/img/bolo-de-fuba-cremoso/capa.jpg",
+  "imagem_alt": "Pedaços quadrados de bolo de fubá com camada cremosa no meio, num prato de cerâmica",
+  "categoria": "paes-e-bolos",
+  "ebook": "colecao",
+  "emoji": "🌽",
+  "tags": [
+    "bolo de fubá cremoso",
+    "bolo de fubá",
+    "bolo de fubá de liquidificador",
+    "bolo de fubá com queijo",
+    "bolo de vó",
+    "bolo para o café da tarde"
+  ],
+  "tempo_preparo_min": 15,
+  "tempo_cozimento_min": 50,
+  "rendimento": "12 pedaços",
+  "dificuldade": "Fácil",
+  "introducao": [
+    "Café passado na hora e bolo de fubá no meio da tarde: pouca coisa lembra tanto casa de vó. Este é o **cremoso**, com casquinha dourada, massa fofa por cima e um creme de queijo no meio.",
+    "Ele se faz todo no liquidificador. E tem um detalhe que assusta quem faz pela primeira vez: **a massa fica líquida como leite**. Está certo. É isso que forma as camadas.",
+    "Diminuímos um pouco o açúcar das receitas antigas. O milho e o leite já são adocicados, e o queijo fica mais presente."
+  ],
+  "secoes": [
+    {
+      "titulo": "O que a ciência diz",
+      "paragrafos": [
+        "No Brasil, as farinhas de trigo e de milho vendidas no mercado recebem **ferro e ácido fólico** por regra da Anvisa. A norma prevê de **4 a 9 mg de ferro e de 140 a 220 microgramas de ácido fólico em cada 100 gramas**. O ácido fólico entrou nas farinhas por causa da gestação, para reduzir o risco de malformações no bebê. Confira no rótulo do seu fubá, porque o de moinho artesanal pode não ter.",
+        "Isso não faz do bolo um remédio para anemia. Um pedaço leva pouco fubá e bastante açúcar e leite. Anemia pede exame e orientação.",
+        "Sobre o doce, a **Organização Mundial da Saúde** recomenda que o açúcar adicionado fique **abaixo de 10% das calorias do dia**. Para um adulto comum, são cerca de 50 gramas, somando tudo. Um pedaço deste bolo tem cerca de 22 gramas.",
+        "**Quem deve ter cuidado:** quem tem diabetes deve combinar a porção com o nutricionista. O bolo tem leite, ovo, queijo e um pouco de trigo; veja abaixo como trocar."
+      ]
+    },
+    {
+      "titulo": "O milho que virou bolo",
+      "paragrafos": [
+        "O milho já era plantado pelos povos indígenas das Américas muito antes de os portugueses chegarem. Eles comiam o grão assado, em mingau e em bebidas.",
+        "Trigo era caro e difícil por aqui. Com o fubá à mão, as cozinheiras das fazendas adaptaram os bolos europeus ao que havia: milho, ovo, leite, queijo e, mais tarde, açúcar de engenho. Daí nasceu uma família inteira de quitutes, das broas aos bolos de festa junina.",
+        "Cada casa tem sua versão. Há quem ponha erva-doce, coco ou goiabada. A cremosa, com queijo, é muito querida em Minas e no interior de São Paulo."
+      ]
+    },
+    {
+      "titulo": "Por que forma creme no meio",
+      "paragrafos": [
+        "A massa tem muito leite para pouca farinha. No forno, o fubá mais pesado **desce e firma embaixo**. O queijo, os ovos e o leite ficam no meio e viram um creme, parecido com pudim. Por cima, o que sobra de ar e fermento forma a casquinha.",
+        "Por isso três cuidados importam: não engrossar a massa, não abrir o forno antes da hora e **deixar esfriar antes de cortar**. Quente, o creme ainda escorre."
+      ]
+    },
+    {
+      "titulo": "Jeitos de servir e de variar",
+      "paragrafos": [
+        "Com **café coado** é o clássico. Com chá de erva-doce ou de camomila, fica mais leve para o fim do dia. Uma fruta ao lado, como laranja ou mamão, equilibra o doce.",
+        "Para um bolo **romeu e julieta**, espalhe cubinhos pequenos de goiabada passados no fubá sobre a massa, já na forma. Eles afundam um pouco e derretem. Nesse caso, diminua o açúcar para uma xícara.",
+        "Com **coco**, troque um copo do leite por leite de coco e ponha meia xícara de coco ralado junto do queijo. Com **erva-doce**, misture as sementes no fim, sem bater, para não amargar.",
+        "Vai levar para alguém? Asse na véspera. Ele viaja melhor gelado e firme, na própria forma, coberto com um pano limpo. Leve numa bolsa térmica se o caminho for longo, porque leva leite e queijo.",
+        "Se o seu forno queima embaixo, ponha a forma na grade do meio e uma assadeira vazia na grade de baixo. Ela segura o calor direto da chama e o fundo doura por igual."
+      ]
+    }
+  ],
+  "ingredientes": [
+    {
+      "grupo": "Massa",
+      "itens": [
+        "4 xícaras (chá) de leite (960 ml)",
+        "3 ovos",
+        "1 xícara e meia (chá) de açúcar (270 g)",
+        "1 xícara (chá) de fubá mimoso (120 g)",
+        "3 colheres (sopa) de farinha de trigo (30 g)",
+        "2 colheres (sopa) de manteiga (30 g)",
+        "1 xícara (chá) de queijo meio curado ou parmesão ralado (100 g)",
+        "1 pitada de sal",
+        "1 colher (sopa) de fermento em pó"
+      ]
+    },
+    {
+      "grupo": "Para a forma",
+      "itens": [
+        "Manteiga e fubá para untar"
+      ]
+    }
+  ],
+  "modo_preparo": [
+    {
+      "titulo": "Prepare o forno",
+      "texto": "Ligue o forno a **180 °C**. Unte uma forma de uns 20 x 30 cm com manteiga e polvilhe fubá. Não use forma de fundo solto: a massa vaza."
+    },
+    {
+      "titulo": "Bata os líquidos",
+      "texto": "No liquidificador, bata o leite, os ovos, o açúcar, a manteiga e o sal por **1 minuto**."
+    },
+    {
+      "titulo": "Junte os secos",
+      "texto": "Acrescente o fubá, a farinha e o queijo. Bata por mais **1 minuto**. Por último, ponha o fermento e pulse só para misturar."
+    },
+    {
+      "titulo": "Despeje sem medo",
+      "texto": "Vire a massa na forma. Ela é **bem líquida mesmo**. Leve com cuidado ao meio do forno."
+    },
+    {
+      "titulo": "Asse",
+      "texto": "Deixe de **45 a 55 minutos**, até dourar por cima. O centro ainda treme um pouco ao balançar a forma."
+    },
+    {
+      "titulo": "Espere esfriar",
+      "texto": "Deixe descansar por pelo menos **1 hora** antes de cortar. É nesse tempo que o creme firma."
+    }
+  ],
+  "dicas": [
+    "Mexa a massa com uma colher antes de despejar, porque o fubá assenta no fundo do copo.",
+    "Ponha a forma sobre uma assadeira, para o caso de derramar.",
+    "Uma colher (chá) de erva-doce perfuma a casa inteira.",
+    "Gosta de milho no café da manhã? Veja o [cuscuz nordestino](/receitas/cuscuz-nordestino-de-milho/)."
+  ],
+  "substituicoes": [
+    "**Farinha de trigo:** 3 colheres de amido de milho, para uma versão sem trigo. Quem tem doença celíaca deve usar fubá e fermento com \"não contém glúten\" no rótulo.",
+    "**Leite comum:** leite sem lactose, na mesma medida.",
+    "**Queijo:** meia xícara de coco ralado dá um creme diferente, sem queijo.",
+    "**Açúcar:** dá para baixar para 1 xícara; fica menos doce e um pouco menos macio."
+  ],
+  "erros_comuns": [
+    "**Engrossar a massa com mais fubá.** Some o creme, e o bolo fica seco.",
+    "**Abrir o forno antes de 40 minutos.** Ele murcha.",
+    "**Cortar quente.** O meio escorre e parece cru.",
+    "**Usar flocão de cuscuz.** Ele não dissolve. O certo é o fubá fino."
+  ],
+  "conservacao": [
+    "Por levar leite e queijo, guarde na geladeira, coberto, por até **4 dias**. Aqueça o pedaço por alguns segundos antes de servir.",
+    "Dá para congelar em pedaços por 1 mês. O creme perde um pouco da maciez ao descongelar."
+  ],
+  "faq": [
+    {
+      "pergunta": "A massa ficou líquida demais. Errei?",
+      "resposta": "Não. Ela deve ficar rala como leite. É isso que forma a camada cremosa."
+    },
+    {
+      "pergunta": "Posso usar fubá comum?",
+      "resposta": "Pode, desde que seja fino. O mimoso dá a textura mais lisa."
+    },
+    {
+      "pergunta": "Dá para fazer sem queijo?",
+      "resposta": "Dá. O creme fica mais suave. O coco ralado é uma boa troca."
+    },
+    {
+      "pergunta": "Como sei que assou?",
+      "resposta": "A superfície fica dourada e as bordas se soltam. O meio treme de leve e firma ao esfriar. O palito sai úmido mesmo."
+    },
+    {
+      "pergunta": "Quem tem diabetes pode comer?",
+      "resposta": "Um pedaço pequeno, de vez em quando, pode caber. Combine com quem acompanha você."
+    }
+  ],
+  "fontes": [
+    "Agência Nacional de Vigilância Sanitária (Anvisa). Regras de enriquecimento das farinhas de trigo e de milho com ferro e ácido fólico: RDC nº 150, de 2017, e RDC nº 604, de 2022.",
+    "Organização Mundial da Saúde (OMS). Guideline: sugars intake for adults and children, 2015.",
+    "Luís da Câmara Cascudo, *História da Alimentação no Brasil*, 1967."
+  ],
+  "video": {}
+}

@@ -1,0 +1,166 @@
+{
+  "slug": "broa-de-milho-mineira",
+  "data": "2027-01-11",
+  "hora": "17:00",
+  "titulo": "Broa de fubá mineira com erva-doce: rachadinha e oca por dentro",
+  "titulo_curto": "Broa de milho mineira",
+  "titulo_seo": "Broa de fubá mineira com erva-doce, sem fermento",
+  "descricao": "Broa de fubá mineira com erva-doce, rachada por fora e macia por dentro, sem fermento, com a massa cozida na panela e o que se sabe do fubá integral.",
+  "imagem": "/receitas/img/broa-de-milho-mineira/capa.jpg",
+  "imagem_alt": "Broas de fubá redondas e rachadas sobre um pano, com café em xícaras de vidro",
+  "categoria": "paes-e-bolos",
+  "ebook": "colecao",
+  "emoji": "🍞",
+  "tags": [
+    "broa de fubá",
+    "broa de milho",
+    "broa mineira",
+    "broa de fubá com erva-doce",
+    "broa sem fermento",
+    "quitanda mineira"
+  ],
+  "tempo_preparo_min": 25,
+  "tempo_cozimento_min": 35,
+  "rendimento": "16 broas pequenas",
+  "dificuldade": "Média",
+  "introducao": [
+    "Broa boa é **rachada por cima**, moreninha e com cheiro de erva-doce. Por dentro, é úmida e quase oca. Com manteiga e café, não precisa de mais nada.",
+    "Esta não leva fermento. A massa é **cozida na panela**, como a da bomba de padaria, e cresce no forno só com a força do vapor e dos ovos.",
+    "Parece técnica difícil, mas é panela, colher de pau e um pouco de braço. A receita enche uma assadeira."
+  ],
+  "secoes": [
+    {
+      "titulo": "O que a ciência diz",
+      "paragrafos": [
+        "Será que o fubá integral é melhor para o colesterol? Um estudo americano testou três farinhas de milho com **36 adultos de colesterol alto**. Cada um comeu **48 gramas por dia, durante quatro semanas**, de cada tipo. A integral e a refinada **não mudaram** o colesterol ruim. Só a refinada **misturada com farelo de milho** baixou, cerca de 10 mg/dL (*The Journal of Nutrition*, 2024).",
+        "Duas ressalvas: o estudo é **pequeno**, e a indústria de moagem forneceu as farinhas. Ainda assim, ele aponta para a **fibra do farelo**, e não para o milho em si.",
+        "Para aproveitar a ideia em casa, troque 2 colheres de fubá por **farelo de milho ou de aveia**. Não espere efeito de remédio de uma broa no café, que também leva óleo, ovo e açúcar.",
+        "O fubá de mercado costuma ter **ferro e ácido fólico** adicionados, por regra da Anvisa. Confira no rótulo.",
+        "**Quem deve ter cuidado:** quem tem diabetes deve contar a broa como pão e como doce ao mesmo tempo. Ela leva **farinha de trigo**, então não serve para quem tem doença celíaca."
+      ]
+    },
+    {
+      "titulo": "Quitanda, palavra de Minas",
+      "paragrafos": [
+        "Em Minas Gerais, **quitanda** não é só a vendinha de verduras. É o nome de tudo que se assa para o café: broa, biscoito, rosca, bolo. E quem faz é a quitandeira.",
+        "A palavra vem de uma língua africana de Angola, onde queria dizer feira ou tabuleiro. A broa já existia em Portugal, feita de milho, grande e de casca dura. Em Minas, ela **encolheu, ganhou ovos, gordura e erva-doce** e passou a acompanhar o café coado."
+      ]
+    },
+    {
+      "titulo": "Como a broa cresce sem fermento",
+      "paragrafos": [
+        "Quando o fubá e a farinha caem no líquido fervente, o amido **incha e prende água**. Os ovos entram depois e dão liga. No forno quente, a água vira vapor, empurra a massa e deixa o oco no meio.",
+        "Por isso o forno precisa estar **bem quente desde o começo**. E por isso não se abre a porta antes da hora: se o vapor escapa, a broa murcha.",
+        "As rachaduras vêm do fubá seco por fora. A bolinha é rolada no fubá, a casca seca primeiro e estala quando a massa cresce."
+      ]
+    },
+    {
+      "titulo": "O café de quitanda",
+      "paragrafos": [
+        "Mesa de quitanda tem mais de uma coisa, e a broa divide espaço com queijo fresco, biscoito de polvilho, bolo e fruta. Para o dia a dia, **uma broa, uma fatia de queijo branco e uma fruta** formam um lanche equilibrado.",
+        "Ela também aceita recheio. Abra ainda morna e ponha um pedaço de goiabada com queijo, ou doce de leite em camada fina. Para uma versão salgada, corte o açúcar para uma colher, tire a erva-doce e misture **queijo ralado e cheiro-verde** na massa.",
+        "Vai receber gente? Asse de manhã e dê cinco minutos de forno antes de servir. O cheiro faz metade do trabalho.",
+        "Na hora de comprar o fubá, prefira o **mimoso**, bem fino, e olhe a validade. Fubá velho fica com cheiro de ranço e amarga a broa. Em casa, guarde em pote fechado, longe do calor. O de moinho de pedra, que conserva o gérmen, estraga mais depressa: deixe na geladeira.",
+        "E não desanime se a primeira fornada não sair perfeita. Cada forno tem seu jeito. Asse **duas broas de teste** antes de ocupar a assadeira inteira: se murcharem, precisam de mais cinco minutos; se queimarem por baixo, suba a grade."
+      ]
+    }
+  ],
+  "ingredientes": [
+    {
+      "grupo": "Massa",
+      "itens": [
+        "1 xícara (chá) de leite (240 ml)",
+        "1 xícara (chá) de água (240 ml)",
+        "Meia xícara (chá) de óleo (120 ml)",
+        "Meia xícara (chá) de açúcar (90 g)",
+        "1 colher (sopa) de erva-doce em sementes",
+        "1 colher (chá) rasa de sal",
+        "1 xícara e meia (chá) de fubá mimoso (180 g)",
+        "1 xícara (chá) de farinha de trigo (130 g)",
+        "3 a 4 ovos"
+      ]
+    },
+    {
+      "grupo": "Para modelar",
+      "itens": [
+        "Meia xícara de fubá"
+      ]
+    }
+  ],
+  "modo_preparo": [
+    {
+      "titulo": "Ferva os líquidos",
+      "texto": "Numa panela funda, leve ao fogo o leite, a água, o óleo, o açúcar, a erva-doce e o sal, até **ferver**."
+    },
+    {
+      "titulo": "Cozinhe a massa",
+      "texto": "Misture o fubá com a farinha e jogue **de uma vez** na panela. Mexa com força em fogo baixo por **3 a 4 minutos**, até virar uma bola que solta do fundo."
+    },
+    {
+      "titulo": "Deixe esfriar",
+      "texto": "Passe para uma tigela e espere **20 minutos**. Se você aguenta o dedo na massa, está no ponto."
+    },
+    {
+      "titulo": "Junte os ovos",
+      "texto": "Ponha **um de cada vez**, batendo bem. A massa começa talhada e depois fica lisa. Pare quando ela cair da colher **devagar, em bloco**. Às vezes, três ovos bastam."
+    },
+    {
+      "titulo": "Modele",
+      "texto": "Ponha um pouco de fubá numa xícara. Solte ali uma colherada de massa e **gire a xícara** até formar uma bola. Vá pondo na assadeira, com espaço."
+    },
+    {
+      "titulo": "Asse",
+      "texto": "Forno já quente, a **200 °C, por 30 a 35 minutos**, sem abrir antes dos 25. Estão prontas quando ficam rachadas, douradas e **leves na mão**."
+    }
+  ],
+  "dicas": [
+    "A xícara com fubá é o truque das quitandeiras: a mão não gruda e a broa sai redondinha.",
+    "Espere 5 minutos no forno desligado, com a porta entreaberta, para secar por dentro.",
+    "Broa murcha volta à vida com 5 minutos de forno quente.",
+    "Com fubá sobrando, faça o [bolo de fubá cremoso](/receitas/bolo-de-fuba-cremoso/)."
+  ],
+  "substituicoes": [
+    "**Óleo:** manteiga ou banha. A banha é a tradicional, mas tem mais gordura saturada.",
+    "**Leite:** só água, ou leite sem lactose.",
+    "**Erva-doce:** canela em pó ou raspas de laranja.",
+    "**Açúcar:** rapadura ralada, para broas mais morenas."
+  ],
+  "erros_comuns": [
+    "**Pôr os ovos na massa quente.** Eles cozinham e viram grumos.",
+    "**Massa mole demais.** A broa se espalha. Segure o último ovo.",
+    "**Forno morno.** Não cresce nem racha.",
+    "**Tirar cedo.** Se ainda estiver pesada, está crua por dentro e vai murchar."
+  ],
+  "conservacao": [
+    "Em pote fechado, fora da geladeira, dura **2 dias**. Aqueça no forno antes de servir.",
+    "Assadas e frias, congelam por até **2 meses**. Vão direto do congelador ao forno, por 10 minutos."
+  ],
+  "faq": [
+    {
+      "pergunta": "Broa de milho e broa de fubá são iguais?",
+      "resposta": "No dia a dia, sim. O fubá é o milho seco moído bem fino."
+    },
+    {
+      "pergunta": "Por que a minha broa não rachou?",
+      "resposta": "Faltou fubá por fora ou o forno estava frio. Role bem a bolinha e preaqueça por 15 minutos."
+    },
+    {
+      "pergunta": "Posso fazer sem farinha de trigo?",
+      "resposta": "Dá para usar polvilho doce no lugar, mas a textura muda. Para doença celíaca, confira o rótulo de todos os ingredientes."
+    },
+    {
+      "pergunta": "Precisa de batedeira?",
+      "resposta": "Não. A colher de pau resolve. A batedeira só poupa o braço na hora dos ovos."
+    },
+    {
+      "pergunta": "Posso congelar a massa crua?",
+      "resposta": "Não recomendamos. Ela perde força. Congele as broas já assadas."
+    }
+  ],
+  "fontes": [
+    "Estudo clínico cruzado sobre o consumo de farinhas de milho, colesterol e microbiota intestinal em adultos com colesterol elevado (Evaluating the effects of corn flour product consumption on cardiometabolic outcomes and the gut microbiota in adults with elevated cholesterol: a randomized crossover). *The Journal of Nutrition*, 2024.",
+    "Agência Nacional de Vigilância Sanitária (Anvisa). Regras de enriquecimento das farinhas de trigo e de milho com ferro e ácido fólico: RDC nº 150, de 2017, e RDC nº 604, de 2022.",
+    "Luís da Câmara Cascudo, *História da Alimentação no Brasil*, 1967."
+  ],
+  "video": {}
+}

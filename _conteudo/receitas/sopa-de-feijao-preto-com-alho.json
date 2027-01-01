@@ -1,0 +1,163 @@
+{
+  "slug": "sopa-de-feijao-preto-com-alho",
+  "data": "2027-01-08",
+  "hora": "07:00",
+  "titulo": "Sopa de feijão preto com alho e louro, grossa e sem carne",
+  "titulo_curto": "Sopa de feijão preto com alho",
+  "titulo_seo": "Sopa de feijão preto com alho e louro, cremosa",
+  "descricao": "Sopa de feijão preto com alho e louro, grossa e sem carne, pronta em 20 minutos com feijão já cozido, e o que um estudo viu sobre feijão e glicose.",
+  "imagem": "/receitas/img/sopa-de-feijao-preto-com-alho/capa.jpg",
+  "imagem_alt": "Tigela de barro com sopa grossa de feijão preto e salsinha, com uma cabeça de alho ao lado",
+  "categoria": "sopas-e-caldos",
+  "ebook": "vitalidade",
+  "origem": {
+    "numero": 6
+  },
+  "emoji": "🫘",
+  "tags": [
+    "sopa de feijão preto",
+    "caldinho de feijão",
+    "caldo de feijão preto",
+    "sopa de feijão com alho",
+    "sopa sem carne",
+    "feijão preto com louro"
+  ],
+  "tempo_preparo_min": 10,
+  "tempo_cozimento_min": 15,
+  "rendimento": "2 a 3 porções",
+  "dificuldade": "Fácil",
+  "introducao": [
+    "Feijão que sobrou na geladeira vira jantar. Com **alho dourado, louro e a concha trabalhando**, ele se transforma numa sopa escura, grossa e perfumada.",
+    "Não leva carne, bacon nem linguiça. O sabor vem do alho, que precisa dourar devagar, e do próprio caldo do feijão.",
+    "Com o feijão já cozido, são 15 minutos de fogão. É comida simples e barata, que sustenta."
+  ],
+  "secoes": [
+    {
+      "titulo": "O que a ciência diz",
+      "paragrafos": [
+        "Feijão com arroz foi posto à prova em pessoas com **diabetes tipo 2**. Num estudo com **17 participantes de 35 a 70 anos**, a glicose depois de comer **feijão preto com arroz** subiu menos do que depois do arroz sozinho, com a mesma quantidade de carboidrato. A diferença apareceu entre uma hora e meia e duas horas e meia após a refeição (Thompson e colaboradores, *Nutrition Journal*, 2012).",
+        "É um estudo **pequeno**, que olhou uma refeição de cada vez. Ele não mostra o que acontece depois de anos. Mas combina com o que se sabe das fibras: elas deixam a digestão mais lenta.",
+        "O hábito também conta. Uma revisão de **26 testes, com 1.037 pessoas**, viu que comer cerca de **130 gramas de leguminosas cozidas por dia**, mais ou menos uma concha, baixou o colesterol ruim em torno de 7 mg/dL (Ha e colaboradores, *CMAJ*, 2014). É um efeito modesto, que soma com o resto da alimentação.",
+        "O e-book diz que o feijão preto mantém a firmeza dos músculos. **Não há estudo que mostre isso** com o feijão sozinho. Ele tem proteína, sim, e ajuda a compor o dia.",
+        "**Quem deve ter cuidado:** quem tem doença renal e controla potássio ou fósforo precisa de orientação. Quem usa remédio para diabetes não deve mudar a dose por causa da sopa."
+      ]
+    },
+    {
+      "titulo": "O preto do Rio e do Sul",
+      "paragrafos": [
+        "O feijão comum é das Américas e já estava nas roças indígenas. Cada região do Brasil escolheu a sua cor: no Sudeste mineiro e paulista, o carioquinha; no **Rio de Janeiro e em boa parte do Sul, o preto**.",
+        "O caldinho na caneca, com cheiro-verde e uma gota de pimenta, virou abertura de almoço e companhia de feijoada. Esta sopa é prima dele, só que mais grossa, para comer de colher."
+      ]
+    },
+    {
+      "titulo": "Feijão que não pesa",
+      "paragrafos": [
+        "Gases são a queixa mais comum. O que mais ajuda é **deixar o feijão de molho de 8 a 12 horas e jogar fora essa água** antes de cozinhar com água nova. Parte dos açúcares que fermentam no intestino sai no molho.",
+        "O louro perfuma, mas não há prova de que tire os gases. Se você come pouco feijão, comece com meia concha e aumente aos poucos. O intestino se acostuma em algumas semanas.",
+        "E cozinhe sempre até ficar **bem macio**. Feijão cru ou mal cozido tem uma substância que faz mal ao estômago, e a fervura completa resolve."
+      ]
+    },
+    {
+      "titulo": "Como fazer o feijão render",
+      "paragrafos": [
+        "Um quilo de feijão cru vira mais de dois quilos cozidos. Cozinhe tudo no fim de semana, **sem tempero**, e congele em potes de duas xícaras, com o caldo. Cada pote é uma sopa destas, ou o feijão de dois almoços.",
+        "Deixe o tempero para o dia. Assim o mesmo feijão pode ser sopa com louro hoje, tutu amanhã e salada com cebola e cheiro-verde depois.",
+        "Para levar à mesa, pense no que **dá crocância**: cubos de pão torrado no azeite, couve fininha refogada, farofa ou chips de mandioca assada. Um pouco basta.",
+        "Quer transformar em refeição completa? Acrescente arroz. O feijão tem um aminoácido que falta no arroz, e o arroz tem outro que falta no feijão. Juntos, no mesmo dia, formam uma **proteína melhor**. É a dupla brasileira funcionando.",
+        "Em noite fria, sirva em caneca, com uma gota de pimenta para quem gosta. Em dia quente, faça mais ralo e coma morno, com bastante limão. E, se alguém em casa não pode com muito sal, tempere com alho, limão e ervas e deixe o saleiro na mesa."
+      ]
+    }
+  ],
+  "ingredientes": [
+    {
+      "grupo": "Sopa",
+      "itens": [
+        "2 xícaras (chá) de feijão preto cozido, com o caldo grosso (cerca de 500 g)",
+        "4 dentes de alho amassados",
+        "2 folhas de louro secas",
+        "1 colher (sopa) de azeite de oliva",
+        "1 copo de água quente (200 ml), se precisar afinar",
+        "Sal a gosto"
+      ]
+    },
+    {
+      "grupo": "Para servir",
+      "itens": [
+        "Cheiro-verde picado",
+        "Gotas de limão (opcional)"
+      ]
+    }
+  ],
+  "modo_preparo": [
+    {
+      "titulo": "Perfume o azeite",
+      "texto": "Aqueça o azeite em **fogo baixo** com o alho e o louro. Mexa por 2 a 3 minutos, até o alho ficar **dourado claro**."
+    },
+    {
+      "titulo": "Junte o feijão",
+      "texto": "Acrescente o feijão com o caldo. Cuidado com os respingos. Misture bem."
+    },
+    {
+      "titulo": "Amasse uma parte",
+      "texto": "Com as costas da concha, amasse **metade dos grãos** contra a parede da panela. É isso que engrossa."
+    },
+    {
+      "titulo": "Deixe apurar",
+      "texto": "Cozinhe em fogo baixo por **8 a 10 minutos**, mexendo. Se ficar grossa demais, junte água quente aos poucos."
+    },
+    {
+      "titulo": "Finalize",
+      "texto": "Tire as folhas de louro, prove o sal e sirva com cheiro-verde e limão."
+    }
+  ],
+  "dicas": [
+    "Quer bem lisa? Bata no liquidificador e passe na peneira. Fica ótima para quem tem dificuldade de mastigar.",
+    "O limão na hora de comer ajuda o corpo a aproveitar o ferro do feijão.",
+    "Um ovo cozido ou uma fatia de queijo branco aumenta a proteína.",
+    "Com feijão de outra cor, veja o [caldo de feijão com couve](/receitas/caldo-de-feijao-com-couve/)."
+  ],
+  "substituicoes": [
+    "**Feijão preto:** carioca, vermelho ou fradinho.",
+    "**Azeite:** óleo comum. O livro também sugere banha; use pouco, porque tem mais gordura saturada.",
+    "**Alho:** alho-poró ou cebola, se o alho incomodar.",
+    "**Feijão caseiro:** feijão em lata, escorrido e enxaguado para tirar parte do sal, com água quente no lugar do caldo."
+  ],
+  "erros_comuns": [
+    "**Queimar o alho.** Ele amarga a panela inteira. Fogo baixo.",
+    "**Esquecer o louro na sopa.** A folha é dura e pode engasgar. Conte quantas pôs e tire todas.",
+    "**Salgar sem provar.** O feijão já vem temperado.",
+    "**Usar água fria.** Esfria tudo e a sopa demora a encorpar."
+  ],
+  "conservacao": [
+    "Na geladeira, em pote fechado, dura até **3 dias**. Aqueça até ferver.",
+    "No congelador, dura 3 meses. Congele em porções, sem o cheiro-verde, e deixe espaço no pote."
+  ],
+  "faq": [
+    {
+      "pergunta": "Posso fazer com feijão recém-cozido?",
+      "resposta": "Pode, e fica ótimo. Cozinhe o feijão de molho por uns 25 minutos na pressão, com água nova, até ficar macio."
+    },
+    {
+      "pergunta": "Como engrossar sem farinha?",
+      "resposta": "Amasse mais grãos e deixe apurar destampado. O próprio feijão engrossa."
+    },
+    {
+      "pergunta": "Feijão preto é mais forte que o carioca?",
+      "resposta": "Os dois são parecidos em proteína, fibra e ferro. O preto tem mais pigmentos na casca."
+    },
+    {
+      "pergunta": "Quem tem diabetes pode comer?",
+      "resposta": "Em geral, feijão é uma boa escolha, porque tem fibra. Conte o carboidrato e siga a orientação que você já recebe."
+    },
+    {
+      "pergunta": "Dá gases?",
+      "resposta": "Pode dar. Deixe de molho, jogue a água fora e comece com porções pequenas."
+    }
+  ],
+  "fontes": [
+    "Thompson SV, Winham DM, Hutchins AM. Bean and rice meals reduce postprandial glycemic response in adults with type 2 diabetes: a cross-over study. *Nutrition Journal*, 2012.",
+    "Ha V, Sievenpiper JL, de Souza RJ e colaboradores. Effect of dietary pulse intake on established therapeutic lipid targets for cardiovascular risk reduction: a systematic review and meta-analysis. *CMAJ*, 2014.",
+    "Embrapa Arroz e Feijão, publicações sobre a origem e o cultivo do feijão comum no Brasil."
+  ],
+  "video": {}
+}

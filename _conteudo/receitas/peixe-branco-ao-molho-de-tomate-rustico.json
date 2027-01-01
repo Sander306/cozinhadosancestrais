@@ -1,0 +1,162 @@
+{
+  "slug": "peixe-branco-ao-molho-de-tomate-rustico",
+  "data": "2027-01-07",
+  "hora": "07:00",
+  "titulo": "Peixe ao molho de tomate de panela: filé macio em 25 minutos",
+  "titulo_curto": "Peixe ao molho de tomate",
+  "titulo_seo": "Peixe ao molho de tomate de panela, macio e fácil",
+  "descricao": "Peixe branco cozido no molho de tomate com pimentão, numa panela só e em 25 minutos, e por que o azeite ajuda o corpo a aproveitar melhor o tomate.",
+  "imagem": "/receitas/img/peixe-branco-ao-molho-de-tomate-rustico/capa.jpg",
+  "imagem_alt": "Filés de peixe branco sobre molho de tomate com pimentão amarelo e manjericão",
+  "categoria": "pratos-principais",
+  "ebook": "coracao",
+  "origem": {
+    "numero": 14
+  },
+  "emoji": "🐟",
+  "tags": [
+    "peixe ao molho de tomate",
+    "peixe de panela",
+    "tilápia ao molho de tomate",
+    "pescada ao molho",
+    "filé de peixe com tomate",
+    "receita de peixe fácil"
+  ],
+  "tempo_preparo_min": 10,
+  "tempo_cozimento_min": 15,
+  "rendimento": "4 porções",
+  "dificuldade": "Fácil",
+  "introducao": [
+    "Peixe de panela resolve o almoço sem fritura, sem forno e sem cheiro forte pela casa. Aqui, o filé cozinha **no vapor do próprio molho**, feito com tomate maduro, pimentão e azeite.",
+    "O segredo cabe numa frase: **o molho demora, o peixe não**. Primeiro o tomate apura até engrossar. Só então entram os filés, por menos de dez minutos.",
+    "Sai uma comida colorida, macia de mastigar e com bastante molho para regar o arroz."
+  ],
+  "secoes": [
+    {
+      "titulo": "O que a ciência diz",
+      "paragrafos": [
+        "O vermelho do tomate vem do **licopeno**. Num estudo pequeno, pessoas saudáveis comeram, uma vez por dia, tomate picado e cozido. Nas **11 que receberam o tomate feito com azeite**, o principal tipo de licopeno no sangue subiu **82%**. Nas 12 que comeram o tomate sem azeite, ele quase não mudou (Fielding e colaboradores, *Asia Pacific Journal of Clinical Nutrition*, 2005).",
+        "Ou seja: o refogado de tomate com azeite, das nossas cozinhas, ajuda o corpo a aproveitar o licopeno. O e-book fala em \"quatro vezes mais\"; **não encontramos esse número** e preferimos ficar com o do estudo.",
+        "E isso protege o coração? **Ainda não dá para afirmar.** As revisões que juntam os testes com tomate e licopeno trazem resultados que não combinam entre si.",
+        "Com o peixe, a evidência é mais firme. A **Associação Americana do Coração** recomenda uma a duas refeições de peixe por semana, de preferência no lugar de carnes gordurosas (Rimm e colaboradores, *Circulation*, 2018). Os peixes brancos têm menos ômega-3 que a sardinha, mas são magros e boa fonte de proteína.",
+        "**Quem deve ter cuidado:** o tomate é ácido e pode piorar a azia em algumas pessoas. Quem controla potássio por problema nos rins deve perguntar ao médico."
+      ]
+    },
+    {
+      "titulo": "O tomate que atravessou o mar",
+      "paragrafos": [
+        "O tomate é nosso vizinho: nasceu na **América do Sul**, foi domesticado mais ao norte, no México, e só depois chegou à Europa nos navios espanhóis. Por muito tempo foi planta de enfeite, e muita gente achava que era venenoso.",
+        "Voltou ao Brasil com força na bagagem dos imigrantes italianos, já na forma de molho. O peixe ensopado com tomate e pimentão, feito na costa inteira, junta essas histórias numa panela."
+      ]
+    },
+    {
+      "titulo": "Qual peixe comprar",
+      "paragrafos": [
+        "**Tilápia** é fácil de achar, tem gosto suave e quase não tem espinha. **Pescada** é mais delicada e desmancha com facilidade. **Merluza** costuma ser a mais barata, mas solta mais água.",
+        "No balcão, o filé deve estar firme, brilhante e **sem cheiro forte**. Se comprar congelado, descongele na geladeira, de um dia para o outro, e seque bem com papel antes de cozinhar.",
+        "Mesmo no filé, passe o dedo procurando espinhas. Para quem tem dificuldade de mastigar ou engolir, esse cuidado vale em dobro."
+      ]
+    },
+    {
+      "titulo": "Um molho, três refeições",
+      "paragrafos": [
+        "Este molho é coringa. Faça **o dobro**, tire metade antes de pôr o peixe e guarde. No dia seguinte, ele vira outra comida sem parecer repetição.",
+        "**Com ovos:** aqueça o molho, abra covinhas com a colher e quebre os ovos dentro. Tampe por 6 a 8 minutos, até a clara e a gema ficarem firmes. É um jantar barato e rápido.",
+        "**Com macarrão:** junte o molho, um pouco da água do cozimento e sobras do peixe em lascas. Finalize com manjericão.",
+        "**Com feijão-branco ou grão-de-bico:** misture uma xícara do grão cozido ao molho e sirva com arroz. Dá um prato sem carne que sustenta.",
+        "Para quem usa dentadura ou mastiga com dificuldade, corte o pimentão bem miúdo e cozinhe por mais tempo, até quase desmanchar. O peixe já é macio por natureza. Sirva com purê ou arroz mais molhadinho, e regue tudo com o caldo da panela."
+      ]
+    }
+  ],
+  "ingredientes": [
+    {
+      "grupo": "Peixe e molho",
+      "itens": [
+        "500 g de filés de peixe branco (tilápia ou pescada)",
+        "4 tomates bem maduros picados, com pele e semente (cerca de 500 g)",
+        "1 pimentão amarelo em fatias finas",
+        "2 colheres (sopa) de azeite de oliva",
+        "1 ramo de manjericão fresco",
+        "2 dentes de alho picados (opcional)",
+        "Suco de meio limão",
+        "Sal e pimenta-do-reino a gosto"
+      ]
+    }
+  ],
+  "modo_preparo": [
+    {
+      "titulo": "Tempere o peixe",
+      "texto": "Seque os filés, tempere com o limão e **uma pitada de sal** e deixe na geladeira enquanto faz o molho."
+    },
+    {
+      "titulo": "Comece o molho",
+      "texto": "Aqueça o azeite em fogo médio, numa panela larga. Refogue o alho por 1 minuto e junte o pimentão. Mexa por **3 minutos**."
+    },
+    {
+      "titulo": "Apure o tomate",
+      "texto": "Junte os tomates e cozinhe por **10 minutos**, amassando com a colher, até virar um molho grosso. Se secar, ponha meio copo de água."
+    },
+    {
+      "titulo": "Deite os filés",
+      "texto": "Acomode o peixe sobre o molho, sem empilhar. Regue com um pouco do molho por cima."
+    },
+    {
+      "titulo": "Tampe e espere",
+      "texto": "Cozinhe em fogo baixo por **8 a 10 minutos**, sem mexer. Está pronto quando a carne fica branca e **se solta em lascas** com o garfo."
+    },
+    {
+      "titulo": "Finalize",
+      "texto": "Desligue, rasgue o manjericão por cima e sirva na própria panela."
+    }
+  ],
+  "dicas": [
+    "Tomate pálido? Junte uma pitada de açúcar ou uma colher (sopa) de extrato.",
+    "Use panela larga. Filé empilhado cozinha desigual.",
+    "Para servir, levante com espátula, não com garfo, para não quebrar.",
+    "Prefere sem molho? Veja o [peixe no vapor com alho-poró](/receitas/peixe-branco-no-vapor-com-alho-poro/)."
+  ],
+  "substituicoes": [
+    "**Tomate fresco:** 1 lata de tomate pelado, sem sal.",
+    "**Pimentão:** abobrinha ou cenoura ralada, para quem acha pimentão pesado.",
+    "**Manjericão:** salsa, cebolinha ou coentro.",
+    "**Peixe branco:** postas de cação ou de outro peixe firme, com 5 minutos a mais."
+  ],
+  "erros_comuns": [
+    "**Pôr o peixe no molho ralo.** Ele cozinha na água e fica sem gosto.",
+    "**Mexer depois que o peixe entra.** O filé desmancha.",
+    "**Cozinhar demais.** Passou de 10 minutos, resseca.",
+    "**Deixar o peixe muito tempo no limão.** O ácido endurece a carne. Quinze minutos bastam."
+  ],
+  "conservacao": [
+    "Na geladeira, em pote fechado, dura até **2 dias**. Aqueça em fogo baixo, com um fio de água.",
+    "O molho sozinho congela bem por 3 meses. Faça em dobro: no dia, é só pôr o peixe fresco."
+  ],
+  "faq": [
+    {
+      "pergunta": "Preciso tirar a pele e a semente do tomate?",
+      "resposta": "Não. Elas encorpam o molho. Tire se a pele incomodar na hora de mastigar."
+    },
+    {
+      "pergunta": "Posso usar peixe congelado?",
+      "resposta": "Pode. Descongele na geladeira e seque bem, para o molho não aguar."
+    },
+    {
+      "pergunta": "Como sei que o peixe cozinhou?",
+      "resposta": "A carne deixa de ser transparente e se separa em lascas quando você encosta o garfo."
+    },
+    {
+      "pergunta": "O que servir junto?",
+      "resposta": "Arroz, purê de mandioca ou cuscuz, que aproveitam o molho. Uma salada verde completa."
+    },
+    {
+      "pergunta": "Quem tem azia pode comer?",
+      "resposta": "Depende da pessoa. Se o tomate costuma incomodar, diminua o molho ou prefira o peixe no vapor."
+    }
+  ],
+  "fontes": [
+    "Fielding JM, Rowley KG, Cooper P, O'Dea K. Increases in plasma lycopene concentration after consumption of tomatoes cooked with olive oil. *Asia Pacific Journal of Clinical Nutrition*, 2005.",
+    "Rimm EB, Appel LJ, Chiuve SE e colaboradores. Seafood long-chain n-3 polyunsaturated fatty acids and cardiovascular disease: a science advisory from the American Heart Association. *Circulation*, 2018.",
+    "Tabela Brasileira de Composição de Alimentos (TACO), 4ª edição, NEPA/UNICAMP, 2011."
+  ],
+  "video": {}
+}

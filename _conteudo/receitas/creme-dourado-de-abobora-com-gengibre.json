@@ -1,0 +1,162 @@
+{
+  "slug": "creme-dourado-de-abobora-com-gengibre",
+  "data": "2027-01-09",
+  "hora": "17:00",
+  "titulo": "Creme de abóbora com gengibre: cinco ingredientes, sem creme de leite",
+  "titulo_curto": "Creme de abóbora com gengibre",
+  "titulo_seo": "Creme de abóbora com gengibre, leve e sem leite",
+  "descricao": "Creme de abóbora com gengibre fresco, feito com cinco ingredientes e sem creme de leite, e o que um teste com 44 pessoas viu sobre gengibre e fígado.",
+  "imagem": "/receitas/img/creme-dourado-de-abobora-com-gengibre/capa.jpg",
+  "imagem_alt": "Tigela de creme de abóbora bem laranja, com gengibre fresco e sementes ao lado",
+  "categoria": "sopas-e-caldos",
+  "ebook": "figado",
+  "origem": {
+    "numero": 9
+  },
+  "emoji": "🎃",
+  "tags": [
+    "creme de abóbora com gengibre",
+    "sopa de abóbora com gengibre",
+    "sopa de abóbora cabotiá",
+    "creme de abóbora sem leite",
+    "sopa leve para o jantar",
+    "abóbora moranga"
+  ],
+  "tempo_preparo_min": 15,
+  "tempo_cozimento_min": 25,
+  "rendimento": "3 porções",
+  "dificuldade": "Fácil",
+  "introducao": [
+    "A abóbora é doce, o gengibre é ardido. Um acerta o outro. O resultado é um creme **bem laranja, aveludado e com um calorzinho no fim**.",
+    "São cinco ingredientes e uma panela. A abóbora cozida já tem textura de creme, então não falta leite, farinha nem batata.",
+    "É um jantar leve para noites frescas. Com um pedaço de pão ou um pouco de frango desfiado, sustenta."
+  ],
+  "secoes": [
+    {
+      "titulo": "O que a ciência diz",
+      "paragrafos": [
+        "O e-book liga o gengibre à proteção do fígado, e existe um teste sobre isso. **44 pessoas com gordura no fígado** tomaram **2 gramas de gengibre em cápsula por dia**, ou cápsulas sem efeito, durante 12 semanas. Quem tomou gengibre teve melhora em alguns exames, como a enzima ALT e o grau de gordura. Outros, como a fibrose, **não mudaram** (Rahimlou e colaboradores, *Hepatitis Monthly*, 2016).",
+        "É um estudo **pequeno, e com cápsula**. Uma revisão de 2023 só achou **quatro testes, com 177 pessoas**, e lembrou que o benefício ainda não está bem estabelecido (Zhou e colaboradores, *African Health Sciences*). Uma tigela de creme não é tratamento.",
+        "O que mais ajuda quem tem gordura no fígado é perder peso quando é preciso, mexer o corpo e reduzir açúcar e álcool. Um jantar de legumes, com pouca gordura, **cabe bem nesse plano**.",
+        "A abóbora madura traz **betacaroteno**, que o corpo transforma em vitamina A. Ele precisa de um pouco de gordura para ser absorvido, e aí entra o azeite.",
+        "**Quem deve ter cuidado:** quem toma anticoagulante deve avisar o médico antes de usar gengibre todo dia em grande quantidade. Ele também pode dar azia em algumas pessoas; comece com metade."
+      ]
+    },
+    {
+      "titulo": "Uma raiz viajante numa fruta da terra",
+      "paragrafos": [
+        "A abóbora é das Américas e já era plantada pelos indígenas junto com o milho e o feijão. O gengibre veio de longe, da **Ásia**, e chegou ao Brasil nos tempos da colônia.",
+        "Por aqui ele ficou famoso no quentão das festas juninas e nos xaropes caseiros. No Espírito Santo, que é um grande produtor, aparece em doces, biscoitos e caldos."
+      ]
+    },
+    {
+      "titulo": "Cabotiá ou moranga",
+      "paragrafos": [
+        "A **cabotiá**, a japonesa de casca verde-escura, tem polpa seca e doce. Dá o creme mais grosso. A **moranga**, de gomos alaranjados, tem mais água; use menos líquido e deixe apurar.",
+        "A casca da cabotiá é dura. Para não se machucar, leve a abóbora inteira ao micro-ondas por **3 minutos**, com alguns furos, ou compre já cortada. Cozinhe com a casca e retire depois, com a colher: fica muito mais fácil.",
+        "Guarde as sementes: lavadas, secas e torradas na frigideira, viram um petisco para pôr por cima do creme."
+      ]
+    },
+    {
+      "titulo": "Do simples ao jantar completo",
+      "paragrafos": [
+        "Sozinho, o creme é leve demais para algumas pessoas e logo volta a fome. O que falta é **proteína**. Escolha uma: frango desfiado, ovo cozido picado, queijo branco em cubos, grão-de-bico ou lentilha.",
+        "Falta também algo para mastigar, que ajuda a comer devagar. As sementes da própria abóbora, torradas, resolvem. Pão torrado em cubinhos e couve crocante de forno também.",
+        "Para quem está **doente, sem apetite ou com a boca sensível**, faça mais ralo, passe na peneira e sirva morno, com pouco gengibre. Em caneca, fica mais fácil de segurar do que no prato.",
+        "Abóbora inteira e sem machucado dura semanas num canto fresco e seco da cozinha. Depois de cortada, tire as sementes, embrulhe e use em até **4 ou 5 dias** de geladeira. Se for demais, corte em cubos e congele crua: ela vai direto para a panela.",
+        "O creme que sobra pode mudar de vida. Mais grosso, vira **purê** para acompanhar carne. Mais ralo, vira molho de macarrão, com um pouco de queijo e noz-moscada. E rende recheio de escondidinho, com carne moída ou frango."
+      ]
+    }
+  ],
+  "ingredientes": [
+    {
+      "grupo": "Creme",
+      "itens": [
+        "400 g de abóbora cabotiá ou moranga em cubos, sem casca",
+        "1 colher (sopa) de gengibre fresco ralado",
+        "1 cebola pequena picada",
+        "1 colher (sobremesa) de azeite de oliva",
+        "750 ml de água fervente (pouco menos de 4 copos)",
+        "Sal a gosto"
+      ]
+    },
+    {
+      "grupo": "Para servir",
+      "itens": [
+        "Salsinha e sementes de abóbora torradas (opcional)"
+      ]
+    }
+  ],
+  "modo_preparo": [
+    {
+      "titulo": "Refogue a base",
+      "texto": "Aqueça o azeite em fogo médio e refogue a cebola por **4 minutos**. Junte o gengibre e mexa por mais **1 minuto**, até perfumar."
+    },
+    {
+      "titulo": "Ponha a abóbora",
+      "texto": "Acrescente os cubos e uma pitada de sal. Mexa por 2 minutos, para pegar gosto."
+    },
+    {
+      "titulo": "Cozinhe",
+      "texto": "Cubra com a água fervente, tampe e cozinhe por **18 a 20 minutos**, até a abóbora desmanchar com o garfo."
+    },
+    {
+      "titulo": "Faça o creme",
+      "texto": "Amasse na própria panela ou bata no liquidificador com a tampa entreaberta e um pano por cima, por causa do vapor."
+    },
+    {
+      "titulo": "Acerte o ponto",
+      "texto": "Ficou ralo? Cozinhe destampado por 5 minutos. Ficou grosso? Junte água quente. Prove o sal e sirva."
+    }
+  ],
+  "dicas": [
+    "Rale o gengibre no lado fino do ralador e esprema com a mão: o suco dá o gosto sem os fiapos.",
+    "Não gosta de ardido? Ponha uma fatia inteira e retire antes de bater.",
+    "Assar a abóbora por 30 minutos, em vez de cozinhar, deixa o sabor mais forte.",
+    "Prefere mais suave? Veja o [creme de abóbora com erva-doce](/receitas/creme-aveludado-de-abobora-com-erva-doce/)."
+  ],
+  "substituicoes": [
+    "**Abóbora:** cenoura ou batata-doce alaranjada.",
+    "**Gengibre fresco:** meia colher (chá) de gengibre em pó.",
+    "**Água:** caldo de legumes caseiro. O de cubinho tem muito sal.",
+    "**Mais cremoso:** 2 colheres de leite de coco no final."
+  ],
+  "erros_comuns": [
+    "**Queimar o gengibre.** Ele amarga. Um minuto basta.",
+    "**Água demais.** Cubra só até a altura da abóbora e acrescente depois.",
+    "**Encher o copo do liquidificador com creme quente.** O vapor estoura a tampa. Bata em partes.",
+    "**Exagerar no gengibre.** O gosto cresce de um dia para o outro."
+  ],
+  "conservacao": [
+    "Na geladeira, em pote fechado, dura até **3 dias**.",
+    "No congelador, dura 3 meses. Ao descongelar, ele separa um pouco de água; mexa bem ao aquecer."
+  ],
+  "faq": [
+    {
+      "pergunta": "Precisa descascar o gengibre?",
+      "resposta": "Se a casca estiver fina e limpa, basta lavar bem. Se estiver grossa, raspe com a colher."
+    },
+    {
+      "pergunta": "Creme de abóbora engorda?",
+      "resposta": "Este leva pouco azeite e nenhum creme de leite, então é leve. O que muda a conta é o que vai junto."
+    },
+    {
+      "pergunta": "Gengibre faz bem para quem tem gordura no fígado?",
+      "resposta": "Um teste pequeno com cápsulas viu melhora em alguns exames, mas as provas ainda são fracas. Não troque a orientação do médico."
+    },
+    {
+      "pergunta": "Gengibre aumenta a pressão?",
+      "resposta": "Não há boa prova disso com a quantidade da comida. Quem usa remédio de pressão ou anticoagulante deve evitar grandes doses."
+    },
+    {
+      "pergunta": "Posso fazer com abóbora congelada?",
+      "resposta": "Pode. Ponha direto na panela e use um pouco menos de água."
+    }
+  ],
+  "fontes": [
+    "Rahimlou M, Yari Z, Hekmatdoost A e colaboradores. Ginger supplementation in nonalcoholic fatty liver disease: a randomized, double-blind, placebo-controlled pilot study. *Hepatitis Monthly*, 2016.",
+    "Zhou Q, Peng Y, Chen F, Dai J. Ginger supplementation for the treatment of non-alcoholic fatty liver disease: a meta-analysis of randomized controlled trials. *African Health Sciences*, 2023.",
+    "Tabela Brasileira de Composição de Alimentos (TACO), 4ª edição, NEPA/UNICAMP, 2011."
+  ],
+  "video": {}
+}

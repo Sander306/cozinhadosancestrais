@@ -1,0 +1,165 @@
+{
+  "slug": "caldo-de-frango-com-aveia-e-cebolinha",
+  "data": "2027-01-12",
+  "hora": "07:00",
+  "titulo": "Caldo de frango com aveia: cremoso, leve e pronto em 15 minutos",
+  "titulo_curto": "Caldo de frango com aveia",
+  "titulo_seo": "Caldo de frango com aveia, cremoso e leve",
+  "descricao": "Caldo de frango com aveia e alho-poró, cremoso sem farinha nem creme de leite, pronto em 15 minutos, e o que os estudos viram sobre fibras e azia.",
+  "imagem": "/receitas/img/caldo-de-frango-com-aveia-e-cebolinha/capa.jpg",
+  "imagem_alt": "Tigela de caldo cremoso com frango desfiado e cebolinha verde picada por cima",
+  "categoria": "sopas-e-caldos",
+  "ebook": "estomago",
+  "origem": {
+    "numero": 10
+  },
+  "emoji": "🍲",
+  "tags": [
+    "caldo de frango com aveia",
+    "sopa de aveia salgada",
+    "caldo de frango cremoso",
+    "sopa leve para o jantar",
+    "sopa de frango com alho-poró",
+    "aveia salgada"
+  ],
+  "tempo_preparo_min": 10,
+  "tempo_cozimento_min": 12,
+  "rendimento": "4 porções",
+  "dificuldade": "Fácil",
+  "introducao": [
+    "Aveia não é só para mingau. No caldo salgado, ela **some e deixa só a cremosidade**, como se tivesse creme de leite, mas sem ter.",
+    "Com frango já desfiado, este caldo fica pronto em **15 minutos**. É a comida certa para a noite em que se chega cansado, ou para quem está sem muita vontade de mastigar.",
+    "O alho-poró dá um gosto suave de cebola, mais delicado. E a cebolinha entra no fim, para a cor."
+  ],
+  "secoes": [
+    {
+      "titulo": "O que a ciência diz",
+      "paragrafos": [
+        "O e-book diz que a aveia \"trava o refluxo\". **Não encontramos estudo que mostre isso com aveia.** Há uma pista com outra fibra, o *psyllium*: 30 pessoas com azia, que comiam pouca fibra, tomaram 15 gramas por dia durante dez dias. No começo, **93% sentiam queimação; no fim, 40%** (Morozov e colaboradores, *World Journal of Gastroenterology*, 2018).",
+        "É interessante, mas **frágil**: poucas pessoas, poucos dias e nenhum grupo de comparação. Não dá para dizer o mesmo de um prato de caldo.",
+        "Onde a aveia tem boa prova é no **colesterol**. Uma análise de **28 testes** viu que **3 gramas por dia de beta-glucana**, a fibra da aveia, baixam o colesterol ruim em torno de 10 mg/dL (Whitehead e colaboradores, *American Journal of Clinical Nutrition*, 2014). Para chegar lá, são umas 6 colheres de farelo ou uma tigela de aveia, **todo dia**. Uma porção deste caldo tem bem menos.",
+        "O **frango** traz proteína, que ajuda a manter os músculos com a idade, principalmente junto com exercício.",
+        "**Quem deve ter cuidado:** quem tem doença celíaca precisa de aveia com \"não contém glúten\" no rótulo. Azia mais de duas vezes por semana, dor para engolir ou perda de peso sem motivo pedem **consulta médica**."
+      ]
+    },
+    {
+      "titulo": "A aveia que veio do frio",
+      "paragrafos": [
+        "Nos países frios do norte da Europa, a aveia era comida de todo dia: pão, mingau e sopa. Na Escócia, engrossar caldo de carne ou de legumes com ela é costume antigo.",
+        "No Brasil, ela chegou mais tarde e ficou presa ao mingau das crianças. As lavouras estão principalmente no **Rio Grande do Sul e no Paraná**. Usar a aveia no salgado é um jeito simples de variar."
+      ]
+    },
+    {
+      "titulo": "Flocos finos, grossos ou farelo",
+      "paragrafos": [
+        "Os **flocos finos** são os melhores aqui: desmancham em 6 minutos. Os grossos deixam grãozinhos e pedem o dobro do tempo. A **farinha de aveia** engrossa na hora, mas empelota; dissolva antes em água fria.",
+        "O **farelo** é o que tem mais fibra. Se quiser, troque uma das três colheres por ele.",
+        "A aveia continua bebendo líquido depois do fogo desligado. Faça o caldo **um pouco mais ralo** do que gosta de comer."
+      ]
+    },
+    {
+      "titulo": "Jantar leve, sem passar fome",
+      "paragrafos": [
+        "Este caldo tem proteína, um pouco de fibra e quase nada de gordura. Para virar um jantar completo, falta **legume**. Ponha cenoura, abobrinha ou chuchu em cubinhos junto do alho-poró e deixe cozinhar antes de juntar a aveia.",
+        "Quem sofre com queimação à noite costuma se dar melhor com alguns hábitos simples: **comer menos quantidade, mais cedo** e esperar de duas a três horas antes de deitar. Um prato leve ajuda a cumprir isso.",
+        "Também vale observar o que dispara o seu desconforto. Para uns é tomate, para outros é fritura, café, chocolate ou menta. Anote por duas semanas e leve a lista à consulta. É mais útil do que cortar tudo de uma vez.",
+        "Está cuidando de alguém que **come pouco**? Sirva porções pequenas, em tigela bonita, e reforce cada uma: um fio de azeite, um ovo batido e cozido no próprio caldo, ou mais frango. Se o ovo entrar, mexa e espere ferver, para cozinhar por completo.",
+        "Para quem engole com dificuldade, bata no liquidificador até ficar liso e confirme com o fonoaudiólogo **qual é a consistência segura**. Aveia engrossa de modo natural, mas a medida muda com o tempo e com a temperatura."
+      ]
+    }
+  ],
+  "ingredientes": [
+    {
+      "grupo": "Caldo",
+      "itens": [
+        "300 g de peito de frango cozido e desfiado (cerca de 2 xícaras)",
+        "3 colheres (sopa) de aveia em flocos finos",
+        "1 talo de alho-poró em rodelas finas, só a parte branca e verde-clara",
+        "800 ml de caldo caseiro de legumes, da água do frango ou de água",
+        "Sal a gosto"
+      ]
+    },
+    {
+      "grupo": "Para servir",
+      "itens": [
+        "1 colher (sopa) de cebolinha picada"
+      ]
+    }
+  ],
+  "modo_preparo": [
+    {
+      "titulo": "Cozinhe o frango",
+      "texto": "Se ainda não tiver pronto, cozinhe o peito em água com um pedaço de alho-poró por **20 minutos**, até não ter nada rosado no centro. Desfie e **guarde a água**."
+    },
+    {
+      "titulo": "Lave o alho-poró",
+      "texto": "Abra o talo ao meio e passe na água corrente: a terra se esconde entre as camadas. Corte fininho."
+    },
+    {
+      "titulo": "Ferva a base",
+      "texto": "Ponha o caldo e o alho-poró numa panela e cozinhe por **5 minutos** depois que ferver."
+    },
+    {
+      "titulo": "Junte o frango e a aveia",
+      "texto": "Ponha o frango e salpique a aveia **em chuva**, mexendo sem parar, para não empelotar."
+    },
+    {
+      "titulo": "Engrosse devagar",
+      "texto": "Cozinhe em fogo baixo por **6 minutos**, mexendo de vez em quando, até ficar cremoso."
+    },
+    {
+      "titulo": "Finalize",
+      "texto": "Prove o sal, desligue e salpique a cebolinha. Sirva morno."
+    }
+  ],
+  "dicas": [
+    "Cozinhe um quilo de peito no fim de semana, desfie e congele em porções. Este caldo agradece.",
+    "Ficou com grumos? Bata um pouco no liquidificador, antes de pôr o frango.",
+    "Uma cenoura ralada na fervura dá cor e doçura.",
+    "Outra sopa de frango suave: a [canja com arroz integral e cenoura](/receitas/canja-reconfortante-com-arroz-integral-e-cenoura/)."
+  ],
+  "substituicoes": [
+    "**Frango:** peixe branco desfiado, peru ou carne moída bem cozida.",
+    "**Alho-poró:** meia cebola picada ou abobrinha.",
+    "**Aveia:** quinoa em flocos ou arroz bem cozido e amassado, para quem evita glúten.",
+    "**Caldo caseiro:** água com uma folha de louro. O caldo em cubo tem muito sal."
+  ],
+  "erros_comuns": [
+    "**Despejar a aveia toda de uma vez.** Ela empelota.",
+    "**Cozinhar demais.** Vira cola. Seis minutos bastam para os flocos finos.",
+    "**Não lavar o alho-poró por dentro.** Fica areia no prato.",
+    "**Servir muito quente.** Queima a boca e pode incomodar quem tem azia."
+  ],
+  "conservacao": [
+    "Na geladeira, em pote fechado, dura até **3 dias**. Engrossa bastante: aqueça com água.",
+    "No congelador, dura 2 meses. Congele sem a cebolinha."
+  ],
+  "faq": [
+    {
+      "pergunta": "O gosto da aveia aparece?",
+      "resposta": "Quase nada. Ela deixa o caldo cremoso e um pouco adocicado."
+    },
+    {
+      "pergunta": "Posso usar frango assado que sobrou?",
+      "resposta": "Pode. Tire a pele e prove antes de salgar, porque ele já vem temperado."
+    },
+    {
+      "pergunta": "Serve para quem tem refluxo?",
+      "resposta": "É um prato leve, com pouca gordura, e costuma cair bem. Mas não há prova de que a aveia segure o refluxo."
+    },
+    {
+      "pergunta": "Aveia tem glúten?",
+      "resposta": "A aveia pura não tem, mas quase sempre se mistura com trigo no campo e na fábrica. Celíacos devem comprar a certificada."
+    },
+    {
+      "pergunta": "Serve para quem está sem apetite?",
+      "resposta": "Sim. É macio, tem proteína e se come em poucas colheradas. Falta de apetite que dura pede avaliação médica."
+    }
+  ],
+  "fontes": [
+    "Morozov S, Isakov V, Konovalova M. Fiber-enriched diet helps to control symptoms and improves esophageal motility in patients with non-erosive gastroesophageal reflux disease. *World Journal of Gastroenterology*, 2018.",
+    "Whitehead A, Beck EJ, Tosh S, Wolever TMS. Cholesterol-lowering effects of oat β-glucan: a meta-analysis of randomized controlled trials. *American Journal of Clinical Nutrition*, 2014.",
+    "Tabela Brasileira de Composição de Alimentos (TACO), 4ª edição, NEPA/UNICAMP, 2011."
+  ],
+  "video": {}
+}
